@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "auditedForDate": "2026-11-27",
+  "auditedForDate": "2026-11-28",
   "horizonDays": 90,
   "coverage": [
     {
@@ -96,14 +96,14 @@
       "method": "shopify-events",
       "feedUrl": "https://www.sanjosemade.com/pages.json?limit=250",
       "status": "ok",
-      "next60Days": 2,
-      "next90Days": 2
+      "next60Days": 1,
+      "next90Days": 1
     },
     {
       "source": "Hiller Aviation Museum",
       "method": "tribe",
       "feedUrl": "https://www.hiller.org/wp-json/tribe/events/v1/events?per_page=50",
-      "status": "failed",
+      "status": "ok",
       "next60Days": 8,
       "next90Days": 9
     },
@@ -127,7 +127,7 @@
       "source": "Santa Clara County Parks",
       "method": "search-only",
       "feedUrl": "",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 1,
       "next90Days": 1
     },
@@ -135,7 +135,7 @@
       "source": "City of San José",
       "method": "search-only",
       "feedUrl": "",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -151,7 +151,7 @@
       "source": "City of Mountain View",
       "method": "search-only",
       "feedUrl": "",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 1,
       "next90Days": 1
     },
@@ -167,13 +167,13 @@
       "source": "Santa Clara Community Calendar",
       "method": "search-only",
       "feedUrl": "",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 0,
       "next90Days": 0
     }
   ],
   "onSale": [],
-  "translationGaps": 44,
+  "translationGaps": 50,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -267,11 +267,6 @@
       "detail": "No published events in the next 60 days; check the official calendar."
     },
     {
-      "kind": "source-health",
-      "source": "Hiller Aviation Museum",
-      "detail": "The operation was aborted due to timeout"
-    },
-    {
       "kind": "search-only",
       "source": "Santa Clara County Parks",
       "detail": "No direct official feed; discovery depends on optional search or manual supplements."
@@ -304,12 +299,12 @@
     {
       "kind": "ticket-review",
       "source": "San Jose Holiday Lights 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 17 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 18 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Lights",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 17 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 18 days ago."
     },
     {
       "kind": "ticket-review",
@@ -319,7 +314,7 @@
     {
       "kind": "ticket-review",
       "source": "A Christmas Carol 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.svshakespeare.org/carol). Last verified 0 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.svshakespeare.org/carol). Last verified 1 days ago."
     },
     {
       "kind": "ticket-review",
@@ -329,37 +324,42 @@
     {
       "kind": "ticket-review",
       "source": "Breakfast with Santa – Sunnyvale",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sunnyvaleactivities/activity/search/detail/2146?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 7 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sunnyvaleactivities/activity/search/detail/2146?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 8 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Fantasy of Lights Walk-Thru",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://santaclaracountyparks.ticketspice.com/fantasy-of-lights-2026-walk-thru). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://santaclaracountyparks.ticketspice.com/fantasy-of-lights-2026-walk-thru). Last verified 10 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Once Upon a Nutcracker",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/once-upon-nutcracker). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/once-upon-nutcracker). Last verified 10 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Signing Santa",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cupertino.gov/Parks-Recreation/Events/Signing-Santa/Signing-Santa-Event). Last verified -1 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Spectacular",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.symphonysanjose.org/attend/2026-2027-season/concerts/holiday-spectacular/). Last verified 7 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.symphonysanjose.org/attend/2026-2027-season/concerts/holiday-spectacular/). Last verified 8 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "A Magical Cirque Christmas",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/magical-cirque-christmas). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/magical-cirque-christmas). Last verified 10 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Wild Kratts Live! 2.0 – Activate Creature Power!",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/wild-kratts-live-20-activate-creature-power). Last verified 7 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/wild-kratts-live-20-activate-creature-power). Last verified 8 days ago."
     },
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "44 current translations require review in data/translation-gaps/."
+      "detail": "50 current translations require review in data/translation-gaps/."
     }
   ]
 }
