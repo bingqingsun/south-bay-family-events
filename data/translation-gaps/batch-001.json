@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "generatedAt": "2026-11-30T19:29:46.240Z",
+  "generatedForDate": "2026-11-30",
+  "batch": 1,
+  "totalBatches": 1,
+  "entries": [
+    {
+      "id": "rss-6a836f5c57c264087ad1c573",
+      "dateValue": "2026-12-09T11:00",
+      "endDateValue": "2026-12-09T12:00",
+      "title": "Reading to Children: Special Baby Edition",
+      "description": "Learn together and strengthen bonds through stories, songs, bounces, tickles, rhymes, books, and play.\\nAfter the program, wenbsp;we invite you to stay and play.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a836f5c57c264087ad1c573",
+      "status": "stale",
+      "sourceFingerprint": "8d7edab9a76c5c368774f1f3663efe179dbe58bc0c65a57ae102804ef70af192",
+      "priorTitleZh": "儿童阅读活动：宝宝特别场",
+      "priorDescriptionZh": "由志愿者带领，面向新生儿、婴儿及其照护者开展阅读活动。"
+    },
+    {
+      "id": "rss-6b0dc93914ad16002cb74a95",
+      "dateValue": "2026-12-12T14:00",
+      "endDateValue": "2026-12-12T17:00",
+      "title": "Pop-Up Bug Museum",
+      "description": "Step into the fascinating world of insects with Beetlelady's Pop-Up Bug Museum!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0dc93914ad16002cb74a95",
+      "status": "missing",
+      "sourceFingerprint": "3a1bd6d98b686249bd39225bc29fcaf4ed9f47a80b9070961e28b855b287e5f7",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b0dcd7a7716d90049f13745",
+      "dateValue": "2026-12-31T11:00",
+      "endDateValue": "2026-12-31T12:00:00",
+      "title": "Noon Year's Eve!",
+      "description": "Children and their families are invited to join Los Altos Library as we count down to the New Year at NOON!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0dcd7a7716d90049f13745",
+      "status": "missing",
+      "sourceFingerprint": "5bca654488ec419306032ae4949e0443806d772d1f1910864d2e1f8b7c4cc886",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    }
+  ]
+}
