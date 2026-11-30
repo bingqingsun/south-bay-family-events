@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Reviewed Chinese copy for verified Gilroy Gardens holiday events",
+  "entries": [
+    {
+      "id": "editorial-gilroy-north-pole-nights-2026",
+      "title": "Gilroy Gardens 北极之夜",
+      "description": "在十二月 31 日前的指定日期走进节日乐园，欣赏家庭现场演出，体验圣诞老人工作坊、冰上滑行、灯光布置、节日美食和季节限定游乐设施。",
+      "sourceFingerprint": "c94facbd6e59313e6f9c61005ccddcd9fdb287c69737e458be447d434e32d13b",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T17:05:00Z"
+    },
+    {
+      "id": "editorial-gilroy-lunch-with-santa-2026",
+      "title": "Gilroy Gardens 与圣诞老人共进午餐",
+      "description": "参加名额有限的北极之夜加购体验，与圣诞老人共进节日午餐，并参加特别故事时间和圣诞手工活动。",
+      "sourceFingerprint": "f1aa2739fe5ff71f2d772b9f25ee64bb535c2b52fbcaa514b03c351d6765dcf1",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T17:05:00Z"
+    },
+    {
+      "id": "editorial-gilroy-holiday-feast-2026",
+      "title": "Gilroy Gardens 节日盛宴",
+      "description": "在北极之夜期间预订火鸡、火腿和传统配菜组成的节日自助餐，每晚设有三个用餐场次。",
+      "sourceFingerprint": "8f1d541c99e3c3f089252cd40e70dc8107865a3064e7e9f5b08f22054fad6c85",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T17:05:00Z"
+    },
+    {
+      "id": "editorial-gilroy-new-years-eve-2026",
+      "title": "Gilroy Gardens 跨年庆典",
+      "description": "全家一起体验游乐设施和北极之夜项目，参加现场 DJ 舞会，并在午夜欣赏 Coyote Lake 上空的烟花秀。",
+      "sourceFingerprint": "d84eefd8587688a8b28fff2a4f96f9b64771cff7f45505b41d42e2d5ac7db3b2",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T17:05:00Z"
+    }
+  ]
+}
