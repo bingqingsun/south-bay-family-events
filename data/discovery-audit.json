@@ -173,7 +173,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 42,
+  "translationGaps": 0,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -394,11 +394,6 @@
       "kind": "ticket-review",
       "source": "Wild Kratts Live! 2.0 – Activate Creature Power!",
       "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/wild-kratts-live-20-activate-creature-power). Last verified 10 days ago."
-    },
-    {
-      "kind": "translation-backlog",
-      "source": "Chinese event copy",
-      "detail": "42 current translations require review in data/translation-gaps/."
     }
   ]
 }
