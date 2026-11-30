@@ -1,16 +1,25 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-11-30T16:57:52.122Z",
+  "generatedAt": "2026-11-30T17:12:04.848Z",
   "generatedForDate": "2026-11-30",
-  "sourceEventCount": 555,
-  "activeEventCount": 532,
+  "sourceEventCount": 559,
+  "activeEventCount": 559,
   "stats": {
-    "current": 532,
-    "gaps": 0,
-    "missing": 0,
-    "stale": 0,
+    "current": 517,
+    "gaps": 42,
+    "missing": 23,
+    "stale": 19,
     "invalid": 0
   },
-  "batches": []
+  "batches": [
+    {
+      "file": "batch-001.json",
+      "count": 40
+    },
+    {
+      "file": "batch-002.json",
+      "count": 2
+    }
+  ]
 }

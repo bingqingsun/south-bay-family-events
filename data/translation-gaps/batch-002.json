@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "generatedAt": "2026-11-30T17:12:04.848Z",
+  "generatedForDate": "2026-11-30",
+  "batch": 2,
+  "totalBatches": 2,
+  "entries": [
+    {
+      "id": "calendar-10017530",
+      "dateValue": "2026-12-20T11:00:00",
+      "endDateValue": "2026-12-20T12:00:00",
+      "title": "Glider Discovery",
+      "description": "Discover the world of flight in a special outdoor family event!",
+      "source": "Hiller Aviation Museum",
+      "sourceUrl": "https://www.hiller.org/event/glider-discovery/2026-12-20/",
+      "status": "missing",
+      "sourceFingerprint": "3db2f80c26607ae3295580b981d035ba4c7ab52480f3bed2d86625fc077c5108",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b0602e589591f003acc919a",
+      "dateValue": "2027-01-09T11:00",
+      "endDateValue": "2027-01-09T11:30:00",
+      "title": "Family Storytime",
+      "description": "This thirty-minute story time features lots of movement, singing, and action.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0602e589591f003acc919a",
+      "status": "missing",
+      "sourceFingerprint": "69216dc892657ac1f4f9a39e2f20c4abd8244f518ca891b1c19944ec457b2aeb",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    }
+  ]
+}

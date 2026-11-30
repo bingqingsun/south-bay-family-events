@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "auditedForDate": "2026-11-29",
+  "auditedForDate": "2026-11-30",
   "horizonDays": 90,
   "coverage": [
     {
@@ -8,24 +8,24 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?audiences=5b28181c4727c7344c796675%2C5b28181c4727c7344c796676%2C5b28181c4727c7344c796677%2C5b28181c4727c7344c796678%2C5b28181c4727c7344c796679%2C5b28181c4727c7344c79667a%2C5b2a5dcb2c1d736b168c62ac",
       "status": "ok",
-      "next60Days": 167,
-      "next90Days": 167
+      "next60Days": 165,
+      "next90Days": 165
     },
     {
       "source": "San José Public Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events",
       "status": "ok",
-      "next60Days": 200,
-      "next90Days": 200
+      "next60Days": 199,
+      "next90Days": 199
     },
     {
       "source": "Palo Alto City Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/paloalto/rss/events",
       "status": "ok",
-      "next60Days": 40,
-      "next90Days": 46
+      "next60Days": 42,
+      "next90Days": 48
     },
     {
       "source": "City of Cupertino",
@@ -72,8 +72,8 @@
       "method": "gilroy",
       "feedUrl": "https://www.gilroygardens.org/calendar-hours/",
       "status": "ok",
-      "next60Days": 1,
-      "next90Days": 1
+      "next60Days": 4,
+      "next90Days": 4
     },
     {
       "source": "Filoli Historic House & Garden",
@@ -111,7 +111,7 @@
       "source": "CuriOdyssey",
       "method": "tribe",
       "feedUrl": "https://curiodyssey.org/wp-json/tribe/events/v1/events?per_page=50",
-      "status": "ok",
+      "status": "failed",
       "next60Days": 2,
       "next90Days": 2
     },
@@ -173,7 +173,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 70,
+  "translationGaps": 42,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -192,6 +192,12 @@
       "dateValue": "2026-11-21T10:00",
       "registrationStatus": "required",
       "url": "https://dickensfair.com/media-info/"
+    },
+    {
+      "title": "North Pole Nights",
+      "dateValue": "2026-12-04T17:00:00+00:00",
+      "registrationStatus": "required",
+      "url": "https://www.gilroygardens.org/holiday/"
     },
     {
       "title": "A Christmas Carol 2026",
@@ -230,6 +236,12 @@
       "url": "https://www.cupertino.gov/Parks-Recreation/Events/Signing-Santa/Signing-Santa-Event"
     },
     {
+      "title": "Lunch with Santa at Gilroy Gardens",
+      "dateValue": "2026-12-12T13:00",
+      "registrationStatus": "required",
+      "url": "https://www.gilroygardens.org/holiday/#lunch-with-santa"
+    },
+    {
       "title": "Holiday Spectacular",
       "dateValue": "2026-12-12T14:30",
       "registrationStatus": "required",
@@ -246,6 +258,18 @@
       "dateValue": "2026-12-18T18:00:00",
       "registrationStatus": "required",
       "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Join-A-Ranger-Night-Hike-and-Flashlight-Tour"
+    },
+    {
+      "title": "Holiday Feast at Gilroy Gardens",
+      "dateValue": "2026-12-19T17:00",
+      "registrationStatus": "required",
+      "url": "https://www.gilroygardens.org/holiday/#holiday-feast"
+    },
+    {
+      "title": "New Year's Eve Celebration at Gilroy Gardens",
+      "dateValue": "2026-12-31T16:00",
+      "registrationStatus": "required",
+      "url": "https://www.gilroygardens.org/new-years-eve/"
     },
     {
       "title": "Wild Kratts Live! 2.0 – Activate Creature Power!",
@@ -265,6 +289,11 @@
       "kind": "coverage-review",
       "source": "Happy Hollow Park & Zoo",
       "detail": "No published events in the next 60 days; check the official calendar."
+    },
+    {
+      "kind": "source-health",
+      "source": "CuriOdyssey",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "kind": "search-only",
@@ -299,12 +328,12 @@
     {
       "kind": "ticket-review",
       "source": "San Jose Holiday Lights 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 19 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 20 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Lights",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 19 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 20 days ago."
     },
     {
       "kind": "ticket-review",
@@ -313,8 +342,13 @@
     },
     {
       "kind": "ticket-review",
+      "source": "North Pole Nights",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/). Last verified -1 days ago."
+    },
+    {
+      "kind": "ticket-review",
       "source": "A Christmas Carol 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.svshakespeare.org/carol). Last verified 2 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.svshakespeare.org/carol). Last verified 3 days ago."
     },
     {
       "kind": "ticket-review",
@@ -324,17 +358,17 @@
     {
       "kind": "ticket-review",
       "source": "Breakfast with Santa – Sunnyvale",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sunnyvaleactivities/activity/search/detail/2146?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sunnyvaleactivities/activity/search/detail/2146?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 10 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Fantasy of Lights Walk-Thru",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://santaclaracountyparks.ticketspice.com/fantasy-of-lights-2026-walk-thru). Last verified 11 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://santaclaracountyparks.ticketspice.com/fantasy-of-lights-2026-walk-thru). Last verified 12 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Once Upon a Nutcracker",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/once-upon-nutcracker). Last verified 11 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/once-upon-nutcracker). Last verified 12 days ago."
     },
     {
       "kind": "ticket-review",
@@ -343,23 +377,28 @@
     },
     {
       "kind": "ticket-review",
+      "source": "Lunch with Santa at Gilroy Gardens",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/#lunch-with-santa). Last verified -1 days ago."
+    },
+    {
+      "kind": "ticket-review",
       "source": "Holiday Spectacular",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.symphonysanjose.org/attend/2026-2027-season/concerts/holiday-spectacular/). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.symphonysanjose.org/attend/2026-2027-season/concerts/holiday-spectacular/). Last verified 10 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "A Magical Cirque Christmas",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/magical-cirque-christmas). Last verified 11 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/magical-cirque-christmas). Last verified 12 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Wild Kratts Live! 2.0 – Activate Creature Power!",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/wild-kratts-live-20-activate-creature-power). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/wild-kratts-live-20-activate-creature-power). Last verified 10 days ago."
     },
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "70 current translations require review in data/translation-gaps/."
+      "detail": "42 current translations require review in data/translation-gaps/."
     }
   ]
 }
