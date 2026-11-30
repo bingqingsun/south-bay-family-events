@@ -1,0 +1,639 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Reviewed Chinese copy for the 2026-11-29 discovery refresh backlog",
+  "entries": [
+    {
+      "id": "rss-6955a914c967cb41207f670f",
+      "title": "Mount Pleasant 分馆包容性活动",
+      "description": "通过艺术、手工和游戏结识新朋友、参与社交并享受轻松有趣的活动。",
+      "sourceFingerprint": "b0053a8ac55e77108fce8f4b4fbb65a645ab2dfcdd64284ba0b9d8021c57fcfc",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-690e9c6d9b8793410094b89f",
+      "title": "婴儿膝上故事时间",
+      "description": "面向尚未学会走路的宝宝及家长或照护者，通过故事、歌曲、轻轻弹跳、童谣和互动游戏共同学习并增进亲子关系。",
+      "sourceFingerprint": "dd9779e1342ac977edb2d32de437263d02f77bbc378d362d09d6ffe795dcebe7",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a8e20a869166f088b94e125",
+      "title": "亲子故事会",
+      "description": "故事会结束后，欢迎全家留下来继续玩耍。",
+      "sourceFingerprint": "c8e8687a16870fdb376f6cc27a07b3606790db0e14b4875b33c89f560bde7390",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-695477f8cba30d92b60b3b7f",
+      "title": "室内家庭故事会",
+      "description": "适合不同年龄的孩子，全家可一起参加故事、歌曲、童谣、手指游戏和肢体活动。",
+      "sourceFingerprint": "11a95780cb3ca2ca78110e6089389e79f86cafd6a3ace17300576ae41442c4d3",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a45a6af0e851028002e983f",
+      "title": "婴幼儿故事时间",
+      "description": "婴幼儿与照护者一起跟随多元图书、歌曲和手指游戏活动身体、念童谣和唱歌，促进语言、游戏与探索能力。本活动主要面向 0 至 3 岁儿童及家长或照护者，也欢迎其他儿童参加。",
+      "sourceFingerprint": "e339adfffaed3ddb10924c6d36ee019b5a51d5c486c618d000cbf479798af414",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a347d087550c8bf9f5e64a5",
+      "title": "儿童与照护者 Playdate 互动时间",
+      "description": "孩子练习分享、轮流、模仿游戏和共同注意等早期社交技能，照护者也可以相互认识和交流。",
+      "sourceFingerprint": "716c9989506c4bdffea4dc4d66eec677820656879e3ec66a4fdee541008fa60c",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a5e86410e562e28009b31fa",
+      "title": "儿童阅读陪伴",
+      "description": "孩子可以向志愿者练习朗读。无需提前报名，活动期间可随时来听故事。",
+      "sourceFingerprint": "98d99ad3deb48435d1c7d474fb107ac84c094d587eb5424f30a9c82a26587c80",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6aad7791f9ed2e003851b370",
+      "title": "亲子故事会",
+      "description": "故事会结束后，欢迎全家留下来继续玩耍。",
+      "sourceFingerprint": "a1b35d39671bc50f0d58ea8ae74f373e23de8e9e71b59e7af5c7ff45cd5745b0",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a94597f36204e08fbb8509f",
+      "title": "Game On! 青少年游戏时间",
+      "description": "13–18 岁青少年可在放学后使用馆内 Nintendo Switch；手柄和游戏可在服务台借用，仅限馆内使用。",
+      "sourceFingerprint": "70e5df49dcd6b81d4cc0649e568d7772a8a515de4854d7365f54215b01879f3f",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a0df28643b41b3d0067dcf3",
+      "title": "儿童阅读陪伴",
+      "description": "孩子可以向志愿者练习朗读。无需提前报名，活动期间可随时来听故事。",
+      "sourceFingerprint": "8e1b1f4fdfeb3455515de5b6c5268588b2bb4a6be41fa65e2836a38284456033",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a5e83e10e562e28009b3027",
+      "title": "钩针编织俱乐部",
+      "description": "适合初学者的轻松钩针编织入门活动。",
+      "sourceFingerprint": "3c2101859b670b905527e0ac297e423e4de55415accc68522570880893453480",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a2b3d5ac7d3cd58005fc0f7",
+      "title": "英西双语阅读伙伴",
+      "description": "幼儿园至 3 年级儿童可以用英语或西班牙语向受过培训的青少年志愿者朗读，获得鼓励和发音帮助。",
+      "sourceFingerprint": "d22439da6292c52df489ac29de9e1cf7881e7364da7b00fddaec49e2a14b6c03",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6927797a0886c5530056c25c",
+      "title": "TeenHQ 创客空间工作室",
+      "description": "每次最多 5 名青少年使用 3D 打印机、海报打印机、GlowForge、缝纫设备、Cricut、徽章机和各类手工材料。",
+      "sourceFingerprint": "5c284764ba0d7c2f33c3a527469546779ff28d834c79c7ab50c5ebd1bf8844d6",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a9863ec69166f088b96d0b0",
+      "title": "编织、钩针、梭编与蕾丝俱乐部",
+      "description": "一起学习或提高各种针线手工技巧，欣赏他人的作品并交流心得。",
+      "sourceFingerprint": "f203dd8f0f54c90e97ad1baa72a479c50f5f580af0e1dee2492ed38ea3714407",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-69d7d95fc1cf6f9a75843c1f",
+      "title": "宝莱坞舞蹈",
+      "description": "参加由志愿者带领的活力课程，学习宝莱坞舞步，在舞蹈中健身并享受乐趣。",
+      "sourceFingerprint": "5a02677c17e7731f6f636cce9c098909736fd2cb97a2b54fbc5921492950a573",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6aac8994607483003827c034",
+      "title": "生活印地语",
+      "description": "无论家中是否使用印地语、是否第一次接触，都可系统练习听、说、读、写四项核心语言技能。",
+      "sourceFingerprint": "48a0e2c13615f0911cfb6ead3c6506f3b6dfb3ea0c3f6c17658d45f81b41a0ad",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a405cd36db61d2800988010",
+      "title": "一起学钩针",
+      "description": "由志愿者带领参与者学习钩针编织。",
+      "sourceFingerprint": "156cbea1de3ff909125b66755d7e89050265fc639f6fcd39bc60727e13a185c4",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-69e687f0b6c4ac1fedcda519",
+      "title": "儿童阅读活动",
+      "description": "通过听故事帮助孩子发展想象力，并培养对书籍、阅读和学习的兴趣。",
+      "sourceFingerprint": "84441d51984369c4c40157a41fa8e708d1657078700b36786993656e0045758f",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a945bd936204e08fbb85197",
+      "title": "家庭故事时间与自由玩耍",
+      "description": "故事时间后提供多种玩具，家庭可以继续留下来玩耍、认识其他家庭和新朋友；免费参加，名额有限。",
+      "sourceFingerprint": "fa9a6857a0362144026e509fc1ff4629b4537d93c40daa2e4df6059f2be21c85",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6958022976261f280061ffb9",
+      "title": "音乐律动",
+      "description": "适合全家参与的趣味互动活动，通过音乐和律动感受学习的乐趣。",
+      "sourceFingerprint": "b7dec20eafc0be739360f9b967aeaeda39dc214f141fdd4622e3ca7bbb4b1fc5",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-69ebee76b1165a41a6617b81",
+      "title": "Almaden 纤维艺术交流圈",
+      "description": "带上自己的作品，与其他手工爱好者交流、提升技巧并看看大家正在制作什么。",
+      "sourceFingerprint": "94715d1a133e5b66e1f0e4653bc036b15b842f416faa3f5e473b21869e6fe478",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6920f1ccd6833e76917eb701",
+      "title": "LEGO 积木俱乐部",
+      "description": "在 LEGO 积木俱乐部发挥想象力，自由搭建和创作。",
+      "sourceFingerprint": "0dab109b2f4cf51414df91ca071edb41c1b647c410828dd8f34a130f064a61d7",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a7f958360ccaf01c01e54bc",
+      "title": "志愿服务抵扣罚款",
+      "description": "参加 60 分钟图书馆志愿服务，可按每小时 20 美元抵扣罚款并获得社区服务时数。15 岁以下须与家长或监护人一同参加；名额有限。",
+      "sourceFingerprint": "d29aa713cf3973564627aa30d566a852a98269d784963fcb908a5b988ef15406",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z",
+      "override": true
+    },
+    {
+      "id": "rss-69445123571fb4d550be6387",
+      "title": "星期六趣味活动：艺术、手工等",
+      "description": "参加免费的周六趣味项目，体验艺术、手工及更多活动。",
+      "sourceFingerprint": "b7deee1a47d781185b7cfbd8688bdfa0583133384ba296ab151796bb864c45d1",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6aeb81303c35b95bcb29b2af",
+      "title": "Tutoring Kidz 学习辅导",
+      "description": "通过游戏、创意活动和互动课程加强英语与数学能力，同时建立信心并发现学习乐趣。",
+      "sourceFingerprint": "7d2d091800e377095aee66b991972c4286039e73616be923547d2cfb1a12f478",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6ae14284e06996003a8662d2",
+      "title": "乐高俱乐部",
+      "description": "孩子可以发挥创意，使用丰富的乐高积木自由搭建自己想做的作品。",
+      "sourceFingerprint": "95677ac7297ad64240d3137118304a9294183c3b3dfe8987c62cb1e1dc169e5d",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-69581a64491b809c6f108097",
+      "title": "志愿者 Venkat 儿童阅读活动",
+      "description": "孩子可以听志愿者讲故事，在轻松互动中积累词汇、锻炼倾听能力并提升阅读理解。",
+      "sourceFingerprint": "ed9ac7d3fff0cc9c86d0da726fa60c74b5a8deb713d443b7c500a2682863af45",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6aaad224101eb7003f3096f5",
+      "title": "Excel 基础入门",
+      "description": "面向初学者介绍电子表格导航、数据输入与格式设置、简单公式以及信息整理等基础技能。",
+      "sourceFingerprint": "ec9193d999e9853ec8b4e7f0151eb48c7576e30a94d1dce0208188fc40baedaf",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a3f10c0f56bd86e00b95e6f",
+      "title": "语言与文化交流",
+      "description": "英语使用者和西班牙语学习者可以互相练习语言，并交流彼此的文化。",
+      "sourceFingerprint": "31bc580e9752b8f47233967d36e6ae686d029cf1fda114870fa9ec0a7e9c4321",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6acfdd4c9d27a0004550effa",
+      "title": "Future Voices 演讲与辩论",
+      "description": "志愿者以适合初学者的方式指导学生组织有说服力的观点、清晰面对观众表达并练习批判性思维，通过公开演讲建立信心；活动共 4 次。",
+      "sourceFingerprint": "cfcf2ab1680cb184c6087c2f85075f959d369af5e7db1537c8da9debba23f4c8",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-69c588e69057005337d09001",
+      "title": "STEM 星期日：地球、太阳与月球",
+      "description": "通过趣味动手项目探索地球、太阳和月球，同时锻炼科学、技术、工程与数学能力。",
+      "sourceFingerprint": "8c676e819882648735aecec1643125c5c70acc6213be5c70755e4b8fd8893707",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a95d33a36204e08fbb88e59",
+      "title": "儿童越南语课",
+      "description": "面向 5–12 岁儿童的越南语学习活动。",
+      "sourceFingerprint": "1f5356e56f657eff8503b802a22de29eea8db130457aa613424a260f70d8d26c",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6aecc7c9f4d1423e2ce5c79d",
+      "title": "Wee Love Art：冬季感官袋",
+      "description": "认识对创意思维有影响的艺术家和艺术风格，并用形状和颜料制作冬季感官袋；免费参加。",
+      "sourceFingerprint": "0d9024440e6fe0a3e8bed2f19903c24df380dd9976dd811c125604b0735e0139",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6b078a403377ce00332db590",
+      "title": "家长指南：儿童区 101",
+      "description": "了解儿童馆藏之间的区别，并学习使用目录和阅读推荐工具，为孩子寻找合适的图书。",
+      "sourceFingerprint": "41351d672ba270630df87d388e5ff0078a9c8c2736da82fe70afbe84061705ea",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6b0348a86aae8314dada25a9",
+      "title": "工程探索：降落伞设计",
+      "description": "通过动手设计降落伞，探索空气阻力和拖曳力如何减缓物体下落。",
+      "sourceFingerprint": "91787dcbb09c4fa9f08160079433b6104696599188ecaecd3fab0eb66a306793",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-69fb8818703c33630025dedb",
+      "title": "室内家庭故事时间与自由玩耍：Faux Paws 宠物领养主题",
+      "description": "参加室内家庭故事时间，结束后可继续留下来自由玩耍，并体验 Faux Paws 宠物领养主题活动。",
+      "sourceFingerprint": "0f17025a74f0f33394866ed9a760a057bb3688db85b53fe4e5ef19210ea09e9b",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a5abf13f4e5db3d00c28663",
+      "title": "儿童阅读陪伴",
+      "description": "孩子可以向志愿者练习朗读。无需提前报名，活动期间可随时来听故事。",
+      "sourceFingerprint": "98d99ad3deb48435d1c7d474fb107ac84c094d587eb5424f30a9c82a26587c80",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-69e7a8c91e64afd01e6aad5a",
+      "title": "Aysha 儿童阅读活动",
+      "description": "孩子可以在故事中发展想象力，培养对书籍、阅读和学习的兴趣。",
+      "sourceFingerprint": "5334b1a8325caa866b490ce694e3305ea17593c8aec0ed7c176303e095e7c16d",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6aa33d8d7825b40064066e98",
+      "title": "光明节猫咪磁贴手工",
+      "description": "幼儿可以制作简单的泡棉冰箱磁贴，以猫咪主题作品庆祝光明节。",
+      "sourceFingerprint": "936624fabdc85cd05c6ad19a3e36bad96fde63b4a5061b0e38f3175d06fb5bb6",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a3d7c4a86636e3d0050a039",
+      "title": "周一创作：企鹅",
+      "description": "通过企鹅主题艺术项目培养创意、社交情绪能力和入学准备技能。",
+      "sourceFingerprint": "733416c899040436b894c6ec92a80a27595c6fdd8704d3aab2fca46175668211",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a5008e7cca66c2f00a25b0b",
+      "title": "STEM 俱乐部：滑板公园搭建挑战",
+      "description": "每周一下午 4–5 点可直接参加，与家人一起完成滑板公园主题 STEM 搭建挑战。",
+      "sourceFingerprint": "29911ce0c519cf8b79f63d8b3aaceffc790924b89b641cc7bdc98d4610525b7e",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6b049dc1e6adc81f2ab3d638",
+      "title": "冬季节日相框",
+      "description": "使用不可水洗颜料制作冬季节日相框，材料送完为止；建议 3 岁以上儿童参加。",
+      "sourceFingerprint": "498667ccf733c6d848fe08525cd3f81405be779d4b529365e704b37aaf24bdbf",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a5e909bf4e5db3d00c30f10",
+      "title": "越南语与英语双语音乐律动及手工 / Múa Hát Song Ngữ Anh-Việt và Thủ công",
+      "description": "故事会结束后，孩子们将学习制作一件简单而有创意的手工作品，并带回家。",
+      "sourceFingerprint": "7a3f53521891ec6e8882ccac24a6dbaa5345bf0cc30f0d66b439f16f010cf34d",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-698b6f4d8ef687c592a7870a",
+      "title": "宝宝膝上故事会",
+      "description": "适合尚未能稳步行走的宝宝及照护者，通过故事、歌曲、弹跳、挠痒、童谣、图书和玩耍一起学习并增进亲子关系，结束后可继续自由玩耍。",
+      "sourceFingerprint": "b56cb9792afd9eb6e11e7ef83338be36d49a870d769bd3f947fe0eec49e019d5",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a99d55caafa610029616048",
+      "title": "婴儿手语故事时间",
+      "description": "跟随 Bill 老师通过有趣的活动、歌曲和故事，一边欢笑一边学习婴儿手语。",
+      "sourceFingerprint": "53dad594dace50a1d6b8a76f4864bce00855eac633d711c0138755e9077b432e",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-69ea74e7b6c4ac1fedce516a",
+      "title": "Messy STEAM 趣味实验",
+      "description": "学习少不了大胆动手，因此每月第 2 个星期二会穿上围裙和罩衣开展活动。",
+      "sourceFingerprint": "0c6b7cdb21f58364e41d3738ecf013cd012517ccb5d3ccbb2a0e57aeb2edbac9",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-68c345b1ce3cf62f00efa39f",
+      "title": "Rose Garden Teens Reach 青少年会议",
+      "description": "青少年可了解志愿服务机会、顾问委员会选举、社区参与、游戏活动、零食和嘉宾分享，并可带朋友参加。",
+      "sourceFingerprint": "3ecef257633df829e3a5f7d30ed1fc558f1b8e07978ca4d8138a0c410e304018",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a73854af213992f00c9cfe9",
+      "title": "课后 STEAM 活动",
+      "description": "孩子将学习用 LEGO 积木进行头脑风暴和搭建，并在面对挑战时重新设计和改进作品。",
+      "sourceFingerprint": "a006543c2401e4c9cc017799aca82b57ab8bad3398a6907cb3ef68a0a5c8cef9",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6b060cdb5ce6ca0041ec438a",
+      "title": "Hour of AI：自主探索",
+      "description": "为庆祝十一月 8 日的 National STEM/STEAM Day，参与者可自主体验活动和学习模块，认识人工智能及其运作方式。",
+      "sourceFingerprint": "22fddeaa843bb65fe73b4fa9281e698f47e621d3440c0a7ede09cfb416c397ae",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6ad10ccae06996003a83bbb5",
+      "title": "认识 3D 打印机",
+      "description": "学习 3D 打印基础知识，并现场观看 3D 打印机工作。",
+      "sourceFingerprint": "436d8d70eef276c357736783f6652a6e22f00cf94f8419e1a058951e010b7754",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a85eceebe14820029887e88",
+      "title": "青少年写作小组",
+      "description": "与他人分享自己的故事和诗歌，并通过趣味写作提示练习创作。",
+      "sourceFingerprint": "cffe2c1158a49036fe8013021d209b776864d9c2afe78402158f903c81b6aa35",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a0df29643b41b3d0067dd3f",
+      "title": "儿童阅读陪伴",
+      "description": "孩子可以向志愿者练习朗读。无需提前报名，活动期间可随时来听故事。",
+      "sourceFingerprint": "8e1b1f4fdfeb3455515de5b6c5268588b2bb4a6be41fa65e2836a38284456033",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6984cee5d34a4e759284bb6b",
+      "title": "志愿服务抵扣罚款",
+      "description": "加入社区志愿活动，一起美化 Pearl Avenue 图书馆分馆。",
+      "sourceFingerprint": "dd10d6a5f71f7b38524a2273ce63179de40f8b60367c265c5e3572494512bc47",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6946001eea69de6e001069bb",
+      "title": "低龄儿童故事时间",
+      "description": "每周三上午 10:30 参加故事时间，通过故事、歌曲、童谣和律动开展早期读写活动。",
+      "sourceFingerprint": "ba0cc657af8a839ff2c8e10a01403da17d297f17118b504551b0da10dd152108",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6b0b4b232c76170041cf87fa",
+      "title": "期末倒计时：青少年自习室",
+      "description": "为 13–18 岁青少年提供期末备考空间，也可用简短 DIY 手工、涂色和零食放松充电。",
+      "sourceFingerprint": "5ac9b54cc3a5caea66bb2c140913fbfaff671fbaab1d68c0d74bf1681ad67c15",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6aff8c25ec8cc5003a253c75",
+      "title": "Cupertino 图书馆电影午场：《丁丁历险记》",
+      "description": "年轻记者丁丁和小狗白雪第一次遇见哈达克船长后，会发生什么故事？",
+      "sourceFingerprint": "a87352347e462ea47c4318914f968130d156e6677bb5a7ceb41d945db39e44b9",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "cupertino-2c37a6e82d846b2a",
+      "title": "Cupertino Café 考试季休息站",
+      "description": "备考期间可以享用免费的 Panda Express、零食和咖啡，在轻松环境中安顿下来准备考试。",
+      "sourceFingerprint": "4d3b74728e1f6052504f389b723ae217a391bed31f1c1778df22f1d7f1b0863c",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6b0641a1b2246f0033361199",
+      "title": "姜饼小镇装饰派对",
+      "description": "用糖霜和糖果装饰姜饼屋，一起感受节日气氛。",
+      "sourceFingerprint": "468a2e60ad92181a790e2e3f7c22908dc3bdab44a316f70ea6c68a9db98e9ba0",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z",
+      "override": true
+    },
+    {
+      "id": "rss-6b071e568d474500d09846d1",
+      "title": "线上图书馆讲座：用 Treehouse 开启科技未来",
+      "description": "了解如何使用 Treehouse 按自己的节奏学习、完成真实项目、建立作品集并获得证书。",
+      "sourceFingerprint": "6ecdaa19c7540110635cabd8f0c4bbb4c55ddb56a3c4be543f4ecfde304f4457",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6b037221c58b38184c08c016",
+      "title": "4–5 年级 Page Turners 读书会",
+      "description": "本月阅读 Greg Van Eekhout 的《Happy Town》。活动于 2026 年十二月 16 日星期三下午 4 点至 5 点在 Los Altos Library 的 Orchard Room 举行。请在线报名，并到 Los Altos 或 Woodland Library 的儿童咨询台领取图书；参加前请读完本书。",
+      "sourceFingerprint": "75531c8ce85172aa9a935f88287b84164ade55b7fb89893988d2438f75a8a57f",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6b0b12b6be13a7003363d0d4",
+      "title": "夜间手工：自制环保包装纸",
+      "description": "使用颜料制作环保包装纸；活动可能会弄脏衣物，请做好动手准备。",
+      "sourceFingerprint": "b0cf7cb7d3f1d63dbaa2492ce58ec9013c8c11d38d77246184773cd416b73a88",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "series-86d52f44a3681140",
+      "title": "冬季鸟类统计徒步",
+      "description": "穿暖一些，到湾区湿地参加户外徒步，观察有哪些鸟类在这里过冬。",
+      "sourceFingerprint": "423541a0e97e6b02b5e6d43053879dfdff8179b9b4e002b6debc52726242e4f9",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6b037b0c22b92c0041abc43f",
+      "title": "家庭涂色活动",
+      "description": "各年龄参与者都可以选择不同主题、设计和难度的涂色页。",
+      "sourceFingerprint": "f51c9e8cd3c01fd854978d93ef4185af3776aaa15530d31e6171193f1d953a53",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "chcp-d0b27c663cc88966",
+      "title": "CHCP 传统节日庆典",
+      "description": "在 History Park 的 Ng Shing Gung 建筑内参观 Chinese American Historical Museum，并参加传统节日主题活动。",
+      "sourceFingerprint": "a9118f8eb5b6e9d0bd3e311221b8d801c4857b9d486d38071caf22a9599f15f3",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6a80ab613f18f80030bb5970",
+      "title": "毛茸茸阅读伙伴",
+      "description": "向友善的狗狗或猫咪大声朗读，在毛茸茸听众的陪伴下练习阅读。",
+      "sourceFingerprint": "8455de7d8dc4a2e2cc203abc9dbf06164f419ef61032c2a205b09256a6219e63",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6af8f561e4f7a1002c07f432",
+      "title": "迷你创客",
+      "description": "通过三个不同的活动站练习并了解更多精细动作技能。",
+      "sourceFingerprint": "4a4d57939ea1f68f90205745687f957618b56adf09bc626bfc049f5cc74a3c74",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6b075f4f614b8b0045fa4781",
+      "title": "Saratoga Library 桌游日",
+      "description": "现场提供适合 6 岁至成人的多种桌游和卡牌游戏。",
+      "sourceFingerprint": "ab56399f3384bf58cd6eacd3407d0a84a7a4d60482878b5123aaa428d2968a3e",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6afc84ef4896360041d208ee",
+      "title": "诗歌写作工作坊",
+      "description": "通过有趣的互动活动，学习写诗时如何选择和运用语言。",
+      "sourceFingerprint": "8853957b8fc54c18d46925ed576c1f08f6e3d366fc18a3af1b7fe63f28e0c395",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6b0094020ad4ed003a04b157",
+      "title": "杂志套装义卖",
+      "description": "购买杂志套装，金额超过 $5.00 时可使用信用卡付款。",
+      "sourceFingerprint": "d93c6bd044d0e2ab0d08ff1e915f53344b3ab18a5a857bd4609bdf9d352880f8",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    },
+    {
+      "id": "rss-6aff6ae60f200f185985eb0e",
+      "title": "南湾亚洲蔬菜种植讲座",
+      "description": "了解哪些亚洲蔬菜品种适合在南湾种植，以及各品种的最佳播种时间。",
+      "sourceFingerprint": "8246d9781dcccaadee343759600896c4ef1d719c0e5c7d4aa38c441218045301",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-11-30T16:57:51.322Z"
+    }
+  ]
+}
