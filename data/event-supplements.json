@@ -1724,9 +1724,18 @@
     "registrationSource": "Symphony San Jose official performance page",
     "registrationEvidence": "The official performance page links to active ticket sales.",
     "sessions": [
-      { "id": "editorial-holiday-spectacular-symphony-sj-2026-1", "dateValue": "2026-12-12T14:30" },
-      { "id": "editorial-holiday-spectacular-symphony-sj-2026-2", "dateValue": "2026-12-12T19:30" },
-      { "id": "editorial-holiday-spectacular-symphony-sj-2026-3", "dateValue": "2026-12-13T14:30" }
+      {
+        "id": "editorial-holiday-spectacular-symphony-sj-2026-1",
+        "dateValue": "2026-12-12T14:30"
+      },
+      {
+        "id": "editorial-holiday-spectacular-symphony-sj-2026-2",
+        "dateValue": "2026-12-12T19:30"
+      },
+      {
+        "id": "editorial-holiday-spectacular-symphony-sj-2026-3",
+        "dateValue": "2026-12-13T14:30"
+      }
     ],
     "verifiedAt": "2026-11-19T17:00:00Z",
     "replaceExisting": true
@@ -1778,8 +1787,14 @@
     "registrationSource": "Ticketmaster official ticket pages",
     "registrationEvidence": "General ticket sales are active for both performances.",
     "sessions": [
-      { "id": "editorial-wild-kratts-live-san-jose-2027-1", "dateValue": "2027-01-24T13:00" },
-      { "id": "editorial-wild-kratts-live-san-jose-2027-2", "dateValue": "2027-01-24T17:00" }
+      {
+        "id": "editorial-wild-kratts-live-san-jose-2027-1",
+        "dateValue": "2027-01-24T13:00"
+      },
+      {
+        "id": "editorial-wild-kratts-live-san-jose-2027-2",
+        "dateValue": "2027-01-24T17:00"
+      }
     ],
     "verifiedAt": "2026-11-19T17:00:00Z",
     "replaceExisting": true
@@ -1861,9 +1876,21 @@
     "registrationSource": "City of Cupertino official registration page",
     "registrationEvidence": "Enrollment is open for the Dec. 18, Jan. 15 and Feb. 19 sessions; all attendees must register.",
     "sessions": [
-      { "id": "editorial-cupertino-night-hike-2026-2027-1", "dateValue": "2026-12-18T18:00", "endDateValue": "2026-12-18T19:30" },
-      { "id": "editorial-cupertino-night-hike-2026-2027-2", "dateValue": "2027-01-15T18:00", "endDateValue": "2027-01-15T19:30" },
-      { "id": "editorial-cupertino-night-hike-2026-2027-3", "dateValue": "2027-02-19T18:00", "endDateValue": "2027-02-19T19:30" }
+      {
+        "id": "editorial-cupertino-night-hike-2026-2027-1",
+        "dateValue": "2026-12-18T18:00",
+        "endDateValue": "2026-12-18T19:30"
+      },
+      {
+        "id": "editorial-cupertino-night-hike-2026-2027-2",
+        "dateValue": "2027-01-15T18:00",
+        "endDateValue": "2027-01-15T19:30"
+      },
+      {
+        "id": "editorial-cupertino-night-hike-2026-2027-3",
+        "dateValue": "2027-02-19T18:00",
+        "endDateValue": "2027-02-19T19:30"
+      }
     ],
     "verifiedAt": "2026-11-23T16:45:00Z",
     "replaceExisting": true
@@ -1922,8 +1949,16 @@
     "registrationSource": "Gilroy Gardens official holiday page",
     "registrationEvidence": "Advance reservations are required and capacity is limited; the official page currently displays the reservation link.",
     "sessions": [
-      { "id": "editorial-gilroy-lunch-with-santa-2026-1", "dateValue": "2026-12-12T13:00", "endDateValue": "2026-12-12T15:00" },
-      { "id": "editorial-gilroy-lunch-with-santa-2026-2", "dateValue": "2026-12-13T13:00", "endDateValue": "2026-12-13T15:00" }
+      {
+        "id": "editorial-gilroy-lunch-with-santa-2026-1",
+        "dateValue": "2026-12-12T13:00",
+        "endDateValue": "2026-12-12T15:00"
+      },
+      {
+        "id": "editorial-gilroy-lunch-with-santa-2026-2",
+        "dateValue": "2026-12-13T13:00",
+        "endDateValue": "2026-12-13T15:00"
+      }
     ],
     "verifiedAt": "2026-11-30T17:00:00Z",
     "replaceExisting": true
@@ -1954,8 +1989,16 @@
     "registrationSource": "Gilroy Gardens official holiday page",
     "registrationEvidence": "Reservations are required and capacity is limited; the official page currently displays the reservation link.",
     "sessions": [
-      { "id": "editorial-gilroy-holiday-feast-2026-1", "dateValue": "2026-12-19T17:00", "endDateValue": "2026-12-19T20:00" },
-      { "id": "editorial-gilroy-holiday-feast-2026-2", "dateValue": "2026-12-20T17:00", "endDateValue": "2026-12-20T20:00" }
+      {
+        "id": "editorial-gilroy-holiday-feast-2026-1",
+        "dateValue": "2026-12-19T17:00",
+        "endDateValue": "2026-12-19T20:00"
+      },
+      {
+        "id": "editorial-gilroy-holiday-feast-2026-2",
+        "dateValue": "2026-12-20T17:00",
+        "endDateValue": "2026-12-20T20:00"
+      }
     ],
     "verifiedAt": "2026-11-30T17:00:00Z",
     "replaceExisting": true
@@ -1987,5 +2030,275 @@
     "registrationEvidence": "Single-day tickets and Premium Memberships are currently available for purchase.",
     "verifiedAt": "2026-11-30T17:00:00Z",
     "replaceExisting": true
+  },
+  {
+    "id": "editorial-dec5-2026-campbell-carol-lights",
+    "title": "Carol of Lights Celebration",
+    "dateValue": "2026-12-05T16:00",
+    "endDateValue": "2026-12-05T19:00",
+    "description": "Explore a free Downtown Campbell winter festival with Santa visits, a petting zoo, crafts, face painting, bounce houses, music and community performances.",
+    "sourceDescriptionRaw": "The Downtown Campbell Business Association holds the free Carol of Lights on Saturday, December 5, 2026, 4–7 p.m., with Santa, a petting zoo, crafts, face painting, bounce houses and performances.",
+    "place": "Downtown Campbell",
+    "address": "E Campbell Ave and N 1st St, Campbell, CA 95008",
+    "city": "Campbell",
+    "source": "Downtown Campbell Business Association",
+    "url": "https://www.downtowncampbell.com/event/carol-of-lights",
+    "type": "community",
+    "format": "festival",
+    "ageLabel": "Families and all ages",
+    "ageSource": "Downtown Campbell Business Association official event page",
+    "costStatus": "free",
+    "costLabel": "免费",
+    "registrationStatus": "unknown",
+    "verifiedAt": "2026-12-01T00:00:00Z",
+    "seasonalTheme": "winter-holidays",
+    "costSource": "Downtown Campbell Business Association official event page",
+    "costEvidence": "Official event listing states FREE."
+  },
+  {
+    "id": "editorial-dec5-2026-los-gatos-holiday-parade",
+    "title": "Los Gatos Children’s Christmas/Holidays Parade",
+    "dateValue": "2026-12-05T11:00",
+    "endDateValue": "2026-12-05T13:00",
+    "description": "Watch the 70th annual children’s holiday parade travel through Downtown Los Gatos, rain or shine.",
+    "sourceDescriptionRaw": "LGS Recreation confirms the 70th annual Children’s Christmas/Holidays Parade on Saturday, December 5, 2026, starting at 11 a.m. rain or shine. The Los Gatos Chamber lists the parade in Downtown Los Gatos from 11 a.m. to 1 p.m.",
+    "place": "Downtown Los Gatos",
+    "address": "N Santa Cruz Ave, Los Gatos, CA 95030",
+    "city": "Los Gatos",
+    "source": "LGS Recreation",
+    "url": "https://lgsrecreation.org/holidayparade/",
+    "type": "community",
+    "format": "festival",
+    "ageLabel": "Families and all ages",
+    "ageSource": "LGS Recreation official event page",
+    "costStatus": "unknown",
+    "costLabel": "费用未注明",
+    "registrationStatus": "unknown",
+    "verifiedAt": "2026-12-01T00:00:00Z",
+    "seasonalTheme": "winter-holidays"
+  },
+  {
+    "id": "editorial-dec5-2026-smuin-christmas-ballet",
+    "title": "Smuin’s The Christmas Ballet",
+    "dateValue": "2026-12-05T14:00",
+    "endDateValue": "2026-12-06T16:00",
+    "description": "See Smuin’s holiday ballet at the Mountain View Center for the Performing Arts. The performance lasts about two hours, including one intermission.",
+    "sourceDescriptionRaw": "Smuin Ballet lists Mountain View performances Saturday, December 5 at 2 p.m. and 7:30 p.m. and Sunday, December 6 at 2 p.m.; each performance is approximately two hours including intermission.",
+    "place": "Mountain View Center for the Performing Arts",
+    "address": "500 Castro St, Mountain View, CA 94041",
+    "city": "Mountain View",
+    "source": "Smuin Ballet",
+    "url": "https://www.smuinballet.org/events/christmas-ballet-2026/",
+    "type": "shows",
+    "format": "performance",
+    "ageLabel": "Family audiences; check production details for suitability",
+    "ageSource": "Smuin Ballet official event page",
+    "costStatus": "paid",
+    "costLabel": "需购票，价格见官网",
+    "registrationStatus": "unknown",
+    "verifiedAt": "2026-12-01T00:00:00Z",
+    "seasonalTheme": "winter-holidays",
+    "costSource": "Smuin Ballet official event page",
+    "costEvidence": "Official production page links to Buy Tickets for each Mountain View performance.",
+    "sessions": [
+      {
+        "id": "editorial-dec5-2026-smuin-christmas-ballet-1",
+        "dateValue": "2026-12-05T14:00",
+        "endDateValue": "2026-12-05T16:00"
+      },
+      {
+        "id": "editorial-dec5-2026-smuin-christmas-ballet-2",
+        "dateValue": "2026-12-05T19:30",
+        "endDateValue": "2026-12-05T21:30"
+      },
+      {
+        "id": "editorial-dec5-2026-smuin-christmas-ballet-3",
+        "dateValue": "2026-12-06T14:00",
+        "endDateValue": "2026-12-06T16:00"
+      }
+    ]
+  },
+  {
+    "id": "editorial-dec5-2026-gamble-winter-marketplace",
+    "title": "Gamble Garden Winter Festival Marketplace",
+    "dateValue": "2026-12-05T10:00",
+    "endDateValue": "2026-12-05T16:00",
+    "description": "Browse holiday gifts and garden items from more than 30 vendors at Gamble Garden’s Winter Festival Marketplace. Children 12 and under enter free.",
+    "sourceDescriptionRaw": "Gamble Garden lists its Winter Festival Marketplace on Saturday, December 5, 2026, 10 a.m.–4 p.m., with 30+ vendors. Admission is free for children ages 12 and under. Holiday tea is a separate reservation-required event.",
+    "place": "Gamble Garden",
+    "address": "1431 Waverley St, Palo Alto, CA 94301",
+    "city": "Palo Alto",
+    "source": "Gamble Garden",
+    "url": "https://www.gamblegarden.org/winter/winter-festival-2026/",
+    "type": "community",
+    "format": "festival",
+    "ageLabel": "Families; children 12 and under enter free",
+    "ageSource": "Gamble Garden official event page",
+    "costStatus": "variable",
+    "costLabel": "12岁及以下免费；其他票价见官网",
+    "registrationStatus": "unknown",
+    "verifiedAt": "2026-12-01T00:00:00Z",
+    "seasonalTheme": "winter-holidays",
+    "costSource": "Gamble Garden official event page",
+    "costEvidence": "The official festival page explicitly states free admission for children ages 12 and under; other admission prices are not listed."
+  },
+  {
+    "id": "editorial-dec5-2026-cmt-come-from-away",
+    "title": "Come From Away (CMT San Jose)",
+    "dateValue": "2026-12-05T14:00",
+    "endDateValue": "2026-12-06",
+    "description": "Watch CMT San Jose’s musical about the residents of Gander who welcomed stranded airline passengers after the 9/11 events in 2001. Performances feature two casts.",
+    "sourceDescriptionRaw": "CMT San Jose lists the Mainstage cast Saturday December 5 at 2 p.m. and Sunday December 6 at 6 p.m.; the Marquee cast performs Saturday at 7 p.m. and Sunday at 1 p.m. The musical recounts the events of September 11, 2001.",
+    "place": "Montgomery Theater",
+    "address": "271 S Market St, San Jose, CA 95113",
+    "city": "San Jose",
+    "source": "CMT San Jose",
+    "url": "https://www.cmtsj.org/come-from-away/",
+    "type": "shows",
+    "format": "performance",
+    "ageLabel": "Older children and teens; September 11 subject matter",
+    "ageSource": "CMT San Jose official show synopsis",
+    "costStatus": "paid",
+    "costLabel": "需购票，价格见官网",
+    "registrationStatus": "unknown",
+    "verifiedAt": "2026-12-01T00:00:00Z",
+    "seasonalTheme": "winter-holidays",
+    "costSource": "CMT San Jose official event page",
+    "costEvidence": "Official production page links to ticket sales.",
+    "sessions": [
+      {
+        "id": "editorial-dec5-2026-cmt-come-from-away-1",
+        "dateValue": "2026-12-05T14:00"
+      },
+      {
+        "id": "editorial-dec5-2026-cmt-come-from-away-2",
+        "dateValue": "2026-12-05T19:00"
+      },
+      {
+        "id": "editorial-dec5-2026-cmt-come-from-away-3",
+        "dateValue": "2026-12-06T13:00"
+      },
+      {
+        "id": "editorial-dec5-2026-cmt-come-from-away-4",
+        "dateValue": "2026-12-06T18:00"
+      }
+    ],
+    "replaceExisting": true
+  },
+  {
+    "id": "editorial-dec5-2026-gilroy-holiday-festival",
+    "title": "Downtown Gilroy Holiday Festival & Parade",
+    "dateValue": "2026-12-05T15:00",
+    "endDateValue": "2026-12-05",
+    "description": "Visit Downtown Gilroy for a free holiday festival with treats, local performers, Santa, a parade and tree lighting.",
+    "sourceDescriptionRaw": "The Gilroy Downtown Association announces its free family-friendly Holiday Festival & Parade Saturday, December 5, 2026 starting at 3 p.m. Trail of Treats and live entertainment run from 3 to 5 p.m., followed by the holiday parade and tree lighting.",
+    "place": "Downtown Gilroy",
+    "address": "Monterey Rd, Gilroy, CA 95020",
+    "city": "Gilroy",
+    "source": "Gilroy Downtown Association",
+    "url": "https://downtowngilroy.com/events/holidayfestival/",
+    "type": "community",
+    "format": "festival",
+    "ageLabel": "Families and all ages",
+    "ageSource": "Gilroy Downtown Association official event page",
+    "costStatus": "free",
+    "costLabel": "免费",
+    "registrationStatus": "unknown",
+    "verifiedAt": "2026-12-01T00:00:00Z",
+    "seasonalTheme": "winter-holidays",
+    "costSource": "Gilroy Downtown Association official event page",
+    "costEvidence": "Official organizer event page states FREE • FAMILY-FRIENDLY.",
+    "replaceExisting": true
+  },
+  {
+    "id": "editorial-dec5-2026-morgan-hill-holiday-parade",
+    "title": "Morgan Hill Holiday Lights Parade & Tree Lighting",
+    "dateValue": "2026-12-05T17:30",
+    "endDateValue": "2026-12-05",
+    "description": "Watch illuminated floats travel down Monterey Road, then gather for the community tree lighting with Santa and the mayor.",
+    "sourceDescriptionRaw": "Morgan Hill Kiwanis announces the Holiday Lights Parade on Saturday, December 5, 2026 at 5:30 p.m., traveling on Monterey Road from Main Street to Dunne Avenue. The community tree lighting is expected about 6:30 p.m. Visit Morgan Hill states the parade is free.",
+    "place": "Downtown Morgan Hill",
+    "address": "Monterey Rd between Main St and Dunne Ave, Morgan Hill, CA 95037",
+    "city": "Morgan Hill",
+    "source": "Morgan Hill Kiwanis",
+    "url": "https://morganhillkiwanis.org/holiday-parade-2026",
+    "type": "community",
+    "format": "festival",
+    "ageLabel": "Families and all ages",
+    "ageSource": "Morgan Hill Kiwanis official event page",
+    "costStatus": "free",
+    "costLabel": "免费",
+    "registrationStatus": "unknown",
+    "verifiedAt": "2026-12-01T00:00:00Z",
+    "seasonalTheme": "winter-holidays",
+    "costSource": "Morgan Hill Kiwanis official event page",
+    "costEvidence": "Visit Morgan Hill official tourism listing says parade attendance is free.",
+    "replaceExisting": true
+  },
+  {
+    "id": "editorial-dec5-2026-santana-row-snow",
+    "title": "Snow Showers at Santana Row",
+    "dateValue": "2026-12-05T18:00",
+    "endDateValue": "2026-12-05T20:00",
+    "description": "Experience snow showers and holiday music every 30 minutes in Santana Row’s Park Valencia on Saturdays in December.",
+    "sourceDescriptionRaw": "Santana Row announces Snow Showers every Tuesday and Saturday in December 2026 from 6 to 8 p.m. in Park Valencia, with snow showers and holiday music every 30 minutes.",
+    "place": "Park Valencia, Santana Row",
+    "address": "377 Santana Row, San Jose, CA 95128",
+    "city": "San Jose",
+    "source": "Santana Row",
+    "url": "https://santanarow.com/event/snow-showers/",
+    "type": "community",
+    "format": "festival",
+    "ageLabel": "Families and all ages",
+    "ageSource": "Santana Row official event page",
+    "costStatus": "unknown",
+    "costLabel": "费用未注明",
+    "registrationStatus": "unknown",
+    "verifiedAt": "2026-12-01T00:00:00Z",
+    "seasonalTheme": "winter-holidays",
+    "sessions": [
+      {
+        "id": "editorial-dec5-2026-santana-row-snow-1",
+        "dateValue": "2026-12-05T18:00",
+        "endDateValue": "2026-12-05T20:00"
+      },
+      {
+        "id": "editorial-dec5-2026-santana-row-snow-2",
+        "dateValue": "2026-12-12T18:00",
+        "endDateValue": "2026-12-12T20:00"
+      },
+      {
+        "id": "editorial-dec5-2026-santana-row-snow-3",
+        "dateValue": "2026-12-19T18:00",
+        "endDateValue": "2026-12-19T20:00"
+      },
+      {
+        "id": "editorial-dec5-2026-santana-row-snow-4",
+        "dateValue": "2026-12-26T18:00",
+        "endDateValue": "2026-12-26T20:00"
+      }
+    ]
+  },
+  {
+    "id": "editorial-dec5-2026-sunnyvale-tree-lighting",
+    "title": "Sunnyvale Holiday Tree Lighting Celebration",
+    "dateValue": "2026-12-05T17:30",
+    "endDateValue": "2026-12-05T19:00",
+    "description": "Gather at Redwood Square Park on Murphy Avenue for Sunnyvale’s 27th annual holiday tree lighting celebration.",
+    "sourceDescriptionRaw": "The Sunnyvale School District Columbia Middle School weekly update lists the 27th annual Holiday Tree Lighting Celebration on Saturday, December 5, 2026, 5:30–7 p.m., at Redwood Square Park in Downtown Sunnyvale.",
+    "place": "Redwood Square Park",
+    "address": "Murphy Ave, Sunnyvale, CA 94086",
+    "city": "Sunnyvale",
+    "source": "Sunnyvale School District",
+    "url": "https://columbia.sesd.org/about-us/cms-weekly-update",
+    "type": "community",
+    "format": "festival",
+    "ageLabel": "Families and all ages",
+    "ageSource": "Sunnyvale School District weekly update",
+    "costStatus": "unknown",
+    "costLabel": "费用未注明",
+    "registrationStatus": "unknown",
+    "verifiedAt": "2026-12-01T00:00:00Z",
+    "seasonalTheme": "winter-holidays"
   }
 ]
