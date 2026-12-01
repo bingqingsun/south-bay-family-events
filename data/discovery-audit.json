@@ -16,8 +16,8 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events",
       "status": "ok",
-      "next60Days": 198,
-      "next90Days": 198
+      "next60Days": 205,
+      "next90Days": 205
     },
     {
       "source": "Palo Alto City Library",
@@ -103,7 +103,7 @@
       "source": "Hiller Aviation Museum",
       "method": "tribe",
       "feedUrl": "https://www.hiller.org/wp-json/tribe/events/v1/events?per_page=50",
-      "status": "ok",
+      "status": "failed",
       "next60Days": 8,
       "next90Days": 9
     },
@@ -173,7 +173,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 3,
+  "translationGaps": 26,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -291,6 +291,11 @@
       "detail": "No published events in the next 60 days; check the official calendar."
     },
     {
+      "kind": "source-health",
+      "source": "Hiller Aviation Museum",
+      "detail": "The operation was aborted due to timeout"
+    },
+    {
       "kind": "search-only",
       "source": "Santa Clara County Parks",
       "detail": "No direct official feed; discovery depends on optional search or manual supplements."
@@ -393,7 +398,7 @@
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "3 current translations require review in data/translation-gaps/."
+      "detail": "26 current translations require review in data/translation-gaps/."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:27:55.626Z",
+  "generatedAt": "2026-12-01T02:06:38.383Z",
   "configuredSources": 109,
   "directSources": 103,
   "fallbackSourcesRun": 0,
@@ -22,7 +22,7 @@
       "method": "rss",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 328,
+      "eventCount": 331,
       "failureStreak": 0,
       "error": ""
     },
@@ -146,10 +146,10 @@
       "name": "Cantor Arts Center",
       "method": "stanford-venue-family",
       "mode": "direct",
-      "status": "failed",
+      "status": "ok",
       "eventCount": 0,
-      "failureStreak": 1,
-      "error": "The operation was aborted due to timeout"
+      "failureStreak": 0,
+      "error": ""
     },
     {
       "key": "Stanford · Bing Nursery School|events.stanford.edu|https://events.stanford.edu",
@@ -288,8 +288,8 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 124,
-      "error": "Cinemark official showtimes were not valid: 403"
+      "failureStreak": 125,
+      "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "key": "Cinemark Century Great Mall 20|cinemark.com|https://www.cinemark.com/theatres/ca-milpitas/cinemark-century-great-mall-20-xd-and-screenx",
@@ -298,8 +298,8 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 124,
-      "error": "Cinemark official showtimes were not valid: 403"
+      "failureStreak": 125,
+      "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "key": "Cinemark CineArts Santana Row|cinemark.com|https://www.cinemark.com/theatres/ca-san-jose/cinemark-cinearts-santana-row",
@@ -308,8 +308,8 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 124,
-      "error": "Cinemark official showtimes were not valid: 403"
+      "failureStreak": 125,
+      "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "key": "South FIRST FRIDAYS / ArtWalkSJ|southfirstfridays.com|https://www.southfirstfridays.com/wp-json/wp/v2/posts?categories=4&per_page=15",
@@ -358,7 +358,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 34,
+      "failureStreak": 35,
       "error": "MLS official schedule was not valid: 404"
     },
     {
@@ -448,7 +448,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 57,
+      "failureStreak": 58,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
@@ -456,10 +456,10 @@
       "name": "Gamble Garden",
       "method": "tribe",
       "mode": "direct",
-      "status": "ok",
-      "eventCount": 2,
-      "failureStreak": 0,
-      "error": ""
+      "status": "failed",
+      "eventCount": 0,
+      "failureStreak": 1,
+      "error": "fetch failed"
     },
     {
       "key": "Symphony San Jose|symphonysanjose.org|https://www.symphonysanjose.org/attend/2026-2027-season/concerts-2026-2027/",
@@ -586,10 +586,10 @@
       "name": "Google Visitor Experience",
       "method": "google-visitor-events",
       "mode": "direct",
-      "status": "ok",
-      "eventCount": 4,
-      "failureStreak": 0,
-      "error": ""
+      "status": "failed",
+      "eventCount": 0,
+      "failureStreak": 1,
+      "error": "fetch failed"
     },
     {
       "key": "The Village at San Antonio Center|villageatsanantoniocenter.com|https://villageatsanantoniocenter.com/events/",
@@ -618,7 +618,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 46,
+      "failureStreak": 47,
       "error": "Wix official event list was not valid: 200"
     },
     {
@@ -877,7 +877,7 @@
       "method": "santana-row",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 3,
+      "eventCount": 4,
       "failureStreak": 0,
       "error": ""
     },
@@ -1025,7 +1025,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 26,
+      "failureStreak": 27,
       "error": "Annual festival official page was not valid: 404"
     },
     {
@@ -1043,10 +1043,10 @@
       "name": "Hiller Aviation Museum",
       "method": "tribe",
       "mode": "direct",
-      "status": "ok",
-      "eventCount": 38,
-      "failureStreak": 0,
-      "error": ""
+      "status": "failed",
+      "eventCount": 0,
+      "failureStreak": 1,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "key": "CuriOdyssey|curiodyssey.org|https://curiodyssey.org/wp-json/tribe/events/v1/events?per_page=50",
@@ -1082,37 +1082,37 @@
   "alerts": [
     {
       "name": "Cinemark Century Oakridge 20",
-      "failureStreak": 124,
-      "error": "Cinemark official showtimes were not valid: 403"
+      "failureStreak": 125,
+      "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark Century Great Mall 20",
-      "failureStreak": 124,
-      "error": "Cinemark official showtimes were not valid: 403"
+      "failureStreak": 125,
+      "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark CineArts Santana Row",
-      "failureStreak": 124,
-      "error": "Cinemark official showtimes were not valid: 403"
+      "failureStreak": 125,
+      "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "San Jose Earthquakes",
-      "failureStreak": 34,
+      "failureStreak": 35,
       "error": "MLS official schedule was not valid: 404"
     },
     {
       "name": "City of Los Altos Parks & Recreation",
-      "failureStreak": 57,
+      "failureStreak": 58,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
       "name": "365 Night Market",
-      "failureStreak": 46,
+      "failureStreak": 47,
       "error": "Wix official event list was not valid: 200"
     },
     {
       "name": "South Bay Clean Creeks Coalition",
-      "failureStreak": 26,
+      "failureStreak": 27,
       "error": "Annual festival official page was not valid: 404"
     }
   ],
@@ -1120,7 +1120,7 @@
     "usable-official-description": {
       "before": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 328,
+        "San José Public Library": 331,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
@@ -1138,25 +1138,24 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 327,
+        "San José Public Library": 330,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
@@ -1174,19 +1173,18 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
@@ -1194,7 +1192,7 @@
     "not-closure": {
       "before": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 327,
+        "San José Public Library": 330,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
@@ -1212,25 +1210,24 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 327,
+        "San José Public Library": 330,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
@@ -1248,19 +1245,18 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
@@ -1268,7 +1264,7 @@
     "not-routine-venue-access": {
       "before": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 327,
+        "San José Public Library": 330,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
@@ -1286,25 +1282,24 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 327,
+        "San José Public Library": 330,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
@@ -1322,19 +1317,18 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
@@ -1342,7 +1336,7 @@
     "not-routine-support-service": {
       "before": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 327,
+        "San José Public Library": 330,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
@@ -1360,30 +1354,29 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 277,
+        "San José Public Library": 281,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 391,
+        "Santa Clara County Library District": 392,
         "City of Cupertino": 8,
         "Gilroy Gardens": 7,
         "Foothill College": 11,
@@ -1396,19 +1389,18 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
@@ -1416,12 +1408,12 @@
     "available": {
       "before": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 277,
+        "San José Public Library": 281,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 391,
+        "Santa Clara County Library District": 392,
         "City of Cupertino": 8,
         "Gilroy Gardens": 7,
         "Foothill College": 11,
@@ -1434,30 +1426,29 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 277,
+        "San José Public Library": 281,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 391,
+        "Santa Clara County Library District": 392,
         "City of Cupertino": 8,
         "Gilroy Gardens": 7,
         "Foothill College": 11,
@@ -1470,19 +1461,18 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
@@ -1490,12 +1480,12 @@
     "family-relevant": {
       "before": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 277,
+        "San José Public Library": 281,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 391,
+        "Santa Clara County Library District": 392,
         "City of Cupertino": 8,
         "Gilroy Gardens": 7,
         "Foothill College": 11,
@@ -1508,30 +1498,29 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 277,
+        "San José Public Library": 281,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 391,
+        "Santa Clara County Library District": 392,
         "City of Cupertino": 8,
         "Gilroy Gardens": 7,
         "Foothill College": 11,
@@ -1544,19 +1533,18 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
@@ -1564,12 +1552,12 @@
     "quality-reviewed": {
       "before": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 277,
+        "San José Public Library": 281,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 6,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 391,
+        "Santa Clara County Library District": 392,
         "City of Cupertino": 8,
         "Gilroy Gardens": 7,
         "Foothill College": 11,
@@ -1582,30 +1570,29 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 2,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 3,
+        "Santana Row": 4,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
         "Palo Alto City Library": 181,
-        "San José Public Library": 264,
+        "San José Public Library": 269,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 7,
         "City of Palo Alto": 6,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 319,
+        "Santa Clara County Library District": 321,
         "City of Cupertino": 8,
         "Gilroy Gardens": 6,
         "Foothill College": 11,
@@ -1618,40 +1605,38 @@
         "San Jose Barracuda": 24,
         "Filoli Historic House & Garden": 1,
         "Montalvo Arts Center": 1,
-        "Gamble Garden": 2,
         "Symphony San Jose": 16,
         "San Jose Theaters": 23,
         "Chinese Historical & Cultural Project": 2,
-        "Google Visitor Experience": 4,
         "San José Made": 1,
-        "Santana Row": 2,
+        "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 38,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "Computer History Museum": 2,
+        "Google Visitor Experience": 4,
+        "Gamble Garden": 2,
+        "Hiller Aviation Museum": 9,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
     }
   },
   "paloAltoChildrensTheatreEnrichment": {
-    "checkedAt": "2026-11-30T19:27:55.626Z",
+    "checkedAt": "2026-12-01T02:06:38.383Z",
     "enriched": 5
   },
   "canonicalDetailEnrichment": {
     "frameworkVersion": "canonical-detail-enrichment-v1",
-    "checkedAt": "2026-11-30T19:27:55.626Z",
-    "enriched": 469,
-    "cached": 10,
+    "checkedAt": "2026-12-01T02:06:38.383Z",
+    "enriched": 462,
+    "cached": 12,
     "identity-mismatch": 25,
-    "fetch-blocked": 56,
-    "fetch-failed": 1,
+    "fetch-blocked": 66,
     "fieldUpdates": {
-      "place": 265,
-      "description": 380,
-      "endDateValue": 365,
+      "place": 262,
+      "description": 374,
+      "endDateValue": 362,
       "address": 15,
       "dateValue": 2,
       "image": 2,
@@ -1660,36 +1645,35 @@
   },
   "officialImageEnrichment": {
     "frameworkVersion": "official-image-enrichment-v2",
-    "checkedAt": "2026-11-30T19:27:55.626Z",
-    "official": 452,
-    "missing": 4,
-    "failure:no_verified_official_image_candidate": 4,
-    "unclassified": 100,
+    "checkedAt": "2026-12-01T02:06:38.383Z",
+    "official": 445,
+    "missing": 3,
+    "failure:no_verified_official_image_candidate": 3,
+    "unclassified": 112,
     "generated-editorial": 1
   },
   "editorialCoverGeneration": {
     "frameworkVersion": "editorial-cover-v1",
-    "checkedAt": "2026-11-30T19:27:55.626Z",
-    "generated": 5,
+    "checkedAt": "2026-12-01T02:06:38.383Z",
+    "generated": 4,
     "byReason": {
-      "no_verified_official_image_candidate": 4,
+      "no_verified_official_image_candidate": 3,
       "refresh-generated-editorial": 1
     },
     "byPreset": {
       "performance": 2,
-      "science": 1,
       "community": 1,
       "outdoor": 1
     }
   },
   "publishedSourceCounts": {
     "Santa Clara County Library District": 167,
-    "San José Public Library": 200,
+    "San José Public Library": 207,
     "CuriOdyssey": 2,
     "The Great Dickens Christmas Fair": 1,
     "Christmas in the Park": 1,
     "Filoli Historic House & Garden": 1,
-    "Santana Row": 2,
+    "Santana Row": 3,
     "Palo Alto City Library": 51,
     "City of Palo Alto": 4,
     "San Jose Barracuda": 24,
@@ -1702,7 +1686,7 @@
     "Gamble Garden": 2,
     "Gilroy Gardens": 3,
     "City of Cupertino": 8,
-    "Hiller Aviation Museum": 13,
+    "Hiller Aviation Museum": 9,
     "San Jose Sharks": 27,
     "Peninsula Youth Theatre": 8,
     "San José Made": 1,
@@ -1719,16 +1703,16 @@
   },
   "officialImageMirror": {
     "frameworkVersion": "official-image-mirror-v1",
-    "checkedAt": "2026-11-30T19:29:42.448Z",
+    "checkedAt": "2026-12-01T02:08:25.925Z",
     "configuredSources": 1,
     "mirroredEvents": 5,
     "mirroredAssets": 4,
     "failures": []
   },
   "publishedImageCoverage": {
-    "checkedAt": "2026-11-30T19:29:43.196Z",
-    "officialOrSource": 550,
-    "illustration": 10,
+    "checkedAt": "2026-12-01T02:08:27.229Z",
+    "officialOrSource": 562,
+    "illustration": 15,
     "missing": 0,
     "unresolvedOfficial": [
       {
@@ -1749,6 +1733,31 @@
       {
         "id": "editorial-sunnyvale-breakfast-with-santa-2026",
         "title": "Breakfast with Santa – Sunnyvale",
+        "reason": "no_loadable_event_image"
+      },
+      {
+        "id": "editorial-dec5-2026-cmt-come-from-away",
+        "title": "Come From Away (CMT San Jose)",
+        "reason": "no_loadable_event_image"
+      },
+      {
+        "id": "editorial-dec5-2026-campbell-carol-lights",
+        "title": "Carol of Lights Celebration",
+        "reason": "detail_http_403"
+      },
+      {
+        "id": "editorial-dec5-2026-morgan-hill-holiday-parade",
+        "title": "Morgan Hill Holiday Lights Parade & Tree Lighting",
+        "reason": "no_loadable_event_image"
+      },
+      {
+        "id": "editorial-dec5-2026-sunnyvale-tree-lighting",
+        "title": "Sunnyvale Holiday Tree Lighting Celebration",
+        "reason": "no_loadable_event_image"
+      },
+      {
+        "id": "editorial-dec5-2026-santana-row-snow",
+        "title": "Snow Showers at Santana Row",
         "reason": "no_loadable_event_image"
       },
       {
@@ -1782,6 +1791,6 @@
         "reason": "detail_http_403"
       }
     ],
-    "generated": 10
+    "generated": 15
   }
 }
