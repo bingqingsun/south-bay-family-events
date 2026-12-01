@@ -2053,7 +2053,10 @@
     "verifiedAt": "2026-12-01T00:00:00Z",
     "seasonalTheme": "winter-holidays",
     "costSource": "Downtown Campbell Business Association official event page",
-    "costEvidence": "Official event listing states FREE."
+    "costEvidence": "Official event listing states FREE.",
+    "image": "https://www.downtowncampbell.com/sites/default/files/uploads/users/1/images/carolfolights2026-banner.jpg",
+    "imageSourceUrl": "https://www.downtowncampbell.com/event/carol-of-lights",
+    "replaceExisting": true
   },
   {
     "id": "editorial-dec5-2026-los-gatos-holiday-parade",
@@ -2075,7 +2078,10 @@
     "costLabel": "费用未注明",
     "registrationStatus": "unknown",
     "verifiedAt": "2026-12-01T00:00:00Z",
-    "seasonalTheme": "winter-holidays"
+    "seasonalTheme": "winter-holidays",
+    "image": "https://chambermaster.blob.core.windows.net/images/customers/286/members/1160/events/17567/EVENT_PHOTO/Parade_Logo.png",
+    "imageSourceUrl": "https://www.losgatoschamber.com/events/details/annual-children-s-christmas-holidays-parade-12-05-2026-17568",
+    "replaceExisting": true
   },
   {
     "id": "editorial-dec5-2026-smuin-christmas-ballet",
@@ -2116,7 +2122,10 @@
         "dateValue": "2026-12-06T14:00",
         "endDateValue": "2026-12-06T16:00"
       }
-    ]
+    ],
+    "image": "https://www.smuinballet.org/app/uploads/Website-Page-List-Images-400x300-9.png",
+    "imageSourceUrl": "https://www.smuinballet.org/events/christmas-ballet-2026/",
+    "replaceExisting": true
   },
   {
     "id": "editorial-dec5-2026-gamble-winter-marketplace",
@@ -2140,7 +2149,10 @@
     "verifiedAt": "2026-12-01T00:00:00Z",
     "seasonalTheme": "winter-holidays",
     "costSource": "Gamble Garden official event page",
-    "costEvidence": "The official festival page explicitly states free admission for children ages 12 and under; other admission prices are not listed."
+    "costEvidence": "The official festival page explicitly states free admission for children ages 12 and under; other admission prices are not listed.",
+    "image": "https://www.gamblegarden.org/wp-content/uploads/2026/09/251206_112956-e1790359194364.jpg",
+    "imageSourceUrl": "https://www.gamblegarden.org/winter/marketplace/",
+    "replaceExisting": true
   },
   {
     "id": "editorial-dec5-2026-cmt-come-from-away",
@@ -2183,7 +2195,9 @@
         "dateValue": "2026-12-06T18:00"
       }
     ],
-    "replaceExisting": true
+    "replaceExisting": true,
+    "image": "https://www.cmtsj.org/wp-content/uploads/2026/07/ComeFromAway_final.jpg",
+    "imageSourceUrl": "https://www.cmtsj.org/come-from-away/"
   },
   {
     "id": "editorial-dec5-2026-gilroy-holiday-festival",
@@ -2208,7 +2222,9 @@
     "seasonalTheme": "winter-holidays",
     "costSource": "Gilroy Downtown Association official event page",
     "costEvidence": "Official organizer event page states FREE • FAMILY-FRIENDLY.",
-    "replaceExisting": true
+    "replaceExisting": true,
+    "image": "https://downtowngilroy.com/wp-content/uploads/2026/07/Gilroy-holiday-parade-FLOAT.jpg",
+    "imageSourceUrl": "https://downtowngilroy.com/events/holidayfestival/"
   },
   {
     "id": "editorial-dec5-2026-morgan-hill-holiday-parade",
@@ -2233,7 +2249,9 @@
     "seasonalTheme": "winter-holidays",
     "costSource": "Morgan Hill Kiwanis official event page",
     "costEvidence": "Visit Morgan Hill official tourism listing says parade attendance is free.",
-    "replaceExisting": true
+    "replaceExisting": true,
+    "image": "https://morganhillkiwanis.org/data/files/holiday-parade/parade-pictures/2023holidayparadesanta1.jpg",
+    "imageSourceUrl": "https://morganhillkiwanis.org/holiday-parade-2026"
   },
   {
     "id": "editorial-dec5-2026-santana-row-snow",
@@ -2277,7 +2295,10 @@
         "dateValue": "2026-12-26T18:00",
         "endDateValue": "2026-12-26T20:00"
       }
-    ]
+    ],
+    "image": "https://santanarow.com/wp-content/uploads/2025/10/112520©thanephelan-SantanaRow-SnowFlurries-8-scaled.jpg",
+    "imageSourceUrl": "https://santanarow.com/event/snow-showers/",
+    "replaceExisting": true
   },
   {
     "id": "editorial-dec5-2026-sunnyvale-tree-lighting",
