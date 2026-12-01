@@ -1,7 +1,7 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-01T02:08:36.745Z",
+  "generatedAt": "2026-12-01T04:02:37.561Z",
   "generatedForDate": "2026-11-30",
   "batch": 1,
   "totalBatches": 1,
@@ -293,6 +293,32 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b0e2dcfc3c08a003368a0f7",
+      "dateValue": "2026-12-12T15:00",
+      "endDateValue": "2026-12-12T17:00",
+      "title": "Music Bingo for Teens",
+      "description": "Play music guessing games and trivia and compete against your friends for prizes.Register to reserve your spot; walk-ins welcome as space allows.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0e2dcfc3c08a003368a0f7",
+      "status": "missing",
+      "sourceFingerprint": "351f03271a70206c6c4a74d73995937ac2ce78de72d9f93e5ffa6be9ea70dd40",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b0e2ddcc3c08a003368a15d",
+      "dateValue": "2026-12-13T14:00",
+      "endDateValue": "2026-12-13T16:00",
+      "title": "Holiday Cards and Ornaments for Adults and Teens",
+      "description": "Make your own greeting cards to keep or send to loved ones this winter, and make a keepsake ornament to decorate your home or gift to a friend.All materials and tools provided.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0e2ddcc3c08a003368a15d",
+      "status": "missing",
+      "sourceFingerprint": "1834c4979ef4cae9fa78e6f141722c9aac6050ad53ffd5e7348f24108a794eba",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "santana-1e262fd207a0b97d",
       "dateValue": "2026-12-14",
       "endDateValue": "2026-12-14T23:59:59",
@@ -302,6 +328,32 @@
       "sourceUrl": "https://santanarow.com/event/light-the-world-giving-machines-kickoff/",
       "status": "missing",
       "sourceFingerprint": "a83101b133abda36478163ca588d387386d729bc19d956c1a89d71d05fc928a1",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b0e2de2c3c08a003368a15f",
+      "dateValue": "2026-12-14T17:30",
+      "endDateValue": "2026-12-14T19:00",
+      "title": "Holiday Cookie Decorating for Teens",
+      "description": "Decorate your own delicious holiday cookies to spread cheer this winter!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0e2de2c3c08a003368a15f",
+      "status": "missing",
+      "sourceFingerprint": "12ae054b7beb0e38479bf9ddf293a7cc9e8b2ca872252646a79a664708edb69e",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b0e2ddf7716d90049f1564a",
+      "dateValue": "2026-12-19T11:00",
+      "endDateValue": "2026-12-19T12:30:00",
+      "title": "LEGO Competition for Teens",
+      "description": "Ready to test your skills in a practical experiment?",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0e2ddf7716d90049f1564a",
+      "status": "missing",
+      "sourceFingerprint": "c93ef4c633fae9b1c78eb6aba1bd7d6f9d9e461d83cc1440b24de85906216fa0",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -328,19 +380,6 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6a68e7ebe9de6536001ed074",
       "status": "missing",
       "sourceFingerprint": "0296154c4dc057f9a3b2631d40d8d8b2bda84a926295bbdc1aa019e4ea71ca11",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a760e36e30fe4845967b5ea",
-      "dateValue": "2027-01-25T15:00",
-      "endDateValue": "2027-01-25T15:30:00",
-      "title": "Bookcaterpillars Book Club for Grades K-1",
-      "description": "We will read the book together during book club, but feel free to read it ahead of time if you'd like.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6a760e36e30fe4845967b5ea",
-      "status": "missing",
-      "sourceFingerprint": "791b9c9f90cbf1a4a75eadff02c65cf4488eb6bc95e4ddb6ce3ca8553e741f7b",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }
