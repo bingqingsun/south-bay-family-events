@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official-source verified December 5–6 South Bay weekend discoveries",
+  "entries": [
+    {
+      "id": "editorial-dec5-2026-campbell-carol-lights",
+      "title": "Campbell 圣诞灯光嘉年华",
+      "description": "到 Campbell 市中心参加冬季庆典，与圣诞老人见面，体验小动物互动、手工、彩绘、充气游乐设施，并欣赏音乐和社区表演。",
+      "sourceFingerprint": "08bdaa0fdc04eac5cfe41dd4b5a0486064a02c3aabe8dd6f5f74aba0ab4563a3",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": "editorial-dec5-2026-los-gatos-holiday-parade",
+      "title": "Los Gatos 儿童圣诞与节日游行",
+      "description": "在 Los Gatos 市中心观看第 70 届儿童节日游行，风雨无阻。",
+      "sourceFingerprint": "cc501b18513e67554a98a1632ad29511cd227d4f96ba76cf7c949f34f89e26de",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": "editorial-dec5-2026-smuin-christmas-ballet",
+      "title": "Smuin 圣诞芭蕾",
+      "description": "到 Mountain View 艺术中心欣赏 Smuin 的节日芭蕾，演出约 两小时，含一次中场休息。",
+      "sourceFingerprint": "2955e851971462e2cb97ef6ebfcf60619bbc8dbf5b2331b63c1557322736e52a",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": "editorial-dec5-2026-gamble-winter-marketplace",
+      "title": "Gamble Garden 冬季节庆市集",
+      "description": "在 Gamble Garden 逛节日礼品与园艺市集，现场有超过 30 家摊位。12 岁及以下儿童免费入场。",
+      "sourceFingerprint": "27daad68f9d6d062c4bfe3dbf8a6ecd1946770ee22a85698397d74a50fbeaf7e",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": "editorial-dec5-2026-cmt-come-from-away",
+      "title": "CMT 音乐剧《Come From Away》",
+      "description": "观看以 2001 年的 9/11 事件为背景的音乐剧：纽芬兰甘德镇居民接待了航班改降后的旅客。演出由两组演员呈现。",
+      "sourceFingerprint": "d9d2d51473ed4dea751cc1a918fc4b3f75ccde390f2162c8229c5f40d428b6a3",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": "editorial-dec5-2026-gilroy-holiday-festival",
+      "title": "Gilroy 市中心节日庆典与游行",
+      "description": "参加 Gilroy 市中心的节日庆典，体验儿童糖果活动，欣赏当地表演、节日游行和圣诞树亮灯，并与圣诞老人见面。",
+      "sourceFingerprint": "7bd2bd042069ce90488aa028761958a56ea36a5b8678cd7c258f054b5adfb11a",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": "editorial-dec5-2026-morgan-hill-holiday-parade",
+      "title": "Morgan Hill 节日灯光游行与亮灯",
+      "description": "观看灯饰花车沿 Monterey Road 行进，随后与圣诞老人及市长一同迎接社区圣诞树亮灯。",
+      "sourceFingerprint": "cac0b8e27ea1e58e9d488d54e96534f0ccfd1984aeae3954fb5f9ab4cb5b8f9c",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": "editorial-dec5-2026-santana-row-snow",
+      "title": "Santana Row 飘雪时刻",
+      "description": "十二月的周六晚上，在 Santana Row 的 Park Valencia 欣赏每隔 30 分钟一次的飘雪和节日音乐。",
+      "sourceFingerprint": "51deeb6eca0cca793db3d445cab08c169418850c75b04d6ba3cba73f931b0518",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "id": "editorial-dec5-2026-sunnyvale-tree-lighting",
+      "title": "Sunnyvale 节日圣诞树亮灯庆典",
+      "description": "前往 Murphy Avenue 旁的 Redwood Square Park，参加 Sunnyvale 第 27 届节日圣诞树亮灯庆典。",
+      "sourceFingerprint": "72a618f0cd93ebb9143c3f040031b0b49d11d43a4520af4fda004666c58c7315",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-01T00:00:00Z"
+    }
+  ]
+}
