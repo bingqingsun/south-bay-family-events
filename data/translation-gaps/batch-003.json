@@ -1,63 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-03T07:47:56.712Z",
-  "generatedForDate": "2026-12-02",
+  "generatedAt": "2026-12-03T16:55:35.242Z",
+  "generatedForDate": "2026-12-03",
   "batch": 3,
   "totalBatches": 4,
   "entries": [
-    {
-      "id": "rss-6ae0f1f1035faf0033df689d",
-      "dateValue": "2026-12-10T16:00",
-      "endDateValue": "2026-12-10T17:00",
-      "title": "STEM Club: Paper Circuit Kinaras",
-      "description": "This week we'll learn about Kwanzaa and circuits.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae0f1f1035faf0033df689d",
-      "status": "missing",
-      "sourceFingerprint": "3f0e6e79831902eb2cb6fdd836d6abed47e96010a0a6e196de53919e73ee0f91",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ad126ace06996003a83c27b",
-      "dateValue": "2026-12-10T16:30",
-      "endDateValue": "2026-12-10T17:30",
-      "title": "Visit from Santa Claus",
-      "description": "We recommend you bring your camera or phone to capture the magic.nbsp;Every child who attends can choose a free book.\\nSanta will need to return to his workshop at 5:30 p.m. and will try to accommodate as many children as possible.\\nFree.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad126ace06996003a83c27b",
-      "status": "missing",
-      "sourceFingerprint": "b8e6d4caee6ccaf956ed0b2f7d17edcf76a7063e308fb0039870f73392896ab5",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a73812b3f18b57d52339cac",
-      "dateValue": "2026-12-10T17:00",
-      "endDateValue": "2026-12-10T18:30",
-      "title": "Mending Workshop",
-      "description": "Bring in 1-2 items of clothing you would like to mend, and receive hands-on sewing instruction.\\nnbsp;Alterations Mending:nbsp;\\nreplace buttonsfix tears or holesshorten hemscover stains more\\nLimited colors of thread, fabric scraps, and buttons available.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a73812b3f18b57d52339cac",
-      "status": "missing",
-      "sourceFingerprint": "cc094efac334e61ad82164b9d4bb919bfac40b0c71db49010d3633a7846e7068",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b0f13fc14ad16002cb78f46",
-      "dateValue": "2026-12-11T13:00",
-      "endDateValue": "2026-12-11T19:00",
-      "title": "3D Printing Open Hours",
-      "description": "All prints are free and must meet the criteria above and below.\\nRegistration is required.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f13fc14ad16002cb78f46",
-      "status": "missing",
-      "sourceFingerprint": "b6247a08614635309fe2a9309f614c0af68312ed4ee15bcb9b7ecbc00923b6ac",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6ae52bfa9dbc2b002c92432b",
       "dateValue": "2026-12-11T15:00",
@@ -228,6 +176,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b0e2c38815fe002b5c5f477",
+      "dateValue": "2026-12-12T10:00",
+      "endDateValue": "2026-12-12T15:00",
+      "title": "Friends of the Berryessa Branch Library Book Sale",
+      "description": "Come support your local library branch and find new literary treasures for yourself!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0e2c38815fe002b5c5f477",
+      "status": "missing",
+      "sourceFingerprint": "2f5ae4670e587ce101b6f82d4cf3c6294f696847d6f0e0d6e4846ec0fe6a88cf",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6ae9277aebad22004549d8e3",
       "dateValue": "2026-12-12T10:00",
       "endDateValue": "2026-12-12T15:00",
@@ -250,6 +211,32 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae236cb035faf0033dfb037",
       "status": "missing",
       "sourceFingerprint": "6a7e07ea51dbdc05ad96fa65710c9a83e97b75c7a6cc9e2906b9a99ff70d32dd",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-690e9c8c886bb73600b9c823",
+      "dateValue": "2026-12-12T10:30",
+      "endDateValue": "2026-12-12T11:30",
+      "title": "Reading to Furry Friends",
+      "description": "\\nChildren are invited to practice reading to gentle, trained assistance dogs who love books!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/690e9c8c886bb73600b9c823",
+      "status": "missing",
+      "sourceFingerprint": "42d19b8685029535a1c6bc99080a493fcc09e059d4fdcbab5096409b7179e063",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-696ab8512c65973d0018455b",
+      "dateValue": "2026-12-12T10:30",
+      "endDateValue": "2026-12-12T11:30",
+      "title": "Storytime with AAC",
+      "description": "Enhance your child's communication with \"Storytime with AAC\"!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/696ab8512c65973d0018455b",
+      "status": "missing",
+      "sourceFingerprint": "9ea6e7f5fea168cc3a840ece7f7d72a3ab3b50f9d47ddf331b701e17f43763ed",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -384,22 +371,9 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6aca9c34fee2d21deb227119",
-      "dateValue": "2026-12-16T15:30",
-      "endDateValue": "2026-12-16T17:00",
-      "title": "Tween Dungeons and Dragons",
-      "description": "Our Winter Session is designed for players already familiar with the basics of the game.nbsp;Don't know how to play?",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6aca9c34fee2d21deb227119",
-      "status": "missing",
-      "sourceFingerprint": "84ff7297175bfcff1a4d27247c113e491c63c499b9b3d4dab1a53e33a45e3cc2",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
       "id": "rss-6b0f0463bc2a230033524d87",
       "dateValue": "2026-12-17T19:00",
-      "endDateValue": "2026-12-17T20:30",
+      "endDateValue": "2026-12-17T20:30:00",
       "title": "SOFIA Mission Highlights",
       "description": "In addition to its many scientific discoveries, it recruited and trained science teachers to participate in SOFIA flights.",
       "source": "Santa Clara County Library District",
@@ -412,7 +386,7 @@
     {
       "id": "rss-6afe44a76aae8314dad938e9",
       "dateValue": "2026-12-19T10:30",
-      "endDateValue": "2026-12-19T11:30",
+      "endDateValue": "2026-12-19T11:30:00",
       "title": "Make Your Own Seasonal Candles",
       "description": "In this class, local maker and textile artist Bea Byrne will guide you through designing and mixing your own personalized candles for the winter season.",
       "source": "Santa Clara County Library District",
@@ -425,7 +399,7 @@
     {
       "id": "rss-6b0e2ddf7716d90049f1564a",
       "dateValue": "2026-12-19T11:00",
-      "endDateValue": "2026-12-19T12:30",
+      "endDateValue": "2026-12-19T12:30:00",
       "title": "LEGO Competition for Teens",
       "description": "Ready to test your skills in a practical experiment?",
       "source": "Santa Clara County Library District",
@@ -453,11 +427,11 @@
       "dateValue": "2026-12-21",
       "endDateValue": "2026-12-27T23:59:59",
       "title": "Winter Grab and Go Craft for Adults and Teens: Watercolor Postcard",
-      "description": "\\nWeek 1: Watercolor Postcard\\nThis kit contains the supplies to make your own hand-painted watercolor postcard to send to a loved one and make their winter a little brighter.",
+      "description": "Week 1: Watercolor Postcard This kit contains the supplies to make your own hand-painted watercolor postcard to send to a loved one and make their winter a little brighter.",
       "source": "Santa Clara County Library District",
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b0f5ee2f73c4c0284f40ef1",
       "status": "missing",
-      "sourceFingerprint": "40188e3319ea77dfdbe7fe328807883271c4601b4803cbd61f8ea321bc2e2a0f",
+      "sourceFingerprint": "310aa0989f178b51ed03f005236799ec695b4d33832d3e7bb693799ecb3856fc",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -523,6 +497,32 @@
       "sourceUrl": "https://www.hiller.org/event/wind-racers/2027-01-17/",
       "status": "missing",
       "sourceFingerprint": "ca88a960eeb0cce0e4bf12186b66dafe931c67c2d40c055d208819ee523861bf",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6a03728bc7d3cd580058b77b",
+      "dateValue": "2027-01-19T11:00",
+      "endDateValue": "2027-01-19T11:30:00",
+      "title": "Mandarin Storytime",
+      "description": "Join us for fun stories, rhymes, fingerplays and songs in Mandarin!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6a03728bc7d3cd580058b77b",
+      "status": "missing",
+      "sourceFingerprint": "76ba3ee6d4461522c0944631c8af97fb804df44eb1d2646b8fea55b8c5b15ec2",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6a68e7ebe9de6536001ed074",
+      "dateValue": "2027-01-23T14:00",
+      "endDateValue": "2027-01-23T15:00:00",
+      "title": "Reading Buddies for Grades K-5",
+      "description": "Children can buddy up with a furry friend and read one on one from a favorite book.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6a68e7ebe9de6536001ed074",
+      "status": "missing",
+      "sourceFingerprint": "0296154c4dc057f9a3b2631d40d8d8b2bda84a926295bbdc1aa019e4ea71ca11",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

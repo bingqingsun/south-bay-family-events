@@ -1,37 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-03T07:47:56.712Z",
-  "generatedForDate": "2026-12-02",
+  "generatedAt": "2026-12-03T16:55:35.242Z",
+  "generatedForDate": "2026-12-03",
   "batch": 4,
   "totalBatches": 4,
   "entries": [
-    {
-      "id": "rss-6a03728bc7d3cd580058b77b",
-      "dateValue": "2027-01-19T11:00",
-      "endDateValue": "2027-01-19T11:30:00",
-      "title": "Mandarin Storytime",
-      "description": "Join us for fun stories, rhymes, fingerplays and songs in Mandarin!",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6a03728bc7d3cd580058b77b",
-      "status": "missing",
-      "sourceFingerprint": "76ba3ee6d4461522c0944631c8af97fb804df44eb1d2646b8fea55b8c5b15ec2",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a68e7ebe9de6536001ed074",
-      "dateValue": "2027-01-23T14:00",
-      "endDateValue": "2027-01-23T15:00:00",
-      "title": "Reading Buddies for Grades K-5",
-      "description": "Children can buddy up with a furry friend and read one on one from a favorite book.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6a68e7ebe9de6536001ed074",
-      "status": "missing",
-      "sourceFingerprint": "0296154c4dc057f9a3b2631d40d8d8b2bda84a926295bbdc1aa019e4ea71ca11",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6b0f504d12cb57004509d03a",
       "dateValue": "2027-01-25T10:30",
@@ -120,19 +94,6 @@
       "sourceUrl": "https://www.milb.com/san-jose/schedule",
       "status": "missing",
       "sourceFingerprint": "1becd9ff0c84badc117efbab401e04e818eda5a33d56ac11a1155e37e4943fa7",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6acf00fbebad220045453b2b",
-      "dateValue": "2027-04-17T15:00",
-      "endDateValue": "2027-04-17T17:00:00",
-      "title": "Community Threads: Earth Day Flower Pin",
-      "description": "In this hand sewing workshop, folks will learn how to make a flower pin that can be worn as a brooch or pinned to a bag/backpack.",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6acf00fbebad220045453b2b",
-      "status": "missing",
-      "sourceFingerprint": "bc8844f5b1c2839f47d14bf9c94ee48d8439454919aeb2088f40e60c08dc97ba",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-03T07:47:56.712Z",
-  "generatedForDate": "2026-12-02",
+  "generatedAt": "2026-12-03T16:55:35.242Z",
+  "generatedForDate": "2026-12-03",
   "batch": 1,
   "totalBatches": 4,
   "entries": [
@@ -47,16 +47,29 @@
     },
     {
       "id": "series-7fd1d8f6e9df7c9c",
-      "dateValue": "2026-12-02",
-      "endDateValue": "2026-12-02T23:59:59",
+      "dateValue": "2026-12-03",
+      "endDateValue": "2026-12-03T23:59:59",
       "title": "Winter Reading Scavenger Hunt",
       "description": "Find all the characters on the list to claim a prize at the front desk. \\nDon’t forget to sign up for SJPL’s Winter Reading.\\nFree.",
       "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f193df73c4c0284f3f224",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f193df73c4c0284f3f225",
       "status": "missing",
       "sourceFingerprint": "2271d7c2a716ba04843f9ee683ab4b8f2bc5d0513e45bbe3cf1f35a51882e690",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-bfd974eeca900878",
+      "dateValue": "2026-12-03T10:30",
+      "endDateValue": "2026-12-03T11:00:00",
+      "title": "Books and Boogie/Hora de cuentos",
+      "description": "Children and their caregivers are invited to enjoy engaging stories, playful rhymes, lively fingerplays, and music and movement activities that nurture early literacy skills.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6ab82b138cf597003f96b0cc",
+      "status": "stale",
+      "sourceFingerprint": "d6b33e0aebd10cd7cacfa4589360c37bda26467f0d3eb4d43d996d829cc76b42",
+      "priorTitleZh": "图书与律动双语故事会",
+      "priorDescriptionZh": "周四上午到 Gilroy 图书馆参加 Books and Boogie 故事会。"
     },
     {
       "id": "rss-68faec5706078d3600744ca6",
@@ -70,6 +83,19 @@
       "sourceFingerprint": "fbd140a908fd042adee87dc93131ff97fed8c962f0e8a8bffaf8de94b5e4d38e",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-409581efedb56afc",
+      "dateValue": "2026-12-03T16:00",
+      "endDateValue": "2026-12-03T17:00:00",
+      "title": "LEGO® Fun",
+      "description": "Bring your creativity and imagination to build unique models using our LEGO® pieces.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a4bcf2d4407827f8aa9a6cf",
+      "status": "stale",
+      "sourceFingerprint": "56e0ab906038494c3eef252ca4c1c713535155bff6a218dfed16366d5e6d797b",
+      "priorTitleZh": "乐高趣味搭建",
+      "priorDescriptionZh": "发挥创意和想象力，用馆内乐高积木搭建独特模型；5 岁以下儿童须由家长陪同。"
     },
     {
       "id": "stanford-2bee72c7c6a00f84",
@@ -96,6 +122,32 @@
       "sourceFingerprint": "b8cb2ad00ff33d80615fd11706f36fff773a26f2075eaaf2076cb1930bae717b",
       "priorTitleZh": "一起演奏节日音乐",
       "priorDescriptionZh": "认识音乐，并用 Boomwhackers 彩色音管一起演奏《Jingle Bells》等节日歌曲。欢迎所有年龄参加。"
+    },
+    {
+      "id": "rss-6aa33e794ea230006f339cd8",
+      "dateValue": "2026-12-03T17:30",
+      "endDateValue": "2026-12-03T18:30:00",
+      "title": "Cambrian Branch Teens Reach Meeting",
+      "description": "Teens who attend the meeting will be asked to sign in on a paper log for attendance.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6aa33e794ea230006f339cd8",
+      "status": "stale",
+      "sourceFingerprint": "96964cd2cb0abb0a42ad64b8303587aee02cbe6c311db046ecff0bb9cc9f65c1",
+      "priorTitleZh": "Cambrian 分馆青少年志愿者会议",
+      "priorDescriptionZh": "13–18 岁青少年可申请加入 Teens Reach、担任图书馆志愿者，并参加月度会议获得学校或社团服务时数。"
+    },
+    {
+      "id": "timely-0-1",
+      "dateValue": "2026-12-03T19:00",
+      "endDateValue": "2026-12-03T22:30:00",
+      "title": "Hip Hop Nutcracker - Broadway San Jose",
+      "description": "Just like the original, in The Hip Hop Nutcracker, Maria-Clara and the Nutcracker Prince go on a dream adventure battling a gang of mice, visiting the land of sweets and learning the lessons of the holiday season.",
+      "source": "San Jose Theaters",
+      "sourceUrl": "https://www.sanjose.org/theaters/events/hip-hop-nutcracker",
+      "status": "missing",
+      "sourceFingerprint": "95cbe860b27ff1e8eb37b8fe3ac95ec2ad47eee625a103f7ae325966ee607303",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
     },
     {
       "id": "series-60845ad2da8df525",
@@ -150,7 +202,7 @@
       "priorDescriptionZh": "漫步 Through the Looking Glass Woodland Garden 和 Faerie Village，与圣诞老人及雪橇、童话人物、踩高跷的女王合影；参与儿童手工和节日购物；在 Gnome Nom Cafe 享用热巧克力和甜点；还可以在 Big Top 帐篷下听故事、享用茶点。成人可获赠一杯香槟。现场布置了节日灯光，欢迎参观和购物。"
     },
     {
-      "id": "rss-6b0f12d26aa6bd003a31adec",
+      "id": "series-c128ee824d5dee26",
       "dateValue": "2026-12-05T10:00",
       "endDateValue": "2026-12-05T11:00",
       "title": "LEGO® Fun",
@@ -185,6 +237,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b10936d12cb5700450a1035",
       "status": "missing",
       "sourceFingerprint": "593c365d69c4d23f5174f47c84556141c96773340ec9836292e6da0699aa2fbd",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6ae13f7efee2d21deb263688",
+      "dateValue": "2026-12-05T15:00",
+      "endDateValue": "2026-12-05T16:00",
+      "title": "Reading to Children",
+      "description": "They are also welcome to practice reading to our volunteer.nbsp;Pre-registration is not required, and children may drop in to hear a story any time during the program.nbsp;\\nThis program is best suited for preschoolers and children in grades K to 3 and will be held in the Children's area.\\nFree.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae13f7efee2d21deb263688",
+      "status": "missing",
+      "sourceFingerprint": "a3791863ef713e2e9d0be4636e878d7ff80d2f98f06f85377eef48c1ac3e0e48",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -345,6 +410,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6a2311ff3233d28b1b2d124b",
+      "dateValue": "2026-12-07T17:30",
+      "endDateValue": "2026-12-07T18:30",
+      "title": "Family Storytime and Stay & Play",
+      "description": "Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a2311ff3233d28b1b2d124b",
+      "status": "missing",
+      "sourceFingerprint": "c7478f8231ddceaf8845ae9507b21fd6a89b5ea7f7714c09e81a3b3d0b555620",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-699f624cb0595799c09f6059",
       "dateValue": "2026-12-08T10:30",
       "endDateValue": "2026-12-08T11:00",
@@ -445,84 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/692e108051da852800c45919",
       "status": "missing",
       "sourceFingerprint": "0aa423e99280a1fe47129dd0a89ef321dbb9ada78a92f9c6c501a7238c722403",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ae1400729c3d6003332e563",
-      "dateValue": "2026-12-08T11:30",
-      "endDateValue": "2026-12-08T12:30",
-      "title": "Bilingual Toddler Storytime / Tiempo de Cuentos & Stay and Play",
-      "description": "Bilingual Toddler Storytime is designed for toddlers to engage in early literacy activities such as stories, rhymes, fingerplays, and movement.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae1400729c3d6003332e563",
-      "status": "missing",
-      "sourceFingerprint": "2f9944cf4cf14fa21566e1cbde09c95490b04af3233166d8d9c06b3979c1e10a",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6920f0c7dff9d93e00d12ee6",
-      "dateValue": "2026-12-08T12:00",
-      "endDateValue": "2026-12-08T14:00",
-      "title": "Las Madres Playgroup",
-      "description": "Children can play in a safe environment in the Rose Garden Librarynbsp;Community Room and parents can connect and find andnbsp;lend support to other parents in the Rose Garden and Downtown Sannbsp;José area.\\nThis is a free event.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6920f0c7dff9d93e00d12ee6",
-      "status": "missing",
-      "sourceFingerprint": "df6c0d69c3847b3a9868fa082ee626688c75322dfac668e04d5a1d39270d03ad",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a83713669166f088b92df7e",
-      "dateValue": "2026-12-08T15:15",
-      "endDateValue": "2026-12-08T16:15",
-      "title": "Origami for Kids",
-      "description": "Folding for FunOrigami Zoo",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a83713669166f088b92df7e",
-      "status": "missing",
-      "sourceFingerprint": "55dda1234851e34720b930abac8b92774f017b0c23fc2243df2dbae312cfda81",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6abc198f035faf0033d92bec",
-      "dateValue": "2026-12-08T16:00",
-      "endDateValue": "2026-12-08T17:00",
-      "title": "Educational Park Art Club",
-      "description": "Join us every Tuesday as we learn about an artist or art style, then make art of our own.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6abc198f035faf0033d92bec",
-      "status": "missing",
-      "sourceFingerprint": "9c2d5fcc0af4cf8232937067da5a99db4f0c756890aa8b8ac5681d802d843db8",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-69e7a8e8b1165a41a660aaae",
-      "dateValue": "2026-12-08T16:00",
-      "endDateValue": "2026-12-08T17:00",
-      "title": "Reading to Children with Ms. Lee",
-      "description": "Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/69e7a8e8b1165a41a660aaae",
-      "status": "missing",
-      "sourceFingerprint": "0e5bf5a47638882f56e6d5786d6d6662281b51c76a92c03d8d4e4d990cdeb767",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b04d134682b471c94d11ff8",
-      "dateValue": "2026-12-08T16:00",
-      "endDateValue": "2026-12-08T17:30",
-      "title": "Teen Foodies",
-      "description": "Food Crafting is a thing, and we do it monthly.\\nThis month: Craft your own hot chocolate recipe!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b04d134682b471c94d11ff8",
-      "status": "missing",
-      "sourceFingerprint": "7b03659c9ccc4d452a17d7e476a5808b6e24bba3de63802558ddbda9211c6bdb",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }
