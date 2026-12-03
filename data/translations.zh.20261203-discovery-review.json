@@ -29,6 +29,15 @@
       "status": "approved",
       "translationSource": "editorial-assistant-reviewed",
       "reviewedAt": "2026-12-03T16:45:00Z"
+    },
+    {
+      "id": "rss-6aca9c34fee2d21deb227119",
+      "title": "青少年《龙与地下城》",
+      "description": "9–12 岁且熟悉基础玩法的孩子，可在 Campbell 图书馆参加冬季《龙与地下城》系列活动；共 4 次，现已报满。",
+      "sourceFingerprint": "5ace64d1dbcfabd80ec27365b5aa2299a6a110cb431aa8adbdafd22d11b0887e",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-03T16:50:00Z"
     }
   ]
 }
