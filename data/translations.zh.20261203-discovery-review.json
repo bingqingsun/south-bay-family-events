@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official Hiller event discovery review on December 3, 2026",
+  "entries": [
+    {
+      "id": "editorial-hiller-starlight-nights-2026-12-18",
+      "title": "Hiller 星空之夜",
+      "description": "在 Hiller 航空博物馆观看室内星空剧场演示；天气允许时，还可在户外用望远镜观察月球和行星。",
+      "sourceFingerprint": "5d064fc8dcf06158299f49b717ddd77a2a253341cca6095f7032fd608c5946af",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-03T16:45:00Z"
+    },
+    {
+      "id": "editorial-hiller-open-cockpit-2026-12-26",
+      "title": "Hiller 开放驾驶舱日",
+      "description": "走进平时未开放的飞机驾驶舱，近距离探索飞行仪表与操纵装置。",
+      "sourceFingerprint": "ab8345dd8b8d7cbd62c0a1a0c293c1cd5b5baecf09a4bbaa54d323cc008f3a0c",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-03T16:45:00Z"
+    },
+    {
+      "id": "editorial-hiller-starlight-nights-2027-02-12",
+      "title": "Hiller 星空之夜",
+      "description": "在 Hiller 航空博物馆观看室内星空剧场演示；天气允许时，还可在户外用望远镜观察月球和行星。",
+      "sourceFingerprint": "5d064fc8dcf06158299f49b717ddd77a2a253341cca6095f7032fd608c5946af",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-03T16:45:00Z"
+    },
+    {
+      "id": "rss-6aca9c34fee2d21deb227119",
+      "title": "青少年《龙与地下城》",
+      "description": "9–12 岁且熟悉基础玩法的孩子，可在 Campbell 图书馆参加冬季《龙与地下城》系列活动；共 4 次，现已报满。",
+      "sourceFingerprint": "5ace64d1dbcfabd80ec27365b5aa2299a6a110cb431aa8adbdafd22d11b0887e",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-03T16:50:00Z"
+    }
+  ]
+}
