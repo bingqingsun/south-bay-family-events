@@ -1,11 +1,24 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-04T15:03:50.288Z",
-  "generatedForDate": "2026-12-04",
+  "generatedAt": "2026-12-05T15:48:29.522Z",
+  "generatedForDate": "2026-12-05",
   "batch": 2,
-  "totalBatches": 5,
+  "totalBatches": 6,
   "entries": [
+    {
+      "id": "rss-69e7a8e8b1165a41a660aaae",
+      "dateValue": "2026-12-08T16:00",
+      "endDateValue": "2026-12-08T17:00",
+      "title": "Reading to Children with Ms. Lee",
+      "description": "Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/69e7a8e8b1165a41a660aaae",
+      "status": "missing",
+      "sourceFingerprint": "0e5bf5a47638882f56e6d5786d6d6662281b51c76a92c03d8d4e4d990cdeb767",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6b04d134682b471c94d11ff8",
       "dateValue": "2026-12-08T16:00",
@@ -89,11 +102,11 @@
       "dateValue": "2026-12-09",
       "endDateValue": "2026-12-15T23:59:59",
       "title": "Grab and Go STEM Kit: Hovercraft",
-      "description": "This provides an opportunity to practice observation and other science investigation skills.\\nKits will be available during library open hours beginning Wednesday,nbsp; December 9 to Tuesday, December 15 while supplies last.nbsp;\\nFree.",
+      "description": "This provides an opportunity to practice observation and other science investigation skills.",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b109c14a2cc91003a51dbe1",
       "status": "missing",
-      "sourceFingerprint": "952996ae375555cf643ff54b274e0ce6da3986e9c6973855d7d7cfe783494f50",
+      "sourceFingerprint": "33dfe47df888b9379e5df1eed197b65c50f656d8e00397c125c82d9dc6a3ebee",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -510,19 +523,6 @@
       "sourceUrl": "https://paloalto.bibliocommons.com/events/69276b597eb3e430002638bd",
       "status": "missing",
       "sourceFingerprint": "c2b26a394e2a5152844d5c627c51d67e90dd7efb2e4b224b07702a099a8123bf",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a33121d1e67cd9cb33aa521",
-      "dateValue": "2026-12-10T10:30",
-      "endDateValue": "2026-12-10T11:00",
-      "title": "Family Storytime",
-      "description": "Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a33121d1e67cd9cb33aa521",
-      "status": "missing",
-      "sourceFingerprint": "ddbc75db51bf33f42d384da9e9ca9e786851a2de1c31ec36c4fbe84a76cd205a",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

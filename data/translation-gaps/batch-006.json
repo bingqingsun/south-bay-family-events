@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "generatedAt": "2026-12-05T15:48:29.522Z",
+  "generatedForDate": "2026-12-05",
+  "batch": 6,
+  "totalBatches": 6,
+  "entries": [
+    {
+      "id": "series-fc6c189cce1575f1",
+      "dateValue": "2027-02-03T16:30",
+      "endDateValue": "2027-02-03T17:30:00",
+      "title": "Year of Letters: Celebrate Connection Through Greeting Cards",
+      "description": "Join us at the library for Year of Letters, a heartwarming program where people come together to create and send greeting cards!",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b12246f7716d90049f21de0",
+      "status": "missing",
+      "sourceFingerprint": "034e97c0d3dd82c9b1fd1db3904015564ebbcfa44c245c89f3a4d0f32e72980d",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "mlb-866930",
+      "dateValue": "2027-04-02T19:00",
+      "endDateValue": "2027-04-02T23:00:00",
+      "title": "San Jose Giants vs Stockton Ports",
+      "description": "Official San Jose Giants home game against Stockton Ports at Excite Ballpark.",
+      "source": "San Jose Giants",
+      "sourceUrl": "https://www.milb.com/san-jose/schedule",
+      "status": "missing",
+      "sourceFingerprint": "1becd9ff0c84badc117efbab401e04e818eda5a33d56ac11a1155e37e4943fa7",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "mlb-866918",
+      "dateValue": "2027-04-03T17:00",
+      "endDateValue": "2027-04-03T21:00:00",
+      "title": "San Jose Giants vs Stockton Ports",
+      "description": "Official San Jose Giants home game against Stockton Ports at Excite Ballpark.",
+      "source": "San Jose Giants",
+      "sourceUrl": "https://www.milb.com/san-jose/schedule",
+      "status": "missing",
+      "sourceFingerprint": "1becd9ff0c84badc117efbab401e04e818eda5a33d56ac11a1155e37e4943fa7",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "mlb-866922",
+      "dateValue": "2027-04-04T13:00",
+      "endDateValue": "2027-04-04T17:00:00",
+      "title": "San Jose Giants vs Stockton Ports",
+      "description": "Official San Jose Giants home game against Stockton Ports at Excite Ballpark.",
+      "source": "San Jose Giants",
+      "sourceUrl": "https://www.milb.com/san-jose/schedule",
+      "status": "missing",
+      "sourceFingerprint": "1becd9ff0c84badc117efbab401e04e818eda5a33d56ac11a1155e37e4943fa7",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6acf00fbebad220045453b2b",
+      "dateValue": "2027-04-17T15:00",
+      "endDateValue": "2027-04-17T17:00:00",
+      "title": "Community Threads: Earth Day Flower Pin",
+      "description": "In this hand sewing workshop, folks will learn how to make a flower pin that can be worn as a brooch or pinned to a bag/backpack.",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6acf00fbebad220045453b2b",
+      "status": "missing",
+      "sourceFingerprint": "bc8844f5b1c2839f47d14bf9c94ee48d8439454919aeb2088f40e60c08dc97ba",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b11f96d6aa6bd003a325b7f",
+      "dateValue": "2027-04-18T13:00",
+      "endDateValue": "2027-04-18T16:00:00",
+      "title": "Earth and Arbor Day Festival",
+      "description": "Water bottle filling stations will be available in the Library and Art Center.",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b11f96d6aa6bd003a325b7f",
+      "status": "missing",
+      "sourceFingerprint": "4d27ef5c82913bfc700ca947613424d0ffbc924bbf87675da68f4bba855d688f",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    }
+  ]
+}
