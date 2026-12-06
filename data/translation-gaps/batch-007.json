@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "generatedAt": "2026-12-06T15:49:51.297Z",
+  "generatedForDate": "2026-12-06",
+  "batch": 7,
+  "totalBatches": 7,
+  "entries": [
+    {
+      "id": "rss-6a3313a0361280dd2264b89f",
+      "dateValue": "2027-04-22T10:30",
+      "endDateValue": "2027-04-22T11:00:00",
+      "title": "Bilingual Family Storytime: Celebrate Earth Day!",
+      "description": "Enjoy stories, songs, rhymes, and movement activities in Spanish and English.",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6a3313a0361280dd2264b89f",
+      "status": "missing",
+      "sourceFingerprint": "ef9d64e11fc2ea4d36cc7fbe91f96767aac60727d8d276144e7ceddccc0f34e2",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    }
+  ]
+}

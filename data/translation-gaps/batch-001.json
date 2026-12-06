@@ -1,10 +1,10 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-05T15:48:29.522Z",
-  "generatedForDate": "2026-12-05",
+  "generatedAt": "2026-12-06T15:49:51.297Z",
+  "generatedForDate": "2026-12-06",
   "batch": 1,
-  "totalBatches": 6,
+  "totalBatches": 7,
   "entries": [
     {
       "id": "filoli-a4ccc9c666303cfb",
@@ -47,12 +47,12 @@
     },
     {
       "id": "series-f15693e48eeb5db6",
-      "dateValue": "2026-12-05",
-      "endDateValue": "2026-12-05T23:59:59",
+      "dateValue": "2026-12-06",
+      "endDateValue": "2026-12-06T23:59:59",
       "title": "Winter Reading Scavenger Hunt",
       "description": "nbsp;Can you help us find them?",
       "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa18",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa19",
       "status": "missing",
       "sourceFingerprint": "c2edc65a665d75dc2677604cbf85682a916855600cde5f6555e84037692e693f",
       "priorTitleZh": "",
@@ -60,118 +60,66 @@
     },
     {
       "id": "series-288bc5cace8c59ad",
-      "dateValue": "2026-12-05",
-      "endDateValue": "2026-12-05T23:59:59",
+      "dateValue": "2026-12-06",
+      "endDateValue": "2026-12-06T23:59:59",
       "title": "Write a Letter to Santa",
       "description": "nbsp; Join us for a fun program of writing and sending a letter to Santa.nbsp; Children will learn how to write a letter and express their wishes.nbsp; For children 6+.\\nChildrennbsp;are invited tonbsp;write a letter to Santa through Dec 1-23 at Hillview.",
       "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b2d2ae0a8e0110bf9cb4",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b2d2ae0a8e0110bf9cb5",
       "status": "missing",
       "sourceFingerprint": "b0ab039e5a590a6223c45f54d29b72c39a2f6a0821abb190f6f10af203942922",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
     {
-      "id": "cupertino-e10251a39de8c936",
-      "dateValue": "2026-12-05T08:30",
-      "endDateValue": "2026-12-05T11:30:00",
-      "title": "Breakfast with Santa",
-      "description": "The elves will be cooking up some of delicious North Pole Pancakes and Santa will be posing for pictures.",
-      "source": "City of Cupertino",
-      "sourceUrl": "https://www.cupertino.gov/Parks-Recreation/Events/Breakfast-with-Santa",
+      "id": "rss-6aece6bc30b4d5b2f42beee4",
+      "dateValue": "2026-12-06T10:00",
+      "endDateValue": "2026-12-06T16:00",
+      "title": "Friends of the Milpitas Library Big Winter Book Sale",
+      "description": "All books are 50% off every Sunday.\\nAmazon Sales\\nWe have a large catalog of books for sale on Amazon, and we try to offer the lowest price for every title that we list.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6aece6bc30b4d5b2f42beee4",
       "status": "missing",
-      "sourceFingerprint": "01a002b4339a174bdeb2e56f49abb6517622dc7b71704f74995db46cb4c6c35b",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-e8147f9db0e2793d",
-      "dateValue": "2026-12-05T10:00",
-      "endDateValue": "2026-12-05T11:30",
-      "title": "Drop In for TinkerCad 3D Printing",
-      "description": "Learn the basicnbsp;design in Tinkercad and see your creation come to life with our 3D printer!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b2e6ae0a8e0110bf9cd0",
-      "status": "missing",
-      "sourceFingerprint": "4cc495d3cac1fddb0079b483966ca2ebd5c796e657c90ba7abdeac0d93611ae9",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-c128ee824d5dee26",
-      "dateValue": "2026-12-05T10:00",
-      "endDateValue": "2026-12-05T11:00",
-      "title": "LEGO® Fun",
-      "description": "Bring your creativity and imagination to build unique models using our LEGO®nbsp;and DUPLO®nbsp;pieces.Children under 5 must be accompanied by their parents as small LEGO® pieces can be choking hazards.For children and families.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f12d26aa6bd003a31adec",
-      "status": "missing",
-      "sourceFingerprint": "ef5773666276545040f2369839a5e6e11a860dd6663793fae37a77c7a992af8c",
+      "sourceFingerprint": "61bf6b7feb7c6ff22a15a39c1cd5f950990cdb391ff6bf617ab833f0a6e17c30",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
     {
       "id": "series-60845ad2da8df525",
-      "dateValue": "2026-12-05T11:15",
-      "endDateValue": "2026-12-05T14:35:00",
+      "dateValue": "2026-12-06T11:30",
+      "endDateValue": "2026-12-06T14:50:00",
       "title": "SPIDER-MAN: BRAND NEW BRAND NEW DAY",
-      "description": "PG13-rated movie screening at CineLux Plaza.",
+      "description": "PG13-rated movie screening at CineLux Almaden.",
       "source": "Official cinema listings",
-      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115019000048",
+      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-almaden-cafe-lounge/tickets/156482000043",
       "status": "missing",
-      "sourceFingerprint": "b6c44643f8dbe3fa129c61a8046d2932b2ae1b2e721842f0fa8656259f24205b",
+      "sourceFingerprint": "de4a97a0a6a940db0dba93d2688d911ce6a767bda8b4bbeea0a80f216deb6195",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
     {
-      "id": "paloalto-22779ae33b456587",
-      "dateValue": "2026-12-05T14:00",
-      "endDateValue": "2026-12-05T17:30:00",
+      "id": "rss-6af6203c899b610033133ef1",
+      "dateValue": "2026-12-06T13:00",
+      "endDateValue": "2026-12-06T17:00",
+      "title": "Friends of the Dr. Martin Luther King, Jr. Library Book Sale",
+      "description": "Come support your local library branch and find new literary treasures for yourself.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6af6203c899b610033133ef1",
+      "status": "missing",
+      "sourceFingerprint": "84321c1b75fada8140a8401ae62788b74b138793da059c15084065ef7a303035",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "paloalto-84ead12f6124b322",
+      "dateValue": "2026-12-06T14:00",
+      "endDateValue": "2026-12-06T17:30:00",
       "title": "Main Stage: A Year with Frog and Toad",
       "description": "Based on Arnold Lobel's well-loved books, this whimsical musical follows two great friends, the cheerful, popular Frog and the rather grumpy Toad, through four fun-filled seasons.",
       "source": "City of Palo Alto",
       "sourceUrl": "https://www.paloalto.gov/Events-Directory/Community-Services/Main-Stage-A-Year-with-Frog-and-Toad",
       "status": "missing",
       "sourceFingerprint": "66e7105331837a9a2d1444c57d0e42a43aedee4d21df77d6e1f5cae181c9fab1",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ae528269d27a00045549923",
-      "dateValue": "2026-12-05T14:30",
-      "endDateValue": "2026-12-05T15:00",
-      "title": "Fratello Marionettes: The North Pole Review",
-      "description": "Puppeteers perform in full view of the audience.nbsp;This event is part of our Winter Holidays and Christmas celebrations at the library.\\n",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae528269d27a00045549923",
-      "status": "stale",
-      "sourceFingerprint": "965f16c18b236bf87ba971d6d2d226f523837d91457a310103e7ae9f0bfab3f6",
-      "priorTitleZh": "Fratello Marionettes：《北极综艺秀》",
-      "priorDescriptionZh": "这场音乐木偶剧包括优雅的滑冰者 Crystal Chandelier、俄罗斯 Trepak 舞者高踢腿的活泼表演，以及三只炫目的杂技企鹅。"
-    },
-    {
-      "id": "series-0636d4d6025ec14e",
-      "dateValue": "2026-12-05T15:00",
-      "endDateValue": "2026-12-05T16:00",
-      "title": "Practice Spanish Speaking Skills for Spanish Language Learners",
-      "description": "This groupnbsp;is open to Spanish language learners from any background, whether you speak Spanish at home or are learning it for the first time.nbsp;\\nMeets weekly on Saturdays.\\n",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b10936d12cb5700450a1035",
-      "status": "missing",
-      "sourceFingerprint": "593c365d69c4d23f5174f47c84556141c96773340ec9836292e6da0699aa2fbd",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b0e2b53dd9a8c0062772927",
-      "dateValue": "2026-12-05T15:00",
-      "endDateValue": "2026-12-05T16:00",
-      "title": "STEM for Kids: Rockets",
-      "description": "Join us for a fun, hands-on STEM adventure as we explore rockets, discover how they work, and learn about building and launching them!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0e2b53dd9a8c0062772927",
-      "status": "missing",
-      "sourceFingerprint": "e5852c18cad53039d8824234607b4a8ecff895357b9d8bedd8f3d7da9e1b0e0c",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -208,7 +156,7 @@
       "title": "Hanukkah Celebration",
       "description": "Enjoy a festive evening featuring a menorah lighting, live music, and family-friendly activities that bring the spirit of the season to life.",
       "source": "Santana Row",
-      "sourceUrl": "https://santanarow.com/events/",
+      "sourceUrl": "https://santanarow.com/event/hanukkah-celebration/",
       "status": "missing",
       "sourceFingerprint": "f2d7cd9c2479ac22f4c916e32e8de6f2bfa46373ff9e927b69f631569e53dd50",
       "priorTitleZh": "",
@@ -241,7 +189,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a67cb469943bdf31ea202fd",
+      "id": "series-b63bfc3c86c048a1",
       "dateValue": "2026-12-07T15:30",
       "endDateValue": "2026-12-07T16:30",
       "title": "Game Zone",
@@ -267,7 +215,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6931d4246f9261360009395a",
+      "id": "series-2d7445fb8cd82ec7",
       "dateValue": "2026-12-07T16:00",
       "endDateValue": "2026-12-07T17:00",
       "title": "Chess Club for Kids",
@@ -280,17 +228,17 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a7e0ad9d4b10d0030064675",
+      "id": "series-74627d664908bb5f",
       "dateValue": "2026-12-07T16:00",
       "endDateValue": "2026-12-07T17:00",
       "title": "Chess for Beginners",
       "description": "\\nWhether you’re brand new to the game or looking to sharpen your skills, you’re invited to learn and play chess in a relaxed, supportive environment.",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a7e0ad9d4b10d0030064675",
-      "status": "missing",
+      "status": "stale",
       "sourceFingerprint": "9f6e8e022024cb216a2e90daf929d2cb8c2af2e86d27c7b270f4235b7e3fc3a5",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
+      "priorTitleZh": "国际象棋入门",
+      "priorDescriptionZh": "无论是第一次接触国际象棋，还是希望提高棋艺，都可以在轻松友好的环境中学习和对弈。"
     },
     {
       "id": "rss-6b049dc1e6adc81f2ab3d638",
@@ -306,7 +254,7 @@
       "priorDescriptionZh": "发挥创意，为自己独一无二的相框上色。"
     },
     {
-      "id": "rss-6a4c36cc4407827f8aa9ca53",
+      "id": "series-2a71f77b2e2421e7",
       "dateValue": "2026-12-07T16:30",
       "endDateValue": "2026-12-07T18:00",
       "title": "Crochet Club",
@@ -319,7 +267,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a655635f494c55649eb2dee",
+      "id": "series-96544df464e6e21e",
       "dateValue": "2026-12-07T16:30",
       "endDateValue": "2026-12-07T17:30",
       "title": "Knitting/Crocheting/Tatting/Bobbin Lace Club",
@@ -332,7 +280,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-69e7a8d9b1165a41a660a9e3",
+      "id": "series-41992ce9eb0c2584",
       "dateValue": "2026-12-07T17:00",
       "endDateValue": "2026-12-07T18:00",
       "title": "Cambrian Pokemon Club",
@@ -384,7 +332,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-69aa02ed6724c63d00f70212",
+      "id": "series-dc53dade5b19e68f",
       "dateValue": "2026-12-08T10:30",
       "endDateValue": "2026-12-08T11:00",
       "title": "Music & Movement",
@@ -397,7 +345,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-691fb8c1dff9d93e00d10dca",
+      "id": "series-4c05426f211c8bbd",
       "dateValue": "2026-12-08T11:00",
       "endDateValue": "2026-12-08T11:30",
       "title": "Family Storytime",
@@ -410,7 +358,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-68cdb1eb62a8786065c374de",
+      "id": "series-cf547fe68def7771",
       "dateValue": "2026-12-08T11:00",
       "endDateValue": "2026-12-08T12:00",
       "title": "Family Storytime + Stay & Play",
@@ -423,9 +371,9 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-694451baea69de6e0010492e",
+      "id": "series-07f9eb19903d4729",
       "dateValue": "2026-12-08T11:00",
-      "endDateValue": "2026-12-08T12:00:00",
+      "endDateValue": "2026-12-08T12:00",
       "title": "Family Storytime and Stay & Play",
       "description": "Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
       "source": "San José Public Library",
@@ -436,7 +384,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-693330536724c63d00e572c7",
+      "id": "series-ade49ee137941252",
       "dateValue": "2026-12-08T11:00",
       "endDateValue": "2026-12-08T12:00",
       "title": "Indoor Family Storytime with Stay and Play",
@@ -449,7 +397,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-677c54effea9b97171fe8f9b",
+      "id": "series-60daf8c372e984c5",
       "dateValue": "2026-12-08T11:00",
       "endDateValue": "2026-12-08T12:00",
       "title": "Infant & Toddler Storytime at Seven Trees",
@@ -462,15 +410,15 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-692e108051da852800c45919",
+      "id": "series-564c250512103438",
       "dateValue": "2026-12-08T11:00",
-      "endDateValue": "2026-12-08T12:30:00",
+      "endDateValue": "2026-12-08T12:30",
       "title": "Knit & Crochet Club",
-      "description": "Want to see what others are working on, refine your skills, talk about all things yarn, or learn how to knit or crochet?",
+      "description": "nbsp; Want to see what others are working on, refine your skills, talk about all things yarn, or learn how tonbsp;knit ornbsp;crochet?",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/692e108051da852800c45919",
       "status": "missing",
-      "sourceFingerprint": "a394194c580de3eee3a549acd3e9a8effa7093899f4f43fe89407fe20dc563d7",
+      "sourceFingerprint": "0aa423e99280a1fe47129dd0a89ef321dbb9ada78a92f9c6c501a7238c722403",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -488,7 +436,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6920f0c7dff9d93e00d12ee6",
+      "id": "series-ae05ba24947b97c7",
       "dateValue": "2026-12-08T12:00",
       "endDateValue": "2026-12-08T14:00",
       "title": "Las Madres Playgroup",
@@ -501,7 +449,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a83713669166f088b92df7e",
+      "id": "series-11dcc5aaa516a683",
       "dateValue": "2026-12-08T15:15",
       "endDateValue": "2026-12-08T16:15",
       "title": "Origami for Kids",
@@ -514,7 +462,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6abc198f035faf0033d92bec",
+      "id": "series-f8bf63f8da4f5d39",
       "dateValue": "2026-12-08T16:00",
       "endDateValue": "2026-12-08T17:00",
       "title": "Educational Park Art Club",
@@ -523,6 +471,58 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6abc198f035faf0033d92bec",
       "status": "missing",
       "sourceFingerprint": "9c2d5fcc0af4cf8232937067da5a99db4f0c756890aa8b8ac5681d802d843db8",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-69e7a8e8b1165a41a660aaae",
+      "dateValue": "2026-12-08T16:00",
+      "endDateValue": "2026-12-08T17:00",
+      "title": "Reading to Children with Ms. Lee",
+      "description": "Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/69e7a8e8b1165a41a660aaae",
+      "status": "missing",
+      "sourceFingerprint": "0e5bf5a47638882f56e6d5786d6d6662281b51c76a92c03d8d4e4d990cdeb767",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b04d134682b471c94d11ff8",
+      "dateValue": "2026-12-08T16:00",
+      "endDateValue": "2026-12-08T17:30",
+      "title": "Teen Foodies",
+      "description": "Food Crafting is a thing, and we do it monthly.\\nThis month: Craft your own hot chocolate recipe!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b04d134682b471c94d11ff8",
+      "status": "missing",
+      "sourceFingerprint": "7b03659c9ccc4d452a17d7e476a5808b6e24bba3de63802558ddbda9211c6bdb",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-a3c74170177a1973",
+      "dateValue": "2026-12-08T16:00",
+      "endDateValue": "2026-12-08T17:00",
+      "title": "Virtual Reality: Exploration & Experiences",
+      "description": "Learn how to use our virtual reality equipment, try a virtual reality experience for the first time, and then come back again to try one of our more immersive experiences, games, and puzzles.\\nThis event occurs every Thursday and is fornbsp;teensnbsp;ages 12 and up.\\nPlease note, the system may cause vertigo and disorientation.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a4bcff0541102b7fa8ab385",
+      "status": "missing",
+      "sourceFingerprint": "e1377fbd27c2fbd3d697c1c261aeebccc21f89066370b488cb7395e0dda869e6",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6a36f828c7d3cd580061b598",
+      "dateValue": "2026-12-08T16:30",
+      "endDateValue": "2026-12-08T17:30",
+      "title": "LEGO® Club",
+      "description": "Explore your creativity and utilize your engineering skills to build towers, spaceships, forts, and more withnbsp;LEGO® bricks.nbsp;\\nThis event is recommended for children 5 and older.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a36f828c7d3cd580061b598",
+      "status": "missing",
+      "sourceFingerprint": "060604807b3152f46db1d3013868a6fce1b5592db5934e6ac0a6fa879e1d7216",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }
