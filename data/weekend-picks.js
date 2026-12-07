@@ -1,31 +1,19 @@
 window.SBFF_WEEKEND_PICKS = {
-  "id": "2026-12-05",
-  "weekendStart": "2026-12-04",
-  "weekendEnd": "2026-12-06",
+  "id": "2026-12-12",
+  "weekendStart": "2026-12-11",
+  "weekendEnd": "2026-12-13",
   "status": "published",
-  "publishedAt": "2026-11-30T17:03:22.883Z",
-  "updatedAt": "2026-11-30T17:03:22.883Z",
-  "intro": "14 curated South Bay family activities for Dec 4–Dec 6, selected from verified organizer listings.",
-  "introZh": "精选 12月4日周五–12月6日周日 14 个南湾亲子活动，活动信息来自主办方官方渠道。",
+  "publishedAt": "2026-12-07T16:49:07.984Z",
+  "updatedAt": "2026-12-07T16:49:07.984Z",
+  "intro": "14 curated South Bay family activities for Dec 11–Dec 13, selected from verified organizer listings.",
+  "introZh": "精选 12月11日周五–12月13日周日 14 个南湾亲子活动，活动信息来自主办方官方渠道。",
   "picks": [
-    {
-      "eventRef": {
-        "id": "curated-01d12e2578784d51",
-        "title": "Christmas in the Park",
-        "url": "https://christmasinthepark.com/",
-        "dateValue": "2026-12-04"
-      },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "Explore a forest of decorated Christmas trees and animated holiday displays, watch live entertainment, and meet Santa for a family photo.",
-      "whyWePickedZh": "探索由装饰圣诞树和动态节日装置组成的节日森林，欣赏现场演出，并与圣诞老人拍张全家福。"
-    },
     {
       "eventRef": {
         "id": "editorial-polar-play-days-2026",
         "title": "Polar Play Days",
         "url": "https://www.thetech.org/explore/upcoming-events/polar-play-days/",
-        "dateValue": "2026-12-04"
+        "dateValue": "2026-12-11"
       },
       "label": "Family Show Pick",
       "labelZh": "亲子演出精选",
@@ -34,94 +22,82 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "series-280fb82b8c683213",
-        "title": "Main Stage Production: A Year with Frog and Toad",
-        "url": "https://www.paloalto.gov/Events-Directory/Community-Services/Main-Stage-A-Year-with-Frog-and-Toad",
-        "dateValue": "2026-12-04"
+        "id": "editorial-once-upon-nutcracker-2026",
+        "title": "Once Upon a Nutcracker",
+        "url": "https://www.sanjose.org/events/once-upon-nutcracker",
+        "dateValue": "2026-12-11T13:00"
       },
       "label": "Family Show Pick",
       "labelZh": "亲子演出精选",
-      "whyWePicked": "Come and watch Children's Theatre main stage production: A Year with Frog and Toad!",
-      "whyWePickedZh": "欢迎观看 Children's Theatre 主舞台制作《A Year with Frog and Toad》！"
+      "whyWePicked": "Once Upon a Nutcracker is a 55-minute family-friendly performance designed for toddlers, preschoolers, and young children, Friday December 11, 2026 at 1:00 PM at Center for the Performing Arts.",
+      "whyWePickedZh": "这是一场为幼儿、学龄前儿童和低龄孩子设计的 55 分钟亲子演出，将于 2026 年十二月 11 日星期五下午 1:00 在 Center for the Performing Arts 上演。"
     },
     {
       "eventRef": {
-        "id": "google-visitor-0bc5943ebbf1187b",
-        "title": "Plan Your 2027 Garden with My California Garden",
-        "url": "https://rsvp.withgoogle.com/events/plan-your-2027-garden-with-my-california-garden_2c10be?psv=1",
-        "dateValue": "2026-12-04T12:00"
+        "id": "series-f49752ef4651da8b",
+        "title": "North Pole Nights",
+        "url": "https://www.gilroygardens.org/holiday/",
+        "dateValue": "2026-12-11T17:00:00+00:00"
       },
-      "label": "Creative Arts Pick",
-      "labelZh": "艺术体验精选",
-      "whyWePicked": "Gardening enthusiasts of every generation are welcome to join us as we dream big and design together.",
-      "whyWePickedZh": "欢迎各年龄园艺爱好者一起发挥想象、共同规划花园。"
+      "label": "Family Show Pick",
+      "labelZh": "亲子演出精选",
+      "whyWePicked": "Visit a holiday wonderland with live family shows, Santa's Workshop, ice skating, light displays, festive food and seasonal rides on select dates through December 31.",
+      "whyWePickedZh": "在十二月 31 日前的指定日期走进节日乐园，欣赏家庭现场演出，体验圣诞老人工作坊、冰上滑行、灯光布置、节日美食和季节限定游乐设施。"
     },
     {
       "eventRef": {
-        "id": "rss-6af62017899b610033133ed4",
-        "title": "Meet Santa: Books & Photos!",
-        "url": "https://sjpl.bibliocommons.com/events/6af62017899b610033133ed4",
-        "dateValue": "2026-12-04T15:30"
-      },
-      "label": "Halloween Pick",
-      "labelZh": "万圣节精选",
-      "whyWePicked": "A library staff member will be available to help take photos.Photos are limited to 2 minutes per family to ensure as many families as possible have an opportunity to meet Santa.The photo line closes…",
-      "whyWePickedZh": "和圣诞老人见面并拍照，工作人员可协助拍摄；每个家庭限时 2 分钟，拍照队伍于下午 4:50 准时截止。"
-    },
-    {
-      "eventRef": {
-        "id": "calendar-25684",
-        "title": "Once Upon a Garden (family night)",
-        "url": "https://www.gamblegarden.org/event/once-upon-a-garden/",
-        "dateValue": "2026-12-04T17:00:00"
+        "id": "midpen-d21fef1d3eb2c485",
+        "title": "Newt Knowledge",
+        "url": "https://www.openspace.org/events/guided-activities/newt-knowledge",
+        "dateValue": "2026-12-12T09:00"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Through the Looking Glass Woodland Garden Wander through Faerie Village Meet and pose for photos with Santa and his sleigh, storybook characters, and a queen on stilts Delight in children’s crafts…",
-      "whyWePickedZh": "漫步 Through the Looking Glass Woodland Garden 和 Faerie Village，与圣诞老人及雪橇、童话人物、踩高跷的女王合影；参与儿童手工和节日购物；在 Gnome Nom Cafe 享用热巧克力和甜点；还可以在 Big Top…"
+      "whyWePicked": "Join Docent Naturalists Roberta and Jaime Cavazos and Melissa Hero on a family-friendly hike looking for one of the most charismatic amphibians calling the Santa Cruz Mountains home: Newts!",
+      "whyWePickedZh": "跟随自然导览员 Roberta、Jaime Cavazos 和 Melissa Hero 参加适合家庭的徒步活动，寻找圣克鲁斯山脉中极具魅力的两栖动物——蝾螈！"
     },
     {
       "eventRef": {
-        "id": "paloalto-fdf913bcaf6fa1ab",
-        "title": "Holiday Tree Lighting at Lytton Plaza",
-        "url": "https://www.paloalto.gov/Events-Directory/Community-Services/Holiday-Tree-Lighting",
-        "dateValue": "2026-12-04T17:30"
+        "id": "calendar-293023",
+        "title": "Members Only: Wings & Winter Wishes",
+        "url": "https://www.hiller.org/event/members-only-wings-and-winter-wishes/",
+        "dateValue": "2026-12-12T09:00:00"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Get ready to light up the night and kick off the holiday season with our spectacular Tree Lighting event!",
-      "whyWePickedZh": "准备好点亮夜晚，参加精彩的节日树点灯活动，开启节日季！"
+      "whyWePicked": "Cozy up with a warm cup of hot chocolate and settle in at our holiday card making station.",
+      "whyWePickedZh": "喝一杯热可可，在节日贺卡制作区动手创作。"
     },
     {
       "eventRef": {
-        "id": "cupertino-5893855b99cf3ded",
-        "title": "Tree Lighting",
-        "url": "https://www.cupertino.gov/Parks-Recreation/Events/Tree-Lighting/Tree-Lighting-Event",
-        "dateValue": "2026-12-04T18:00:00"
+        "id": "cupertino-5be30e48bfaff040",
+        "title": "Signing Santa",
+        "url": "https://www.cupertino.gov/Parks-Recreation/Events/Signing-Santa/Signing-Santa-Event",
+        "dateValue": "2026-12-12T10:00:00"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Experience the moment when the tree comes alive with hundreds of twinkling lights, filling the air with a magical glow.",
-      "whyWePickedZh": "见证圣诞树被数百盏闪烁的灯光点亮，感受充满魔法般光彩的节日氛围。"
+      "whyWePicked": "Deaf and hard-of-hearing children and their families can visit a Santa who communicates in sign language, with an interpreter available for friends and family.",
+      "whyWePickedZh": "聋人及听障儿童可以和家人一起拜访会使用手语交流的圣诞老人，现场还为亲友提供手语翻译。"
     },
     {
       "eventRef": {
-        "id": "rss-6a9614c769166f088b9658ed",
-        "title": "Fratello Marionettes: The North Pole Review",
-        "url": "https://sccl.bibliocommons.com/events/6a9614c769166f088b9658ed",
-        "dateValue": "2026-12-05T11:00"
+        "id": "series-854bcdc9ae9353e1",
+        "title": "Music & Movement Special Guest-Marylee Sunseri",
+        "url": "https://sccl.bibliocommons.com/events/6afca213e4f7a1002c0879e0",
+        "dateValue": "2026-12-12T10:30"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "This music-based marionette production showcases our graceful ice skater Crystal Chandelier, the high-kicking antics of the Russian Trepak Dancers, and a trio of dazzling acrobatic penguins.",
-      "whyWePickedZh": "这场音乐木偶剧包括优雅的滑冰者 Crystal Chandelier、俄罗斯 Trepak 舞者高踢腿的活泼表演，以及三只炫目的杂技企鹅。"
+      "whyWePicked": "Children and their families are invited to dance sing and learn together!",
+      "whyWePickedZh": "孩子与家人一起唱歌、跳舞和学习。"
     },
     {
       "eventRef": {
-        "id": "cupertino-bab39b14215050bf",
+        "id": "cupertino-021a65bcc4a2e659",
         "title": "Environmental Education Center Open House",
         "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Environmental-Education-Center-Open-House",
-        "dateValue": "2026-12-05T11:00:00"
+        "dateValue": "2026-12-12T11:00:00"
       },
       "label": "Hands-on Learning Pick",
       "labelZh": "探索学习精选",
@@ -130,51 +106,75 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "rss-68faeb383cbc052f00816108",
-        "title": "LOCATION CHANGE: Mindfulness Meditation",
-        "url": "https://paloalto.bibliocommons.com/events/68faeb383cbc052f00816108",
-        "dateValue": "2026-12-05T13:00"
-      },
-      "label": "Hands-on Learning Pick",
-      "labelZh": "探索学习精选",
-      "whyWePicked": "It is open to all levels of experience and no registration is required.\\nParticipants are encouraged to bring their own yoga mats and/or meditation cushions.",
-      "whyWePickedZh": "欢迎所有经验水平的参与者，无需报名。建议自带瑜伽垫和／或冥想坐垫；未携带者可使用现场椅子。Phuong 是一位有带领正念冥想经验的佛教尼师。"
-    },
-    {
-      "eventRef": {
-        "id": "rss-69445123571fb4d550be6387",
-        "title": "Saturday Fun: Arts, Crafts, and More",
-        "url": "https://sjpl.bibliocommons.com/events/69445123571fb4d550be6387",
-        "dateValue": "2026-12-05T13:00"
-      },
-      "label": "Creative Arts Pick",
-      "labelZh": "艺术体验精选",
-      "whyWePicked": "Join us for a free, fun-filled program with arts, crafts more!",
-      "whyWePickedZh": "参加免费的周六趣味项目，体验艺术、手工及更多活动。"
-    },
-    {
-      "eventRef": {
-        "id": "paloalto-61ef16ee15d4b4ec",
-        "title": "Magical Santa Dance Party with SF Autism Society",
-        "url": "https://www.paloalto.gov/Events-Directory/Community-Services/Magical-Santa-Dance-Party-with-SF-Autism-Society",
-        "dateValue": "2026-12-05T17:00"
+        "id": "series-34c990cbc6599462",
+        "title": "The Night Before Christmas",
+        "url": "https://pytnet.org/stories-on-stage/the-night-before-christmas/",
+        "dateValue": "2026-12-12T11:30"
       },
       "label": "Family Show Pick",
       "labelZh": "亲子演出精选",
-      "whyWePicked": "Dance the evening away with our inclusive DJs, Lori and RJ, snap a photo with Santa, make festive holiday crafts, and show off your most creative outfit in our Ugly Sweater Contest!",
-      "whyWePickedZh": "跟着包容性 DJ Lori 和 RJ 跳舞、与圣诞老人合影、制作节日手工，并展示创意丑毛衣。"
+      "whyWePicked": "Find out what REALLY happened on that famous night before Christmas, told by someone who was actually there, and wants it known for the record that she absolutely was stirring!",
+      "whyWePickedZh": "从一位“亲历者”的讲述中，看看那个著名的圣诞前夜究竟发生了什么。"
     },
     {
       "eventRef": {
-        "id": "rss-6b078a403377ce00332db590",
-        "title": "Children's Area 101 for Parents",
-        "url": "https://sccl.bibliocommons.com/events/6b078a403377ce00332db590",
-        "dateValue": "2026-12-06T15:30"
+        "id": "series-a7c6afc9c40574c3",
+        "title": "Lunch with Santa at Gilroy Gardens",
+        "url": "https://www.gilroygardens.org/holiday/#lunch-with-santa",
+        "dateValue": "2026-12-12T13:00"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Learn the differences between the children’s collections and how to use the catalog and reader’s advisory aids to identify and locate books for your children.",
-      "whyWePickedZh": "了解儿童馆藏之间的区别，并学习使用目录和阅读推荐工具，为孩子寻找合适的图书。"
+      "whyWePicked": "Enjoy a holiday lunch with Santa, a special storytime and a Christmas craft during this limited-capacity North Pole Nights add-on.",
+      "whyWePickedZh": "参加名额有限的北极之夜加购体验，与圣诞老人共进节日午餐，并参加特别故事时间和圣诞手工活动。"
+    },
+    {
+      "eventRef": {
+        "id": "history-055bd5cc62bc862e",
+        "title": "History Park Children’s Heritage Holiday",
+        "url": "https://historysanjose.org/programs-events/",
+        "dateValue": "2026-12-12T14:00"
+      },
+      "label": "Family Show Pick",
+      "labelZh": "亲子演出精选",
+      "whyWePicked": "These cookies track visitors across websites and collect information to provide customized ads.",
+      "whyWePickedZh": "History Park 的 Children’s Heritage Holiday 儿童节庆活动。"
+    },
+    {
+      "eventRef": {
+        "id": "series-0007c81bcc1ba61b",
+        "title": "Laser Holiday Magic",
+        "url": "https://daweb2.deanza.edu/events/event.html?id=191549858",
+        "dateValue": "2026-12-12T19:00"
+      },
+      "label": "Family Show Pick",
+      "labelZh": "亲子演出精选",
+      "whyWePicked": "This laser light show contains holiday music selections such as: Joy to the World, Jingle Bell Rock, Let it Snow, Rockin' Round the Christmas Tree and more!",
+      "whyWePickedZh": "这场激光灯光秀包含多首节日音乐，如 Joy to the World、Jingle Bell Rock、Let it Snow、Rockin' Round the Christmas Tree 等！"
+    },
+    {
+      "eventRef": {
+        "id": "series-8cf0cb2b2bf1662f",
+        "title": "Tai Chi with Nelson Ng",
+        "url": "https://paloalto.bibliocommons.com/events/6948560c1e64afd01e503295",
+        "dateValue": "2026-12-13T10:00"
+      },
+      "label": "Hands-on Learning Pick",
+      "labelZh": "探索学习精选",
+      "whyWePicked": "In this weekly class, participants will learn the basic principles and the philosophy behind Tai Chi, gaining flexibility and a better sense of balance through slow, gentle movement.",
+      "whyWePickedZh": "每周学习太极的基本原理与动作，通过缓慢的运动增强柔韧性与平衡感。Nelson 从 1989 年开始学习陈式太极，师从 Master Gene Chen。"
+    },
+    {
+      "eventRef": {
+        "id": "series-2de9456420b5788e",
+        "title": "Baby Wearing Dance",
+        "url": "https://sccl.bibliocommons.com/events/6a985d0e29a7dd0d6748884b",
+        "dateValue": "2026-12-13T11:00"
+      },
+      "label": "Community Favorite",
+      "labelZh": "社区亲子精选",
+      "whyWePicked": "Bring your baby and a baby carrier and learn a dance to popular tunes.",
+      "whyWePickedZh": "带上宝宝和婴儿背带，跟着流行音乐一起学习舞蹈。"
     }
   ]
 };
