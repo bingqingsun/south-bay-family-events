@@ -1,7 +1,7 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-07T16:48:48.538Z",
+  "generatedAt": "2026-12-07T19:56:02.066Z",
   "generatedForDate": "2026-12-07",
   "batch": 1,
   "totalBatches": 7,
@@ -70,19 +70,6 @@
       "sourceFingerprint": "b0ab039e5a590a6223c45f54d29b72c39a2f6a0821abb190f6f10af203942922",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-8d45608227b4e32e",
-      "dateValue": "2026-12-07T10:30",
-      "endDateValue": "2026-12-07T11:00",
-      "title": "Monday Morning Meditation & Mindfulness",
-      "description": "Join us for a series of mindfulness and meditation classes.nbsp;Come practice meditation for 20 minutes and ask questions for 10 minutes with instructor Manisha.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/699dd40c1c129a205bccfe1d",
-      "status": "stale",
-      "sourceFingerprint": "f67ed748a3ee029569720830d4d469f67ea6295ca546ce5862223866987bb520",
-      "priorTitleZh": "周一早晨冥想与正念练习",
-      "priorDescriptionZh": "与导师 Manisha 一起冥想 20 分钟，再用 10 分钟提问交流。"
     },
     {
       "id": "series-289ac8d71aeb6475",
@@ -523,6 +510,19 @@
       "sourceUrl": "https://events.stanford.edu/event/international-spouse-coffee-6560",
       "status": "missing",
       "sourceFingerprint": "888eba42c7f8f32f3da9c43a0ed99bbb5f8cecdb4e0eea7cbc4b9462c53cb74b",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-74e668d0e57cb00c",
+      "dateValue": "2026-12-09T11:00",
+      "endDateValue": "2026-12-09T11:30",
+      "title": "Family Storytime",
+      "description": "Storytime is a fun and interactive experience designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a8e20a869166f088b94e126",
+      "status": "missing",
+      "sourceFingerprint": "c8e8687a16870fdb376f6cc27a07b3606790db0e14b4875b33c89f560bde7390",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

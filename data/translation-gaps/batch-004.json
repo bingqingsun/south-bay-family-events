@@ -1,24 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-07T16:48:48.538Z",
+  "generatedAt": "2026-12-07T19:56:02.066Z",
   "generatedForDate": "2026-12-07",
   "batch": 4,
   "totalBatches": 7,
   "entries": [
-    {
-      "id": "rss-6b0f12d26aa6bd003a31aded",
-      "dateValue": "2026-12-12T10:00",
-      "endDateValue": "2026-12-12T11:00",
-      "title": "LEGO® Fun",
-      "description": "Bring your creativity and imagination to build unique models using our LEGO®nbsp;and DUPLO®nbsp;pieces.Children under 5 must be accompanied by their parents as small LEGO® pieces can be choking hazards.For children and families.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f12d26aa6bd003a31aded",
-      "status": "missing",
-      "sourceFingerprint": "ef5773666276545040f2369839a5e6e11a860dd6663793fae37a77c7a992af8c",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6ae236cb035faf0033dfb037",
       "dateValue": "2026-12-12T10:00",
@@ -523,6 +510,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6aecc7e4f4d1423e2ce5c79f",
       "status": "missing",
       "sourceFingerprint": "e28c56bb2fe48ab124d66241c0411b9015f3e74e1e21019d3bdf8862631ac2a7",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b04c82192dc1500457ce7d0",
+      "dateValue": "2026-12-13T12:30",
+      "endDateValue": "2026-12-13T13:30",
+      "title": "Celebrating Christmas Storytime",
+      "description": "Children can immerse themselves in Christmas stories and festive fun.\\nStorytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b04c82192dc1500457ce7d0",
+      "status": "missing",
+      "sourceFingerprint": "e9ea060731ec8d47ee0089dcc9713697f524e4c7e748a36781867b6d0b500d32",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

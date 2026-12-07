@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:46:44.909Z",
+  "generatedAt": "2026-12-07T19:53:01.435Z",
   "configuredSources": 109,
   "directSources": 103,
   "fallbackSourcesRun": 0,
@@ -12,7 +12,7 @@
       "method": "rss",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 182,
+      "eventCount": 200,
       "failureStreak": 0,
       "error": ""
     },
@@ -288,7 +288,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 133,
+      "failureStreak": 134,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -298,7 +298,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 133,
+      "failureStreak": 134,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -308,7 +308,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 133,
+      "failureStreak": 134,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -358,7 +358,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 43,
+      "failureStreak": 44,
       "error": "MLS official schedule was not valid: 404"
     },
     {
@@ -387,7 +387,7 @@
       "method": "pyt",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 7,
+      "eventCount": 8,
       "failureStreak": 0,
       "error": ""
     },
@@ -416,10 +416,10 @@
       "name": "Los Altos History Museum",
       "method": "lahm",
       "mode": "direct",
-      "status": "ok",
+      "status": "failed",
       "eventCount": 0,
-      "failureStreak": 0,
-      "error": ""
+      "failureStreak": 1,
+      "error": "Los Altos History Museum event list was not valid: 202"
     },
     {
       "key": "Museum of American Heritage|moah.org|https://www.moah.org/moahevents",
@@ -448,7 +448,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 66,
+      "failureStreak": 67,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
@@ -618,7 +618,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 55,
+      "failureStreak": 56,
       "error": "Wix official event list was not valid: 200"
     },
     {
@@ -1025,7 +1025,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 35,
+      "failureStreak": 36,
       "error": "Annual festival official page was not valid: 404"
     },
     {
@@ -1043,10 +1043,10 @@
       "name": "Hiller Aviation Museum",
       "method": "tribe",
       "mode": "direct",
-      "status": "ok",
-      "eventCount": 46,
-      "failureStreak": 0,
-      "error": ""
+      "status": "failed",
+      "eventCount": 0,
+      "failureStreak": 1,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "key": "CuriOdyssey|curiodyssey.org|https://curiodyssey.org/wp-json/tribe/events/v1/events?per_page=50",
@@ -1082,51 +1082,51 @@
   "alerts": [
     {
       "name": "Cinemark Century Oakridge 20",
-      "failureStreak": 133,
+      "failureStreak": 134,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark Century Great Mall 20",
-      "failureStreak": 133,
+      "failureStreak": 134,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark CineArts Santana Row",
-      "failureStreak": 133,
+      "failureStreak": 134,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "San Jose Earthquakes",
-      "failureStreak": 43,
+      "failureStreak": 44,
       "error": "MLS official schedule was not valid: 404"
     },
     {
       "name": "City of Los Altos Parks & Recreation",
-      "failureStreak": 66,
+      "failureStreak": 67,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
       "name": "365 Night Market",
-      "failureStreak": 55,
+      "failureStreak": 56,
       "error": "Wix official event list was not valid: 200"
     },
     {
       "name": "South Bay Clean Creeks Coalition",
-      "failureStreak": 35,
+      "failureStreak": 36,
       "error": "Annual festival official page was not valid: 404"
     }
   ],
   "publicationStages": {
     "usable-official-description": {
       "before": {
-        "Palo Alto City Library": 182,
+        "Palo Alto City Library": 200,
         "San José Public Library": 361,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 443,
-        "City of Cupertino": 8,
+        "City of Cupertino": 9,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1146,22 +1146,23 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
-        "Palo Alto City Library": 182,
+        "Palo Alto City Library": 200,
         "San José Public Library": 361,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 443,
-        "City of Cupertino": 8,
+        "City of Cupertino": 9,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1181,24 +1182,25 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
     },
     "not-closure": {
       "before": {
-        "Palo Alto City Library": 182,
+        "Palo Alto City Library": 200,
         "San José Public Library": 361,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 443,
-        "City of Cupertino": 8,
+        "City of Cupertino": 9,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1218,22 +1220,23 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
-        "Palo Alto City Library": 182,
+        "Palo Alto City Library": 200,
         "San José Public Library": 361,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 443,
-        "City of Cupertino": 8,
+        "City of Cupertino": 9,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1253,24 +1256,25 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
     },
     "not-routine-venue-access": {
       "before": {
-        "Palo Alto City Library": 182,
+        "Palo Alto City Library": 200,
         "San José Public Library": 361,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 443,
-        "City of Cupertino": 8,
+        "City of Cupertino": 9,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1290,22 +1294,23 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
-        "Palo Alto City Library": 182,
+        "Palo Alto City Library": 200,
         "San José Public Library": 361,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 443,
-        "City of Cupertino": 8,
+        "City of Cupertino": 9,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1325,23 +1330,60 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
     },
     "not-routine-support-service": {
       "before": {
-        "Palo Alto City Library": 182,
+        "Palo Alto City Library": 200,
         "San José Public Library": 361,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 443,
+        "City of Cupertino": 9,
+        "Gilroy Gardens": 19,
+        "Foothill College": 11,
+        "Stanford Events": 2,
+        "San Jose Sharks": 27,
+        "CineLux Theatres": 87,
+        "SAP Center": 8,
+        "San Jose Giants": 3,
+        "Palo Alto Children's Theatre": 67,
+        "Peninsula Youth Theatre": 16,
+        "San Jose Barracuda": 21,
+        "Filoli Historic House & Garden": 4,
+        "Gamble Garden": 1,
+        "Symphony San Jose": 16,
+        "San Jose Theaters": 21,
+        "Chinese Historical & Cultural Project": 3,
+        "Google Visitor Experience": 3,
+        "San José Made": 1,
+        "Santana Row": 3,
+        "Palo Alto Museum": 1,
+        "CuriOdyssey": 3,
+        "The Great Dickens Christmas Fair": 1,
+        "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
+        "History San José": 1,
+        "De Anza College Planetarium": 3
+      },
+      "after": {
+        "Palo Alto City Library": 200,
+        "San José Public Library": 311,
+        "Midpeninsula Regional Open Space District": 4,
+        "The Tech Interactive": 8,
+        "City of Palo Alto": 3,
+        "Palo Alto Junior Museum & Zoo": 10,
+        "Santa Clara County Library District": 406,
         "City of Cupertino": 8,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
@@ -1362,59 +1404,25 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
-        "History San José": 1,
-        "De Anza College Planetarium": 3
-      },
-      "after": {
-        "Palo Alto City Library": 182,
-        "San José Public Library": 311,
-        "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
-        "City of Palo Alto": 3,
-        "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 406,
-        "City of Cupertino": 7,
-        "Gilroy Gardens": 19,
-        "Foothill College": 11,
-        "Stanford Events": 2,
-        "San Jose Sharks": 27,
-        "CineLux Theatres": 87,
-        "SAP Center": 8,
-        "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 67,
-        "Peninsula Youth Theatre": 16,
-        "San Jose Barracuda": 21,
-        "Filoli Historic House & Garden": 4,
-        "Gamble Garden": 1,
-        "Symphony San Jose": 16,
-        "San Jose Theaters": 21,
-        "Chinese Historical & Cultural Project": 3,
-        "Google Visitor Experience": 3,
-        "San José Made": 1,
-        "Santana Row": 3,
-        "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
-        "CuriOdyssey": 3,
-        "The Great Dickens Christmas Fair": 1,
-        "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
     },
     "available": {
       "before": {
-        "Palo Alto City Library": 182,
+        "Palo Alto City Library": 200,
         "San José Public Library": 311,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 406,
-        "City of Cupertino": 7,
+        "City of Cupertino": 8,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1434,22 +1442,23 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
-        "Palo Alto City Library": 181,
+        "Palo Alto City Library": 199,
         "San José Public Library": 311,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 406,
-        "City of Cupertino": 7,
+        "City of Cupertino": 8,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1469,24 +1478,25 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
     },
     "family-relevant": {
       "before": {
-        "Palo Alto City Library": 181,
+        "Palo Alto City Library": 199,
         "San José Public Library": 311,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 406,
-        "City of Cupertino": 7,
+        "City of Cupertino": 8,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1506,22 +1516,23 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
-        "Palo Alto City Library": 181,
+        "Palo Alto City Library": 199,
         "San José Public Library": 311,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 406,
-        "City of Cupertino": 7,
+        "City of Cupertino": 8,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1541,24 +1552,25 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
     },
     "quality-reviewed": {
       "before": {
-        "Palo Alto City Library": 181,
+        "Palo Alto City Library": 199,
         "San José Public Library": 311,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 406,
-        "City of Cupertino": 7,
+        "City of Cupertino": 8,
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1578,22 +1590,23 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 49,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 17,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       },
       "after": {
-        "Palo Alto City Library": 167,
+        "Palo Alto City Library": 184,
         "San José Public Library": 294,
         "Midpeninsula Regional Open Space District": 4,
         "The Tech Interactive": 7,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 324,
-        "City of Cupertino": 7,
+        "City of Cupertino": 8,
         "Gilroy Gardens": 18,
         "Foothill College": 11,
         "Stanford Events": 2,
@@ -1613,56 +1626,57 @@
         "San José Made": 1,
         "Santana Row": 3,
         "Palo Alto Museum": 1,
-        "Hiller Aviation Museum": 47,
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Hiller Aviation Museum": 14,
+        "Computer History Museum": 2,
         "History San José": 1,
         "De Anza College Planetarium": 3
       }
     }
   },
   "paloAltoChildrensTheatreEnrichment": {
-    "checkedAt": "2026-12-07T16:46:44.909Z",
+    "checkedAt": "2026-12-07T19:53:01.435Z",
     "enriched": 5
   },
   "canonicalDetailEnrichment": {
     "frameworkVersion": "canonical-detail-enrichment-v1",
-    "checkedAt": "2026-12-07T16:46:44.909Z",
-    "enriched": 438,
-    "cached": 10,
+    "checkedAt": "2026-12-07T19:53:01.435Z",
+    "enriched": 378,
+    "cached": 11,
+    "fetch-failed": 11,
     "identity-mismatch": 25,
-    "fetch-blocked": 97,
+    "fetch-blocked": 147,
     "fieldUpdates": {
-      "description": 352,
-      "place": 232,
-      "endDateValue": 336,
-      "address": 10,
-      "image": 4,
+      "description": 298,
+      "place": 191,
+      "endDateValue": 286,
+      "address": 6,
+      "image": 2,
       "ageSource": 1,
       "dateValue": 1
     }
   },
   "officialImageEnrichment": {
     "frameworkVersion": "official-image-enrichment-v2",
-    "checkedAt": "2026-12-07T16:46:44.909Z",
-    "official": 420,
-    "missing": 4,
-    "failure:no_verified_official_image_candidate": 4,
-    "unclassified": 141,
+    "checkedAt": "2026-12-07T19:53:01.435Z",
+    "official": 374,
+    "missing": 3,
+    "failure:no_verified_official_image_candidate": 3,
+    "unclassified": 190,
     "generated-editorial": 1
   },
   "editorialCoverGeneration": {
     "frameworkVersion": "editorial-cover-v1",
-    "checkedAt": "2026-12-07T16:46:44.909Z",
-    "generated": 5,
+    "checkedAt": "2026-12-07T19:53:01.435Z",
+    "generated": 4,
     "byReason": {
-      "no_verified_official_image_candidate": 4,
+      "no_verified_official_image_candidate": 3,
       "refresh-generated-editorial": 1
     },
     "byPreset": {
       "performance": 2,
-      "science": 1,
       "community": 1,
       "outdoor": 1
     }
@@ -1677,7 +1691,7 @@
     "San José Public Library": 208,
     "The Tech Interactive": 7,
     "Official cinema listings": 1,
-    "Palo Alto City Library": 48,
+    "Palo Alto City Library": 50,
     "Stanford Events": 2,
     "San Jose Sharks": 27,
     "Chinese Historical & Cultural Project": 3,
@@ -1688,8 +1702,8 @@
     "Gilroy Gardens": 3,
     "San José Made": 1,
     "Midpeninsula Regional Open Space District": 4,
-    "Hiller Aviation Museum": 15,
-    "City of Cupertino": 7,
+    "Hiller Aviation Museum": 14,
+    "City of Cupertino": 8,
     "History San José": 1,
     "Symphony San Jose": 4,
     "De Anza College Planetarium": 1,
@@ -1705,16 +1719,16 @@
   },
   "officialImageMirror": {
     "frameworkVersion": "official-image-mirror-v1",
-    "checkedAt": "2026-12-07T16:48:26.444Z",
+    "checkedAt": "2026-12-07T19:55:19.599Z",
     "configuredSources": 1,
     "mirroredEvents": 5,
     "mirroredAssets": 4,
     "failures": []
   },
   "publishedImageCoverage": {
-    "checkedAt": "2026-12-07T16:48:27.554Z",
-    "officialOrSource": 562,
-    "illustration": 7,
+    "checkedAt": "2026-12-07T19:55:22.173Z",
+    "officialOrSource": 561,
+    "illustration": 10,
     "missing": 0,
     "unresolvedOfficial": [
       {
@@ -1748,11 +1762,26 @@
         "reason": "no_loadable_event_image"
       },
       {
+        "id": "editorial-hiller-starlight-nights-2026-12-18",
+        "title": "Starlight Nights at Hiller",
+        "reason": "detail_http_failed"
+      },
+      {
         "id": "editorial-cdm-noon-years-eve-2026",
         "title": "Noon Year's Eve – Children's Discovery Museum",
         "reason": "detail_http_403"
+      },
+      {
+        "id": "editorial-hiller-starlight-nights-2027-01-14",
+        "title": "Starlight Nights at Hiller",
+        "reason": "detail_http_failed"
+      },
+      {
+        "id": "editorial-hiller-starlight-nights-2027-02-12",
+        "title": "Starlight Nights at Hiller",
+        "reason": "detail_http_failed"
       }
     ],
-    "generated": 7
+    "generated": 10
   }
 }

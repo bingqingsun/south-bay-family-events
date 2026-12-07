@@ -25,7 +25,7 @@
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/paloalto/rss/events",
       "status": "ok",
       "next60Days": 38,
-      "next90Days": 43
+      "next90Days": 45
     },
     {
       "source": "City of Cupertino",
@@ -103,7 +103,7 @@
       "source": "Hiller Aviation Museum",
       "method": "tribe",
       "feedUrl": "https://www.hiller.org/wp-json/tribe/events/v1/events?per_page=50",
-      "status": "ok",
+      "status": "failed",
       "next60Days": 14,
       "next90Days": 17
     },
@@ -173,7 +173,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 249,
+  "translationGaps": 251,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -271,6 +271,11 @@
       "kind": "coverage-review",
       "source": "Happy Hollow Park & Zoo",
       "detail": "No published events in the next 60 days; check the official calendar."
+    },
+    {
+      "kind": "source-health",
+      "source": "Hiller Aviation Museum",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "kind": "search-only",
@@ -390,7 +395,7 @@
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "249 current translations require review in data/translation-gaps/."
+      "detail": "251 current translations require review in data/translation-gaps/."
     }
   ]
 }

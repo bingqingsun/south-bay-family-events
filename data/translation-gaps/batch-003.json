@@ -1,24 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-07T16:48:48.538Z",
+  "generatedAt": "2026-12-07T19:56:02.066Z",
   "generatedForDate": "2026-12-07",
   "batch": 3,
   "totalBatches": 7,
   "entries": [
-    {
-      "id": "rss-6b11f291bc2a23003352ed29",
-      "dateValue": "2026-12-10T11:00",
-      "endDateValue": "2026-12-10T12:00",
-      "title": "Winter Holidays Storytime",
-      "description": "Children will explore different winter holidays and traditions from around the world through fun stories, songs, and activities.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11f291bc2a23003352ed29",
-      "status": "missing",
-      "sourceFingerprint": "b39eec183e61fcdf4b0e78d80d105b3f5a87da05298b8411835a3f2fcc67afd3",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6a99d554aafa61002961600d",
       "dateValue": "2026-12-10T14:00",
@@ -523,6 +510,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/69cd48c08089f23c6765fcc4",
       "status": "missing",
       "sourceFingerprint": "37360511d972260bec40d3316dd17b2df1a67102510b995cc51a193974453d4e",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b0f12d26aa6bd003a31aded",
+      "dateValue": "2026-12-12T10:00",
+      "endDateValue": "2026-12-12T11:00",
+      "title": "LEGO® Fun",
+      "description": "Bring your creativity and imagination to build unique models using our LEGO®nbsp;and DUPLO®nbsp;pieces.Children under 5 must be accompanied by their parents as small LEGO® pieces can be choking hazards.For children and families.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f12d26aa6bd003a31aded",
+      "status": "missing",
+      "sourceFingerprint": "ef5773666276545040f2369839a5e6e11a860dd6663793fae37a77c7a992af8c",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

@@ -1,24 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-07T16:48:48.538Z",
+  "generatedAt": "2026-12-07T19:56:02.066Z",
   "generatedForDate": "2026-12-07",
   "batch": 2,
   "totalBatches": 7,
   "entries": [
-    {
-      "id": "series-74e668d0e57cb00c",
-      "dateValue": "2026-12-09T11:00",
-      "endDateValue": "2026-12-09T11:30",
-      "title": "Family Storytime",
-      "description": "Storytime is a fun and interactive experience designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a8e20a869166f088b94e126",
-      "status": "missing",
-      "sourceFingerprint": "c8e8687a16870fdb376f6cc27a07b3606790db0e14b4875b33c89f560bde7390",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6a347d087550c8bf9f5e64a6",
       "dateValue": "2026-12-09T11:00",
@@ -523,6 +510,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad39ea1fee2d21deb23e632",
       "status": "missing",
       "sourceFingerprint": "c442597c60d29f918dabfc6aa1135e2b85219c1e200f578296af0ec4783730c0",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b11f291bc2a23003352ed29",
+      "dateValue": "2026-12-10T11:00",
+      "endDateValue": "2026-12-10T12:00",
+      "title": "Winter Holidays Storytime",
+      "description": "Children will explore different winter holidays and traditions from around the world through fun stories, songs, and activities.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11f291bc2a23003352ed29",
+      "status": "missing",
+      "sourceFingerprint": "b39eec183e61fcdf4b0e78d80d105b3f5a87da05298b8411835a3f2fcc67afd3",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

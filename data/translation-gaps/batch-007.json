@@ -1,7 +1,7 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-07T16:48:48.538Z",
+  "generatedAt": "2026-12-07T19:56:02.066Z",
   "generatedForDate": "2026-12-07",
   "batch": 7,
   "totalBatches": 7,
@@ -44,6 +44,32 @@
       "sourceFingerprint": "07af99992eff5c95296ce5f23520b6b7abe09359d91c0ba19ffde248ace2e661",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
+    },
+    {
+      "id": "editorial-cupertino-sweetheart-social-2027",
+      "dateValue": "2027-02-13T17:30",
+      "endDateValue": "2027-02-13T19:30:00",
+      "title": "Sweetheart Social",
+      "description": "The City of Cupertino Winter 2027 Recreation Schedule lists Sweetheart Social on Saturday, February 13, 2027 from 5:30 to 7:30 p.m. at Quinlan Community Center, with treats, games, crafts, fun and more. Fees are $15 resident/$18 nonresident for ages 2–11 and $5 resident/$6 nonresident for ages 12 and older. Winter registration opened November 10 for residents and November 17 for nonresidents.",
+      "source": "City of Cupertino",
+      "sourceUrl": "https://www.cupertino.gov/Parks-Recreation/Events/Sweetheart-Social",
+      "status": "stale",
+      "sourceFingerprint": "cdb230a79db598050701de517568bca079a41ea39f3a367d023522f034849715",
+      "priorTitleZh": "甜心家庭社交会",
+      "priorDescriptionZh": "全家可在 Quinlan Community Center 用点心、玩游戏、做手工，一起欢度情人节周末。"
+    },
+    {
+      "id": "editorial-hiller-glider-discovery-2027-03-07",
+      "dateValue": "2027-03-07T11:00",
+      "endDateValue": "2027-03-07T12:00:00",
+      "title": "Glider Discovery",
+      "description": "Hiller Aviation Museum lists Glider Discovery on Sunday, March 7, 2027 from 11 a.m. to noon. Families help assemble a full-size Penguin airplane and children build and take home a balsa glider. The outdoor activity is included with museum admission; members are free.",
+      "source": "Hiller Aviation Museum",
+      "sourceUrl": "",
+      "status": "stale",
+      "sourceFingerprint": "7378cb814a5fe25840f37d9cd0f67869fdcc5261fe2b91d4ae6bcbee1c62902c",
+      "priorTitleZh": "滑翔机探索",
+      "priorDescriptionZh": "全家可在户外探索飞行原理，协力组装一架全尺寸滑翔机，并制作一架可带回家的轻木滑翔机。"
     },
     {
       "id": "mlb-866930",
