@@ -142,12 +142,15 @@ function mergeVerifiedReplacement(existing, supplement) {
   // recurrence dates reported by a live official calendar.
   const verifiedStartIsPrecise = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(verified.dateValue);
   const existingStartIsDateOnly = /^\d{4}-\d{2}-\d{2}$/.test(existing.dateValue || '');
-  const startDateValue = sameOccurrence && existingStartIsDateOnly && verifiedStartIsPrecise
+  const replaceDateTime = supplement.replaceDateTime === true;
+  const startDateValue = replaceDateTime ? verified.dateValue
+    : sameOccurrence && existingStartIsDateOnly && verifiedStartIsPrecise
     ? verified.dateValue : existing.dateValue || verified.dateValue;
   const hasVerifiedEnd = Boolean(verified.endDateValue);
   const broadDefaultEnd = /T23:59:59$/.test(existing.endDateValue || '');
   const verifiedSpansFurther = hasVerifiedEnd && dateKey(verified.endDateValue) > dateKey(existing.endDateValue);
-  const endDateValue = sameOccurrence && hasVerifiedEnd && (broadDefaultEnd || verifiedSpansFurther)
+  const endDateValue = replaceDateTime ? verified.endDateValue
+    : sameOccurrence && hasVerifiedEnd && (broadDefaultEnd || verifiedSpansFurther)
     ? verified.endDateValue : existing.endDateValue || verified.endDateValue;
   const image = supplement.image || existing.image || '';
   const merged = {
@@ -161,7 +164,9 @@ function mergeVerifiedReplacement(existing, supplement) {
     // refer to a different occurrence of the same official series.
     dateValue: startDateValue,
     endDateValue,
-    sessions: Array.isArray(existing.sessions) && existing.sessions.length ? existing.sessions : verified.sessions,
+    sessions: replaceDateTime
+      ? verified.sessions
+      : Array.isArray(existing.sessions) && existing.sessions.length ? existing.sessions : verified.sessions,
     image,
     imagePresentation: existing.imagePresentation || '',
     imageBackground: existing.imageBackground || ''

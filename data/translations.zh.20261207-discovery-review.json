@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official organizer discovery review on December 7, 2026",
+  "entries": [
+    {
+      "id": "series-b0cb264ba0c1b412",
+      "title": "星空穹顶体验",
+      "description": "进入模拟夜空的穹顶空间；参加者需穿过一段昏暗的短通道，并在演示期间保持就座。",
+      "sourceFingerprint": "95502c7b6deb208c0c43e0c3e11536d45586166e570d7d654dca7962a4b2cd61",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-07T17:00:00Z"
+    },
+    {
+      "id": "editorial-hiller-starlight-nights-2027-01-14",
+      "title": "Hiller 星空之夜",
+      "description": "在 Hiller 航空博物馆观看室内星空剧场演示；天气允许时，还可在户外用望远镜观察月球和行星。",
+      "sourceFingerprint": "5d064fc8dcf06158299f49b717ddd77a2a253341cca6095f7032fd608c5946af",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-07T17:00:00Z"
+    },
+    {
+      "id": "cupertino-661d23862f933480",
+      "title": "Cupertino 拼字比赛",
+      "description": "Cupertino 的 2–5 年级学生将在两个年级组中参加这项年度社区拼字比赛。参赛者须为 Cupertino 居民，观众需提前报名。",
+      "sourceFingerprint": "82c493bd522a32350a2c5f4c7ffe4a6c8f0ecae2deec6c855c2217b5db216415",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-07T17:00:00Z"
+    },
+    {
+      "id": "cupertino-7d5c6f78b8b24119",
+      "title": "学前班开放日",
+      "description": "家长和孩子可参观 Cupertino Preschool 的教室与游戏区域、认识老师，并了解课程安排。",
+      "sourceFingerprint": "9b523a9e1d136a02649ce488f9e07db0c2ecd928cd79e1c31995924815a21567",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-07T17:00:00Z"
+    },
+    {
+      "id": "editorial-cupertino-sweetheart-social-2027",
+      "title": "甜心家庭社交会",
+      "description": "全家可在 Quinlan Community Center 用点心、玩游戏、做手工，一起欢度情人节周末。",
+      "sourceFingerprint": "4fcaf7c088a28c1b8266761d1dddfb5551434c75baaf3f1d7ce28ca0d7ef957f",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-07T17:00:00Z"
+    },
+    {
+      "id": "editorial-hiller-glider-discovery-2027-03-07",
+      "title": "滑翔机探索",
+      "description": "全家可在户外探索飞行原理，协力组装一架全尺寸滑翔机，并制作一架可带回家的轻木滑翔机。",
+      "sourceFingerprint": "fd82a28dbf88d247de80c1001df9e1deb87d7b8a92a97361c7419e53e3154f1b",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-07T17:00:00Z"
+    }
+  ]
+}

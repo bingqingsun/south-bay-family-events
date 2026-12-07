@@ -247,6 +247,20 @@ const fullAfterSeed = mergeEventSupplements([fullOfficialEvent], [{
 assert.equal(fullAfterSeed[0].registrationStatus, 'full');
 assert.equal(fullAfterSeed[0].registrationEvidence, 'Sold out');
 
+const incorrectHistoricalTime = mergeEventSupplements([{
+  id: 'annual-event', title: 'Annual Family Contest',
+  dateValue: '2027-01-23T13:00', endDateValue: '2027-01-23T17:30',
+  source: 'Official Organizer', url: 'https://organizer.example/annual-contest'
+}], [{
+  id: 'annual-event', title: 'Annual Family Contest', dateValue: '2027-01-23',
+  source: 'Official Organizer', url: 'https://organizer.example/annual-contest',
+  description: 'The official current-year page confirms the date but does not publish a time.',
+  replaceExisting: true, replaceDateTime: true
+}], { now: '2026-12-07T00:00' });
+assert.equal(incorrectHistoricalTime[0].dateValue, '2027-01-23');
+assert.equal(incorrectHistoricalTime[0].endDateValue, '');
+assert.deepEqual(incorrectHistoricalTime[0].sessions, []);
+
 const officialTurkey = {
   id: 'official-turkey', title: 'Turkey Toss!', dateValue: '2099-11-25T11:00',
   source: 'Hiller', url: 'https://hiller.example/turkey'
