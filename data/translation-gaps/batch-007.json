@@ -1,11 +1,76 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-08T18:46:12.025Z",
-  "generatedForDate": "2026-12-08",
+  "generatedAt": "2026-12-09T21:20:52.361Z",
+  "generatedForDate": "2026-12-09",
   "batch": 7,
   "totalBatches": 7,
   "entries": [
+    {
+      "id": "series-44855dcb96393a58",
+      "dateValue": "2027-01-23T14:30",
+      "endDateValue": "2027-01-23T17:30:00",
+      "title": "Dungeons & Dragons Teen Club",
+      "description": "To become part of this club you must have attended the Session 0 event on Saturday, January 9th and committed to playing for the entire Spring 2027 semester.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b1339987716d90049f25a33",
+      "status": "missing",
+      "sourceFingerprint": "736aecb1a64aeb5a712803253a594d0c059801cfe53b0ab2d33cf54c61bea365",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "calendar-10017602",
+      "dateValue": "2027-01-24T11:00:00",
+      "endDateValue": "2027-01-24T12:00:00",
+      "title": "Straw Rocket Workshop",
+      "description": "Use a variety of common craft materials to convert a bottle into a high performance rocket vehicle.",
+      "source": "Hiller Aviation Museum",
+      "sourceUrl": "https://www.hiller.org/event/straw-rocket-workshop-2/2027-01-24/",
+      "status": "missing",
+      "sourceFingerprint": "2c828d4cc7d80cadad58148ee22365d99deab6e8c894125fe62ca98f8e0b445f",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b0df9dcdd9a8c0062772238",
+      "dateValue": "2027-01-24T15:00",
+      "endDateValue": "2027-01-24T16:00:00",
+      "title": "Open Mic",
+      "description": "Bring your guitar, ukulele, voice, or any fun instruments you have been practicing to perform in an open mic setting.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0df9dcdd9a8c0062772238",
+      "status": "missing",
+      "sourceFingerprint": "a29f805f8a67053ae345b7311f661431a8ba33e991b2e6c3741aad556eed433d",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-d088dd0843ee48fa",
+      "dateValue": "2027-01-25T10:30",
+      "endDateValue": "2027-01-25T11:30:00",
+      "title": "Playdough Playtime for Ages 2-5",
+      "description": "Playing with playdough helps little children strengthen their hand and finger muscles while engaging in relaxing and imaginative play.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0f504d12cb57004509d03a",
+      "status": "missing",
+      "sourceFingerprint": "d15e573edebdcddd3f842f49b9af74422e99147c0f0a6b7b0df32c7b7f10a21a",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6a760e36e30fe4845967b5ea",
+      "dateValue": "2027-01-25T15:00",
+      "endDateValue": "2027-01-25T15:30:00",
+      "title": "Bookcaterpillars Book Club for Grades K-1",
+      "description": "We will read the book together during book club, but feel free to read it ahead of time if you'd like.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6a760e36e30fe4845967b5ea",
+      "status": "missing",
+      "sourceFingerprint": "791b9c9f90cbf1a4a75eadff02c65cf4488eb6bc95e4ddb6ce3ca8553e741f7b",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6a7fb7c9d4b10d00300695c3",
       "dateValue": "2027-01-25T16:00",
@@ -98,19 +163,6 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b1051838ec47002c39f8281",
-      "dateValue": "2027-02-06T14:00",
-      "endDateValue": "2027-02-06T16:00:00",
-      "title": "Celebrate Lunar New Year",
-      "description": "A variety of festive activities are available including shuttlecock kicking, yoyo, paper cutting, origami and more.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b1051838ec47002c39f8281",
-      "status": "missing",
-      "sourceFingerprint": "1c82997cd9c4b97d66977810c05526e57bdf4322094fb52c9a201430ae92e423",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
       "id": "rss-6b0b4610d1d542002cc9edab",
       "dateValue": "2027-02-07T14:00",
       "endDateValue": "2027-02-07T15:15:00",
@@ -135,6 +187,19 @@
       "sourceFingerprint": "cdb230a79db598050701de517568bca079a41ea39f3a367d023522f034849715",
       "priorTitleZh": "甜心家庭社交会",
       "priorDescriptionZh": "全家可在 Quinlan Community Center 用点心、玩游戏、做手工，一起欢度情人节周末。"
+    },
+    {
+      "id": "series-1e2081ee0aa3e7ca",
+      "dateValue": "2027-03-06T13:00",
+      "endDateValue": "2027-03-06T14:00:00",
+      "title": "Mindfulness Meditation",
+      "description": "Each session is 30 minutes of sitting meditation and 15 minutes of releasing meditation followed by 15 minutes of group sharing and Q&A. It is open to all levels of experience and no registration is required.",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6ac95b00a85a2c00337e7599",
+      "status": "missing",
+      "sourceFingerprint": "00ef130608221b0a59f14a4be4a21fed702dbb82555d236450c3740326770a83",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
     },
     {
       "id": "mlb-866930",
