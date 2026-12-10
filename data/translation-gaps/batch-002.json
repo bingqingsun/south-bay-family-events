@@ -1,11 +1,63 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-10T16:46:29.624Z",
+  "generatedAt": "2026-12-10T16:48:39.207Z",
   "generatedForDate": "2026-12-10",
   "batch": 2,
-  "totalBatches": 7,
+  "totalBatches": 8,
   "entries": [
+    {
+      "id": "series-363526510b3bf156",
+      "dateValue": "2026-12-11T16:00",
+      "endDateValue": "2026-12-11T17:00",
+      "title": "STEAM Club",
+      "description": "Each week,nbsp;participants will experience an exciting, new STEAM adventure involvingnbsp;hands-on activities that integrate different aspects of STEAM and showcase how STEAM concepts are appliednbsp;in the real worldnbsp;(a list of session topics may be found here).",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3d7ba06db61d280097f4bd",
+      "status": "missing",
+      "sourceFingerprint": "c482027e6623b231080478ca5ec8443a91ec5b25d735bb905f4c3e14ca18977d",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6ad39f89fee2d21deb23e681",
+      "dateValue": "2026-12-11T16:00",
+      "endDateValue": "2026-12-11T17:00",
+      "title": "Stories & Songs in Persian !",
+      "description": "Children andnbsp;Families will enjoy stories and music that encourages plays and exploration, all in Persian language.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad39f89fee2d21deb23e681",
+      "status": "missing",
+      "sourceFingerprint": "74ec983b79e5b2a0ace9bb8473e719dcf725c84740322b36553e42372b4baee7",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b049338682b471c94d11457",
+      "dateValue": "2026-12-11T16:30",
+      "endDateValue": "2026-12-11T17:30",
+      "title": "AI Made Simple for Adults and Seniors",
+      "description": "This free, interactive workshop is led by local high school students from Next Vision AI, whose community AI education work was recently featured in the Mercury News, and helps older adults explore AI—no prior experience required.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b049338682b471c94d11457",
+      "status": "missing",
+      "sourceFingerprint": "5b6d107a6d5d9c516e4eb74729a68f532cb3d9902820757e8c51eaef130d2d86",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-698fb6994a9fd98b7f7df316",
+      "dateValue": "2026-12-11T16:30",
+      "endDateValue": "2026-12-11T17:30",
+      "title": "Almaden Teens Reach Meeting",
+      "description": "Join ournbsp;teen service group andnbsp;earn community service credit, supporting the community by assisting with book displays, presenting children's programs, running book sales and more.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/698fb6994a9fd98b7f7df316",
+      "status": "missing",
+      "sourceFingerprint": "5caaeeb13e1256b4dbd3b90374152543f135dfcb2ddadf913d81fe430ed65c2f",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6aea1cf2377296003a50b560",
       "dateValue": "2026-12-11T16:30",
@@ -20,7 +72,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a5e922a4523092f00316843",
+      "id": "series-96d1a4ff3697db2f",
       "dateValue": "2026-12-11T16:30",
       "endDateValue": "2026-12-11T17:30",
       "title": "Vietnamese Storytime & Craft-Kể chuyện và làm thủ công bằng tiếng Việt",
@@ -33,7 +85,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6aa970bd101eb7003f303fd1",
+      "id": "series-cc489877b7f719c2",
       "dateValue": "2026-12-11T17:00",
       "endDateValue": "2026-12-11T17:30",
       "title": "Leyendo en español para niños - Reading to Children in Spanish",
@@ -46,7 +98,20 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a405cd36db61d2800988011",
+      "id": "paloalto-860223706206be48",
+      "dateValue": "2026-12-11T19:00",
+      "endDateValue": "2026-12-11T22:30:00",
+      "title": "Main Stage: A Year with Frog and Toad",
+      "description": "Based on Arnold Lobel's well-loved books, this whimsical musical follows two great friends, the cheerful, popular Frog and the rather grumpy Toad, through four fun-filled seasons.",
+      "source": "City of Palo Alto",
+      "sourceUrl": "https://www.paloalto.gov/Events-Directory/Community-Services/Main-Stage-A-Year-with-Frog-and-Toad",
+      "status": "missing",
+      "sourceFingerprint": "66e7105331837a9a2d1444c57d0e42a43aedee4d21df77d6e1f5cae181c9fab1",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-f698987c7e511e19",
       "dateValue": "2026-12-12T10:00",
       "endDateValue": "2026-12-12T12:00",
       "title": "Crochet Together",
@@ -124,7 +189,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b0f12d26aa6bd003a31aded",
+      "id": "series-c128ee824d5dee26",
       "dateValue": "2026-12-12T10:00",
       "endDateValue": "2026-12-12T11:00",
       "title": "LEGO® Fun",
@@ -163,7 +228,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6958022976261f280061ffba",
+      "id": "series-1cdb5103ff2a05c8",
       "dateValue": "2026-12-12T10:30",
       "endDateValue": "2026-12-12T11:45",
       "title": "Music and Movement",
@@ -458,71 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b04c7beb1e1ac335334f752",
       "status": "missing",
       "sourceFingerprint": "6f145b10a51cc992aa06d45ac91c85a982249aaf1a10c99b91632730a4f34c26",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a2b3ca7c7d3cd58005fc03a",
-      "dateValue": "2026-12-12T14:00",
-      "endDateValue": "2026-12-12T15:00",
-      "title": "Saturday STEM: Confetti Cannons!",
-      "description": "Kids will explore a fun STEM activity focused on the theme of the day.nbsp;This week kids will explore how energy transfers, air pressure, and projectile motion work by designing and testing their own confetti cannons!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a2b3ca7c7d3cd58005fc03a",
-      "status": "missing",
-      "sourceFingerprint": "db1c0c65bfefe99d9880f275e38d9865ebb19fd46de8bf6ef4d2627af13cda37",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6af74bbc8b254c003ad91a9f",
-      "dateValue": "2026-12-12T14:00",
-      "endDateValue": "2026-12-12T16:00",
-      "title": "TeenHQ Book Bedazzling",
-      "description": "Bring your favorite read and/or pick a new book from our collection of middle and high school level books, then get bedazzling.\\nBooks and bedazzling supplies provided.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6af74bbc8b254c003ad91a9f",
-      "status": "missing",
-      "sourceFingerprint": "cfc0e4d657b5ee4e6775dd0e2c63b59983a7b652cb651aca76779b787f79dc8f",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ae13c1129c3d6003332e3d9",
-      "dateValue": "2026-12-12T14:00",
-      "endDateValue": "2026-12-12T15:00",
-      "title": "The Hanukkah Miracle -- Holiday Puppet Show",
-      "description": "To celebrate the Hanukkah season, please come out and join the Almaden Library for a special, festivenbsp;performance ofnbsp;“The Hanukkah Miracle” -- a funnbsp;puppet show that brings Hanukkah to life!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae13c1129c3d6003332e3d9",
-      "status": "missing",
-      "sourceFingerprint": "bf906864afba96db43931bb9f5dade83b488a0b65ccd123dc4f143205351e0d9",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6aeb81303c35b95bcb29b2b0",
-      "dateValue": "2026-12-12T14:00",
-      "endDateValue": "2026-12-12T16:00",
-      "title": "Tutoring Kidz",
-      "description": "Through engaging games, creative activities, and interactive lessons, they help students strengthen their English and math skills while building confidence and discovering the joy of learning.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6aeb81303c35b95bcb29b2b0",
-      "status": "missing",
-      "sourceFingerprint": "7d2d091800e377095aee66b991972c4286039e73616be923547d2cfb1a12f478",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b049c0495b0491ca0048619",
-      "dateValue": "2026-12-12T15:00",
-      "endDateValue": "2026-12-12T16:15",
-      "title": "Athena Project",
-      "description": "Through games, crafts, experiments, storytelling, role-play, and collaborative projects, participants will strengthen critical thinking, problem-solving, creativity, and communication skills while exploring new ideas in a supportive and engaging environment.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b049c0495b0491ca0048619",
-      "status": "missing",
-      "sourceFingerprint": "47157432e9a4f23377b6de2be3b29e6a05e4b1b91acaad6641de7037a346a384",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

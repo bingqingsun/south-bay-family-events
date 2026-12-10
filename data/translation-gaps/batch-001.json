@@ -1,10 +1,10 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-10T16:46:29.624Z",
+  "generatedAt": "2026-12-10T16:48:39.207Z",
   "generatedForDate": "2026-12-10",
   "batch": 1,
-  "totalBatches": 7,
+  "totalBatches": 8,
   "entries": [
     {
       "id": "filoli-a4ccc9c666303cfb",
@@ -42,6 +42,32 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b109c14a2cc91003a51dbe1",
       "status": "missing",
       "sourceFingerprint": "952996ae375555cf643ff54b274e0ce6da3986e9c6973855d7d7cfe783494f50",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-f15693e48eeb5db6",
+      "dateValue": "2026-12-10",
+      "endDateValue": "2026-12-10T23:59:59",
+      "title": "Winter Reading Scavenger Hunt",
+      "description": "nbsp;Can you help us find them?",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa1d",
+      "status": "missing",
+      "sourceFingerprint": "c2edc65a665d75dc2677604cbf85682a916855600cde5f6555e84037692e693f",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-288bc5cace8c59ad",
+      "dateValue": "2026-12-10",
+      "endDateValue": "2026-12-10T23:59:59",
+      "title": "Write a Letter to Santa",
+      "description": "nbsp; Join us for a fun program of writing and sending a letter to Santa.nbsp; Children will learn how to write a letter and express their wishes.nbsp; For children 6+.\\nChildrennbsp;are invited tonbsp;write a letter to Santa through Dec 1-23 at Hillview.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b2d2ae0a8e0110bf9cb9",
+      "status": "missing",
+      "sourceFingerprint": "b0ab039e5a590a6223c45f54d29b72c39a2f6a0821abb190f6f10af203942922",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -124,6 +150,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "series-60845ad2da8df525",
+      "dateValue": "2026-12-10T12:15",
+      "endDateValue": "2026-12-10T15:35:00",
+      "title": "SPIDER-MAN: BRAND NEW BRAND NEW DAY",
+      "description": "PG13-rated movie screening at CineLux Gilroy.",
+      "source": "Official cinema listings",
+      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-gilroy-cafe-lounge/tickets/236631000302",
+      "status": "missing",
+      "sourceFingerprint": "0f760fcd5d3197e9bff793524b4cc02f6d11870fcd4af3f116c2969e45cedbc8",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "series-a6283b96c5372e18",
       "dateValue": "2026-12-10T14:00",
       "endDateValue": "2026-12-10T15:00",
@@ -187,6 +226,19 @@
       "sourceFingerprint": "eaa1d0e74cffdd2e0b1d858d75d258a88bd514ea22980b0f192011635bfdcc6e",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-b3c379e4af751d19",
+      "dateValue": "2026-12-10T16:00",
+      "endDateValue": "2026-12-10T17:00",
+      "title": "Reading To Children at the Willow Glen Library",
+      "description": "Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.nbsp;Children will enjoy one-on-one or small group interaction with our volunteersnbsp;Mike, Sally Matt.nbsp;Kids are also welcome to practice reading to our volunteer.Free.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/693c85b58b29ea2800c3f84c",
+      "status": "stale",
+      "sourceFingerprint": "885e1aeae33dc2526d0ce0fdbaa3a0db10f0838d2e4831993244085be01ca86a",
+      "priorTitleZh": "Willow Glen 图书馆儿童阅读陪伴",
+      "priorDescriptionZh": "志愿者 Mike、Sally 和 Matt 通过一对一或小组阅读陪伴，帮助孩子培养阅读兴趣；孩子也欢迎向志愿者朗读。"
     },
     {
       "id": "rss-6ae0f1f1035faf0033df689d",
@@ -293,7 +345,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a99d5583b6c71003e5d974e",
+      "id": "series-f363468270bfa924",
       "dateValue": "2026-12-11T15:00",
       "endDateValue": "2026-12-11T17:00",
       "title": "Friday Crafternoons at Joyce Ellington Branch Library",
@@ -332,7 +384,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-694450b8ea69de6e00104864",
+      "id": "series-50375b76b51601c6",
       "dateValue": "2026-12-11T15:30",
       "endDateValue": "2026-12-11T17:00",
       "title": "Video Game Zone",
@@ -449,7 +501,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6aa4454bf9ed2e00384fe31f",
+      "id": "series-956619fcbc7351ab",
       "dateValue": "2026-12-11T16:00",
       "endDateValue": "2026-12-11T17:00",
       "title": "LEGO® Engineering Club",
@@ -462,7 +514,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a989e34be148200298c0f6e",
+      "id": "series-4ce9c14d8d0d9931",
       "dateValue": "2026-12-11T16:00",
       "endDateValue": "2026-12-11T17:00",
       "title": "Reading to Children",
@@ -471,58 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a989e34be148200298c0f6e",
       "status": "missing",
       "sourceFingerprint": "074495727822bb2847f12e5fdcf4466885655c1c200c9ee7c346539731f5a2d2",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a3d7ba06db61d280097f4bd",
-      "dateValue": "2026-12-11T16:00",
-      "endDateValue": "2026-12-11T17:00",
-      "title": "STEAM Club",
-      "description": "Each week,nbsp;participants will experience an exciting, new STEAM adventure involvingnbsp;hands-on activities that integrate different aspects of STEAM and showcase how STEAM concepts are appliednbsp;in the real worldnbsp;(a list of session topics may be found here).",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3d7ba06db61d280097f4bd",
-      "status": "missing",
-      "sourceFingerprint": "c482027e6623b231080478ca5ec8443a91ec5b25d735bb905f4c3e14ca18977d",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ad39f89fee2d21deb23e681",
-      "dateValue": "2026-12-11T16:00",
-      "endDateValue": "2026-12-11T17:00",
-      "title": "Stories & Songs in Persian !",
-      "description": "Children andnbsp;Families will enjoy stories and music that encourages plays and exploration, all in Persian language.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad39f89fee2d21deb23e681",
-      "status": "missing",
-      "sourceFingerprint": "74ec983b79e5b2a0ace9bb8473e719dcf725c84740322b36553e42372b4baee7",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b049338682b471c94d11457",
-      "dateValue": "2026-12-11T16:30",
-      "endDateValue": "2026-12-11T17:30",
-      "title": "AI Made Simple for Adults and Seniors",
-      "description": "This free, interactive workshop is led by local high school students from Next Vision AI, whose community AI education work was recently featured in the Mercury News, and helps older adults explore AI—no prior experience required.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b049338682b471c94d11457",
-      "status": "missing",
-      "sourceFingerprint": "5b6d107a6d5d9c516e4eb74729a68f532cb3d9902820757e8c51eaef130d2d86",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-698fb6994a9fd98b7f7df316",
-      "dateValue": "2026-12-11T16:30",
-      "endDateValue": "2026-12-11T17:30",
-      "title": "Almaden Teens Reach Meeting",
-      "description": "Join ournbsp;teen service group andnbsp;earn community service credit, supporting the community by assisting with book displays, presenting children's programs, running book sales and more.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/698fb6994a9fd98b7f7df316",
-      "status": "missing",
-      "sourceFingerprint": "5caaeeb13e1256b4dbd3b90374152543f135dfcb2ddadf913d81fe430ed65c2f",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

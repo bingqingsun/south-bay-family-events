@@ -8,24 +8,24 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?audiences=5b28181c4727c7344c796675%2C5b28181c4727c7344c796676%2C5b28181c4727c7344c796677%2C5b28181c4727c7344c796678%2C5b28181c4727c7344c796679%2C5b28181c4727c7344c79667a%2C5b2a5dcb2c1d736b168c62ac",
       "status": "ok",
-      "next60Days": 160,
-      "next90Days": 160
+      "next60Days": 166,
+      "next90Days": 166
     },
     {
       "source": "San José Public Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events",
       "status": "ok",
-      "next60Days": 184,
-      "next90Days": 184
+      "next60Days": 215,
+      "next90Days": 215
     },
     {
       "source": "Palo Alto City Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/paloalto/rss/events",
       "status": "ok",
-      "next60Days": 33,
-      "next90Days": 40
+      "next60Days": 36,
+      "next90Days": 44
     },
     {
       "source": "City of Cupertino",
@@ -40,8 +40,8 @@
       "method": "paloalto",
       "feedUrl": "https://www.paloalto.gov/Events-Directory",
       "status": "ok",
-      "next60Days": 0,
-      "next90Days": 0
+      "next60Days": 1,
+      "next90Days": 1
     },
     {
       "source": "Palo Alto Children's Theatre",
@@ -80,8 +80,8 @@
       "method": "filoli",
       "feedUrl": "https://filoli.org/whats-on/events/",
       "status": "ok",
-      "next60Days": 3,
-      "next90Days": 3
+      "next60Days": 4,
+      "next90Days": 4
     },
     {
       "source": "Montalvo Arts Center",
@@ -127,7 +127,7 @@
       "source": "Santa Clara County Parks",
       "method": "search-only",
       "feedUrl": "",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -135,7 +135,7 @@
       "source": "City of San José",
       "method": "search-only",
       "feedUrl": "",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -151,7 +151,7 @@
       "source": "City of Mountain View",
       "method": "search-only",
       "feedUrl": "",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -167,13 +167,13 @@
       "source": "Santa Clara Community Calendar",
       "method": "search-only",
       "feedUrl": "",
-      "status": "failed",
+      "status": "not run",
       "next60Days": 0,
       "next90Days": 0
     }
   ],
   "onSale": [],
-  "translationGaps": 243,
+  "translationGaps": 285,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -201,7 +201,7 @@
     },
     {
       "title": "Once Upon a Nutcracker",
-      "dateValue": "2026-12-11T13:00",
+      "dateValue": "2026-12-11T10:00",
       "registrationStatus": "required",
       "url": "https://www.sanjose.org/events/once-upon-nutcracker"
     },
@@ -254,6 +254,12 @@
       "url": "https://www.gilroygardens.org/new-years-eve/"
     },
     {
+      "title": "Little Snowflakes: A Frozen Sensory Adventure",
+      "dateValue": "2027-01-16T10:00",
+      "registrationStatus": "required",
+      "url": "https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0"
+    },
+    {
       "title": "Wild Kratts Live! 2.0 – Activate Creature Power!",
       "dateValue": "2027-01-24T13:00",
       "registrationStatus": "required",
@@ -264,14 +270,21 @@
       "dateValue": "2027-02-10T19:00",
       "registrationStatus": "required",
       "url": "https://www.cmtsj.org/alice-in-wonderland/"
+    },
+    {
+      "title": "Little Love Bugs: A Valentine's Sensory Adventure",
+      "dateValue": "2027-02-12T10:00",
+      "registrationStatus": "required",
+      "url": "https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0"
+    },
+    {
+      "title": "Sesame Street Live: Elmo's Got the Moves",
+      "dateValue": "2027-02-21T14:00",
+      "registrationStatus": "required",
+      "url": "https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves"
     }
   ],
   "alerts": [
-    {
-      "kind": "coverage-review",
-      "source": "City of Palo Alto",
-      "detail": "No published events in the next 60 days; check the official calendar."
-    },
     {
       "kind": "coverage-review",
       "source": "Happy Hollow Park & Zoo",
@@ -340,7 +353,7 @@
     {
       "kind": "ticket-review",
       "source": "The Great Dickens Christmas Fair",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://dickensfair.com/media-info/). Last verified 0 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://dickensfair.com/media-info/). Last verified -1 days ago."
     },
     {
       "kind": "ticket-review",
@@ -350,17 +363,17 @@
     {
       "kind": "ticket-review",
       "source": "Once Upon a Nutcracker",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/once-upon-nutcracker). Last verified 22 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/once-upon-nutcracker). Last verified -1 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "North Pole Nights",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/). Last verified 0 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/). Last verified -1 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Signing Santa",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cupertino.gov/Parks-Recreation/Events/Signing-Santa/Signing-Santa-Event). Last verified 0 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cupertino.gov/Parks-Recreation/Events/Signing-Santa/Signing-Santa-Event). Last verified -1 days ago."
     },
     {
       "kind": "ticket-review",
@@ -380,7 +393,7 @@
     {
       "kind": "ticket-review",
       "source": "Join-A-Ranger: Night Hike and Flashlight Tour",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Join-A-Ranger-Night-Hike-and-Flashlight-Tour). Last verified 0 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Join-A-Ranger-Night-Hike-and-Flashlight-Tour). Last verified -1 days ago."
     },
     {
       "kind": "ticket-review",
@@ -405,7 +418,7 @@
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "243 current translations require review in data/translation-gaps/."
+      "detail": "285 current translations require review in data/translation-gaps/."
     }
   ]
 }
