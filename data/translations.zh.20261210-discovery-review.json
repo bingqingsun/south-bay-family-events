@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official organizer discovery review on December 10, 2026",
+  "entries": [
+    {
+      "id": "editorial-once-upon-nutcracker-2026",
+      "title": "《初识胡桃夹子》",
+      "description": "San Jose Dance Theatre 带来两场适合全家的《胡桃夹子》入门演出，分别于上午 10 点和下午 1 点开始；内容包括精简芭蕾片段和幕后介绍。",
+      "sourceFingerprint": "3c79e5e2f7066981a3835692bd4b6356cf8f54522f1713614fb08c10f8c832eb",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-10T17:00:00Z"
+    },
+    {
+      "id": "editorial-sjprns-little-snowflakes-2027-01-16",
+      "title": "小雪花：冰雪感官探险",
+      "description": "18 个月至 3 岁的幼儿可与家长一起探索以冰雪和冬季魔法为主题的动手感官站。",
+      "sourceFingerprint": "40c4c30a3734acb909b3dbf264b5d3e7695aa257eb96e71a85a71fc06e451f94",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-10T17:00:00Z"
+    },
+    {
+      "id": "editorial-sjprns-little-love-bugs-2027-02-12",
+      "title": "小爱虫：情人节感官探险",
+      "description": "18 个月至 3 岁的幼儿可与家长一起探索情人节主题的感官站、色彩和材质。",
+      "sourceFingerprint": "de596d602d0428b700549563911a24921d2e0b641c09a6e1b8e6d78e2fc86f3b",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-10T17:00:00Z"
+    },
+    {
+      "id": "editorial-sesame-street-live-san-jose-2027-02-21",
+      "title": "《芝麻街现场：Elmo 动起来》",
+      "description": "Elmo 和《芝麻街》的朋友们邀请全家在这场互动舞台演出中一起唱歌、跳舞和动起来。",
+      "sourceFingerprint": "94add0df394e494f6d0ef092e968f669268ec9e5a1956ff330e4ed045ed66c51",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-10T17:00:00Z"
+    }
+  ]
+}
