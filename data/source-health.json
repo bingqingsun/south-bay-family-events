@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:46:49.859Z",
+  "generatedAt": "2026-12-10T23:03:19.394Z",
   "configuredSources": 109,
   "directSources": 103,
   "fallbackSourcesRun": 0,
@@ -12,7 +12,7 @@
       "method": "rss",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 199,
+      "eventCount": 200,
       "failureStreak": 0,
       "error": ""
     },
@@ -22,7 +22,7 @@
       "method": "rss",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 368,
+      "eventCount": 370,
       "failureStreak": 0,
       "error": ""
     },
@@ -237,7 +237,7 @@
       "method": "cinelux",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 10,
+      "eventCount": 9,
       "failureStreak": 0,
       "error": ""
     },
@@ -267,7 +267,7 @@
       "method": "cinelux",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 11,
+      "eventCount": 8,
       "failureStreak": 0,
       "error": ""
     },
@@ -277,7 +277,7 @@
       "method": "cinelux",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 11,
+      "eventCount": 10,
       "failureStreak": 0,
       "error": ""
     },
@@ -288,7 +288,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 137,
+      "failureStreak": 138,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -298,7 +298,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 137,
+      "failureStreak": 138,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -308,7 +308,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 137,
+      "failureStreak": 138,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -358,7 +358,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 47,
+      "failureStreak": 48,
       "error": "MLS official schedule was not valid: 404"
     },
     {
@@ -367,7 +367,7 @@
       "method": "showare",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 81,
+      "eventCount": 80,
       "failureStreak": 0,
       "error": ""
     },
@@ -416,10 +416,10 @@
       "name": "Los Altos History Museum",
       "method": "lahm",
       "mode": "direct",
-      "status": "failed",
+      "status": "ok",
       "eventCount": 0,
-      "failureStreak": 1,
-      "error": "Los Altos History Museum event list was not valid: 202"
+      "failureStreak": 0,
+      "error": ""
     },
     {
       "key": "Museum of American Heritage|moah.org|https://www.moah.org/moahevents",
@@ -448,7 +448,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 70,
+      "failureStreak": 71,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
@@ -588,7 +588,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 1,
+      "failureStreak": 2,
       "error": "Google Visitor Experience calendar was not valid: 404"
     },
     {
@@ -618,7 +618,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 59,
+      "failureStreak": 60,
       "error": "Wix official event list was not valid: 200"
     },
     {
@@ -1025,7 +1025,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 39,
+      "failureStreak": 40,
       "error": "Annual festival official page was not valid: 404"
     },
     {
@@ -1082,47 +1082,47 @@
   "alerts": [
     {
       "name": "Cinemark Century Oakridge 20",
-      "failureStreak": 137,
+      "failureStreak": 138,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark Century Great Mall 20",
-      "failureStreak": 137,
+      "failureStreak": 138,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark CineArts Santana Row",
-      "failureStreak": 137,
+      "failureStreak": 138,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "San Jose Earthquakes",
-      "failureStreak": 47,
+      "failureStreak": 48,
       "error": "MLS official schedule was not valid: 404"
     },
     {
       "name": "City of Los Altos Parks & Recreation",
-      "failureStreak": 70,
+      "failureStreak": 71,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
       "name": "365 Night Market",
-      "failureStreak": 59,
+      "failureStreak": 60,
       "error": "Wix official event list was not valid: 200"
     },
     {
       "name": "South Bay Clean Creeks Coalition",
-      "failureStreak": 39,
+      "failureStreak": 40,
       "error": "Annual festival official page was not valid: 404"
     }
   ],
   "publicationStages": {
     "usable-official-description": {
       "before": {
-        "Palo Alto City Library": 199,
-        "San José Public Library": 368,
+        "Palo Alto City Library": 200,
+        "San José Public Library": 370,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 432,
@@ -1131,10 +1131,10 @@
         "Foothill College": 11,
         "Stanford Events": 1,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1150,14 +1150,16 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 199,
-        "San José Public Library": 368,
+        "Palo Alto City Library": 200,
+        "San José Public Library": 370,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 432,
@@ -1165,10 +1167,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1184,16 +1186,18 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       }
     },
     "not-closure": {
       "before": {
-        "Palo Alto City Library": 199,
-        "San José Public Library": 368,
+        "Palo Alto City Library": 200,
+        "San José Public Library": 370,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 432,
@@ -1201,10 +1205,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1220,14 +1224,16 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 199,
-        "San José Public Library": 368,
+        "Palo Alto City Library": 200,
+        "San José Public Library": 370,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 432,
@@ -1235,10 +1241,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1254,16 +1260,18 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       }
     },
     "not-routine-venue-access": {
       "before": {
-        "Palo Alto City Library": 199,
-        "San José Public Library": 368,
+        "Palo Alto City Library": 200,
+        "San José Public Library": 370,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 432,
@@ -1271,10 +1279,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1290,14 +1298,16 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 199,
-        "San José Public Library": 368,
+        "Palo Alto City Library": 200,
+        "San José Public Library": 370,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 432,
@@ -1305,10 +1315,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1324,16 +1334,18 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       }
     },
     "not-routine-support-service": {
       "before": {
-        "Palo Alto City Library": 199,
-        "San José Public Library": 368,
+        "Palo Alto City Library": 200,
+        "San José Public Library": 370,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 432,
@@ -1341,10 +1353,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1360,14 +1372,16 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 199,
-        "San José Public Library": 319,
+        "Palo Alto City Library": 200,
+        "San José Public Library": 317,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 406,
@@ -1375,10 +1389,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1394,16 +1408,18 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       }
     },
     "available": {
       "before": {
-        "Palo Alto City Library": 199,
-        "San José Public Library": 319,
+        "Palo Alto City Library": 200,
+        "San José Public Library": 317,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 406,
@@ -1411,10 +1427,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1430,14 +1446,16 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 198,
-        "San José Public Library": 319,
+        "Palo Alto City Library": 199,
+        "San José Public Library": 317,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 406,
@@ -1445,10 +1463,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1464,16 +1482,18 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       }
     },
     "family-relevant": {
       "before": {
-        "Palo Alto City Library": 198,
-        "San José Public Library": 319,
+        "Palo Alto City Library": 199,
+        "San José Public Library": 317,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 406,
@@ -1481,10 +1501,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1500,14 +1520,16 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 198,
-        "San José Public Library": 319,
+        "Palo Alto City Library": 199,
+        "San José Public Library": 317,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 406,
@@ -1515,10 +1537,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1534,16 +1556,18 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       }
     },
     "quality-reviewed": {
       "before": {
-        "Palo Alto City Library": 198,
-        "San José Public Library": 319,
+        "Palo Alto City Library": 199,
+        "San José Public Library": 317,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 8,
+        "The Tech Interactive": 14,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
         "Santa Clara County Library District": 406,
@@ -1551,10 +1575,10 @@
         "Gilroy Gardens": 19,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 66,
+        "Palo Alto Children's Theatre": 65,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 4,
@@ -1570,25 +1594,27 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 183,
-        "San José Public Library": 296,
+        "Palo Alto City Library": 184,
+        "San José Public Library": 293,
         "Midpeninsula Regional Open Space District": 4,
-        "The Tech Interactive": 7,
+        "The Tech Interactive": 13,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 322,
+        "Santa Clara County Library District": 320,
         "City of Cupertino": 8,
         "Gilroy Gardens": 18,
         "Foothill College": 11,
         "San Jose Sharks": 26,
-        "CineLux Theatres": 42,
+        "CineLux Theatres": 37,
         "SAP Center": 8,
         "San Jose Giants": 3,
-        "Palo Alto Children's Theatre": 38,
+        "Palo Alto Children's Theatre": 37,
         "Peninsula Youth Theatre": 16,
         "San Jose Barracuda": 21,
         "Filoli Historic House & Garden": 3,
@@ -1604,47 +1630,45 @@
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
         "Google Visitor Experience": 3,
+        "Computer History Museum": 2,
         "History San José": 1,
-        "De Anza College Planetarium": 3
+        "De Anza College Planetarium": 3,
+        "Visit San Jose": 1
       }
     }
   },
   "paloAltoChildrensTheatreEnrichment": {
-    "checkedAt": "2026-12-10T16:46:49.859Z",
+    "checkedAt": "2026-12-10T23:03:19.394Z",
     "enriched": 5
   },
   "canonicalDetailEnrichment": {
     "frameworkVersion": "canonical-detail-enrichment-v1",
-    "checkedAt": "2026-12-10T16:46:49.859Z",
-    "enriched": 452,
+    "checkedAt": "2026-12-10T23:03:19.394Z",
+    "enriched": 409,
     "cached": 11,
-    "identity-mismatch": 31,
-    "fetch-blocked": 80,
+    "identity-mismatch": 25,
+    "fetch-blocked": 132,
     "fieldUpdates": {
-      "description": 368,
-      "image": 3,
-      "costStatus": 1,
-      "costLabel": 1,
-      "costSource": 1,
-      "costEvidence": 1,
-      "place": 242,
-      "endDateValue": 351,
-      "address": 9,
-      "ageSource": 2
+      "description": 325,
+      "image": 2,
+      "place": 204,
+      "endDateValue": 308,
+      "ageSource": 1,
+      "address": 7
     }
   },
   "officialImageEnrichment": {
     "frameworkVersion": "official-image-enrichment-v2",
-    "checkedAt": "2026-12-10T16:46:49.859Z",
-    "official": 436,
+    "checkedAt": "2026-12-10T23:03:19.394Z",
+    "official": 394,
     "missing": 4,
     "failure:no_verified_official_image_candidate": 4,
-    "unclassified": 129,
+    "unclassified": 174,
     "generated-editorial": 1
   },
   "editorialCoverGeneration": {
     "frameworkVersion": "editorial-cover-v1",
-    "checkedAt": "2026-12-10T16:46:49.859Z",
+    "checkedAt": "2026-12-10T23:03:19.394Z",
     "generated": 5,
     "byReason": {
       "no_verified_official_image_candidate": 4,
@@ -1665,12 +1689,12 @@
     "Santa Clara County Library District": 166,
     "Santana Row": 3,
     "The Tech Interactive": 7,
-    "San José Public Library": 218,
+    "San José Public Library": 221,
     "Palo Alto Children's Theatre": 5,
-    "Palo Alto City Library": 49,
     "Official cinema listings": 2,
     "Peninsula Youth Theatre": 8,
     "San Jose Theaters": 5,
+    "Palo Alto City Library": 48,
     "Gilroy Gardens": 3,
     "City of Palo Alto": 1,
     "San Jose Sharks": 26,
@@ -1688,21 +1712,22 @@
     "San Jose Barracuda": 21,
     "Gamble Garden": 1,
     "Palo Alto Junior Museum & Zoo": 1,
+    "Visit San Jose": 1,
     "SAP Center": 1,
     "San Jose Giants": 3,
     "Computer History Museum": 2
   },
   "officialImageMirror": {
     "frameworkVersion": "official-image-mirror-v1",
-    "checkedAt": "2026-12-10T16:48:30.725Z",
+    "checkedAt": "2026-12-10T23:05:26.417Z",
     "configuredSources": 1,
     "mirroredEvents": 5,
     "mirroredAssets": 4,
     "failures": []
   },
   "publishedImageCoverage": {
-    "checkedAt": "2026-12-10T16:48:31.521Z",
-    "officialOrSource": 568,
+    "checkedAt": "2026-12-10T23:05:27.750Z",
+    "officialOrSource": 570,
     "illustration": 8,
     "missing": 0,
     "unresolvedOfficial": [

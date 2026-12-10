@@ -16,16 +16,16 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events",
       "status": "ok",
-      "next60Days": 215,
-      "next90Days": 215
+      "next60Days": 218,
+      "next90Days": 218
     },
     {
       "source": "Palo Alto City Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/paloalto/rss/events",
       "status": "ok",
-      "next60Days": 36,
-      "next90Days": 44
+      "next60Days": 35,
+      "next90Days": 43
     },
     {
       "source": "City of Cupertino",
@@ -173,7 +173,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 285,
+  "translationGaps": 295,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -418,7 +418,7 @@
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "285 current translations require review in data/translation-gaps/."
+      "detail": "295 current translations require review in data/translation-gaps/."
     }
   ]
 }
