@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "auditedForDate": "2026-12-10",
+  "auditedForDate": "2026-12-11",
   "horizonDays": 90,
   "coverage": [
     {
@@ -8,24 +8,24 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?audiences=5b28181c4727c7344c796675%2C5b28181c4727c7344c796676%2C5b28181c4727c7344c796677%2C5b28181c4727c7344c796678%2C5b28181c4727c7344c796679%2C5b28181c4727c7344c79667a%2C5b2a5dcb2c1d736b168c62ac",
       "status": "ok",
-      "next60Days": 166,
-      "next90Days": 166
+      "next60Days": 167,
+      "next90Days": 168
     },
     {
       "source": "San José Public Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events",
       "status": "ok",
-      "next60Days": 218,
-      "next90Days": 218
+      "next60Days": 224,
+      "next90Days": 224
     },
     {
       "source": "Palo Alto City Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/paloalto/rss/events",
       "status": "ok",
-      "next60Days": 35,
-      "next90Days": 43
+      "next60Days": 34,
+      "next90Days": 42
     },
     {
       "source": "City of Cupertino",
@@ -104,8 +104,8 @@
       "method": "tribe",
       "feedUrl": "https://www.hiller.org/wp-json/tribe/events/v1/events?per_page=50",
       "status": "ok",
-      "next60Days": 14,
-      "next90Days": 16
+      "next60Days": 15,
+      "next90Days": 17
     },
     {
       "source": "CuriOdyssey",
@@ -120,14 +120,14 @@
       "method": "timely",
       "feedUrl": "https://events.timely.fun/jc0x91t0/stream?tags=677512582",
       "status": "ok",
-      "next60Days": 3,
-      "next90Days": 4
+      "next60Days": 2,
+      "next90Days": 3
     },
     {
       "source": "Santa Clara County Parks",
       "method": "search-only",
       "feedUrl": "",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -135,7 +135,7 @@
       "source": "City of San José",
       "method": "search-only",
       "feedUrl": "",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -151,7 +151,7 @@
       "source": "City of Mountain View",
       "method": "search-only",
       "feedUrl": "",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -167,13 +167,13 @@
       "source": "Santa Clara Community Calendar",
       "method": "search-only",
       "feedUrl": "",
-      "status": "not run",
+      "status": "failed",
       "next60Days": 0,
       "next90Days": 0
     }
   ],
   "onSale": [],
-  "translationGaps": 295,
+  "translationGaps": 308,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -198,12 +198,6 @@
       "dateValue": "2026-12-04T19:30",
       "registrationStatus": "required",
       "url": "https://www.svshakespeare.org/carol"
-    },
-    {
-      "title": "Once Upon a Nutcracker",
-      "dateValue": "2026-12-11T10:00",
-      "registrationStatus": "required",
-      "url": "https://www.sanjose.org/events/once-upon-nutcracker"
     },
     {
       "title": "North Pole Nights",
@@ -343,12 +337,12 @@
     {
       "kind": "ticket-review",
       "source": "San Jose Holiday Lights 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 30 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 31 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Lights",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 30 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 31 days ago."
     },
     {
       "kind": "ticket-review",
@@ -358,12 +352,7 @@
     {
       "kind": "ticket-review",
       "source": "A Christmas Carol 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.svshakespeare.org/carol). Last verified 13 days ago."
-    },
-    {
-      "kind": "ticket-review",
-      "source": "Once Upon a Nutcracker",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/once-upon-nutcracker). Last verified -1 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.svshakespeare.org/carol). Last verified 14 days ago."
     },
     {
       "kind": "ticket-review",
@@ -378,17 +367,17 @@
     {
       "kind": "ticket-review",
       "source": "Lunch with Santa at Gilroy Gardens",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/#lunch-with-santa). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/#lunch-with-santa). Last verified 10 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Spectacular",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.symphonysanjose.org/attend/2026-2027-season/concerts/holiday-spectacular/). Last verified 20 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.symphonysanjose.org/attend/2026-2027-season/concerts/holiday-spectacular/). Last verified 21 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "A Magical Cirque Christmas",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/magical-cirque-christmas). Last verified 22 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/magical-cirque-christmas). Last verified 23 days ago."
     },
     {
       "kind": "ticket-review",
@@ -398,27 +387,27 @@
     {
       "kind": "ticket-review",
       "source": "Holiday Feast at Gilroy Gardens",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/#holiday-feast). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/#holiday-feast). Last verified 10 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "New Year's Eve Celebration at Gilroy Gardens",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 10 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Wild Kratts Live! 2.0 – Activate Creature Power!",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/wild-kratts-live-20-activate-creature-power). Last verified 20 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/events/wild-kratts-live-20-activate-creature-power). Last verified 21 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Alice in Wonderland Jr.",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cmtsj.org/alice-in-wonderland/). Last verified 13 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cmtsj.org/alice-in-wonderland/). Last verified 14 days ago."
     },
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "295 current translations require review in data/translation-gaps/."
+      "detail": "308 current translations require review in data/translation-gaps/."
     }
   ]
 }
