@@ -64,9 +64,12 @@ jobs:
       - name: Apply approved Chinese translations
         run: node scripts/apply-event-translations.mjs
 
+      - name: Rebuild translation gap snapshot
+        run: node scripts/build-translation-gaps.mjs
+
       - name: Commit deterministic materialization if needed
         run: |
-          git add 'data/translations.zh*.json' data/translations.zh.js data/events.json data/events.js
+          git add 'data/translations.zh*.json' data/translations.zh.js data/events.json data/events.js data/translation-gaps
           if git diff --staged --quiet; then
             echo "Translation materialization already matches the reviewed sidecars."
           else
