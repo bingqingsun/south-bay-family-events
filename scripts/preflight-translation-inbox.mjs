@@ -85,13 +85,13 @@ export function validateTranslationInboxPreflight({
     issues.push('snapshot: canonical event count changed (' + manifest.sourceEventCount + ' -> ' + events.length + ')');
   }
 
-  const active = events.filter(e => isActiveForTranslation(e, today));
-  if (manifest.activeEventCount !== active.length) {
-    issues.push('snapshot: active event count changed (' + manifest.activeEventCount + ' -> ' + active.length + '); refresh snapshot');
+  const snapshotEvents = events.filter(e => isActiveForTranslation(e, manifest.generatedForDate));
+  if (manifest.activeEventCount !== snapshotEvents.length) {
+    issues.push('snapshot: active event count changed (' + manifest.activeEventCount + ' -> ' + snapshotEvents.length + '); refresh snapshot');
   }
 
   const eventById = new Map();
-  for (const event of active) {
+  for (const event of snapshotEvents) {
     if (!event?.id || eventById.has(event.id)) {
       issues.push('canonical: duplicate or missing event ID ' + event?.id);
       continue;
@@ -141,6 +141,7 @@ export function validateTranslationInboxPreflight({
     fail(issues);
   }
 
+  const active = events.filter(e => isActiveForTranslation(e, today));
   const audit = auditTranslationCatalog(active, catalog);
   if (audit.duplicates.length || audit.problems.length ||
       audit.stats.missing || audit.stats.stale || audit.stats.invalid) {

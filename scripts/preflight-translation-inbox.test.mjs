@@ -8,7 +8,7 @@ const today = '2026-11-11';
 const events = [
   { id: 'current', title: 'Storytime 2026', description: 'Songs and stories.', dateValue: '2026-11-12T10:00' },
   { id: 'missing', title: 'Music for Grades K-8', description: 'Learn songs together.', dateValue: '2026-11-12T11:00' },
-  { id: 'stale', title: 'Craft Day', description: 'Make a paper lantern.', dateValue: '2026-11-12T12:00' },
+  { id: 'stale', title: 'Craft Day', description: 'Make a paper lantern.', dateValue: '2026-11-11T12:00' },
   { id: 'expired', title: 'Past Event', description: 'Already ended.', dateValue: '2026-11-09T12:00', endDateValue: '2026-11-09T13:00' }
 ];
 
@@ -51,6 +51,11 @@ assert.equal(ok.submitted, 2);
 assert.equal(ok.stats.current, 3);
 assert.equal(ok.stats.missing + ok.stats.stale + ok.stats.invalid, 0);
 assert.equal(validateTranslationInboxPreflight({ ...input, catalogOnly: true, inbox: null }).stats.current, 3);
+
+const afterMidnight = validateTranslationInboxPreflight({ ...input, today: '2026-11-12' });
+assert.equal(afterMidnight.active, 2);
+assert.equal(afterMidnight.submitted, 2);
+assert.equal(afterMidnight.stats.current, 2);
 
 const badDate = structuredClone(input.batches);
 badDate[0].generatedAt = '2026-11-10T00:00:00Z';
