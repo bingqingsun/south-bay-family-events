@@ -1,49 +1,16 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-11T23:44:31.396Z",
-  "generatedForDate": "2026-12-11",
+  "generatedAt": "2026-12-12T22:18:06.989Z",
+  "generatedForDate": "2026-12-12",
   "sourceEventCount": 586,
-  "activeEventCount": 586,
+  "activeEventCount": 544,
   "stats": {
-    "current": 278,
-    "gaps": 308,
-    "missing": 296,
-    "stale": 12,
+    "current": 544,
+    "gaps": 0,
+    "missing": 0,
+    "stale": 0,
     "invalid": 0
   },
-  "batches": [
-    {
-      "file": "batch-001.json",
-      "count": 40
-    },
-    {
-      "file": "batch-002.json",
-      "count": 40
-    },
-    {
-      "file": "batch-003.json",
-      "count": 40
-    },
-    {
-      "file": "batch-004.json",
-      "count": 40
-    },
-    {
-      "file": "batch-005.json",
-      "count": 40
-    },
-    {
-      "file": "batch-006.json",
-      "count": 40
-    },
-    {
-      "file": "batch-007.json",
-      "count": 40
-    },
-    {
-      "file": "batch-008.json",
-      "count": 28
-    }
-  ]
+  "batches": []
 }
