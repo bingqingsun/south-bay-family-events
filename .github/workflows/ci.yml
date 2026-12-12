@@ -147,6 +147,8 @@ jobs:
         run: |
           node scripts/event-translations.test.mjs
           node scripts/preflight-translation-inbox.test.mjs
+      - name: Verify published Weekend Picks against the committed event snapshot
+        run: node scripts/weekend-picks-runtime.test.mjs
       - name: Smoke-test live official source refresh
         run: node scripts/update-events.mjs
         env:
@@ -194,7 +196,6 @@ jobs:
           node scripts/map-navigation.test.mjs
           node scripts/collection-runtime.test.mjs
           node scripts/halloween-collection.test.mjs
-          node scripts/weekend-picks-runtime.test.mjs
           node scripts/weekly-picks.test.mjs
           node scripts/link-health.test.mjs
           node scripts/detail-url.test.mjs
