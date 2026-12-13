@@ -179,6 +179,17 @@
       "sourceUrl": "https://www.hiller.org/event/virtual-reality/"
     },
     {
+      "id": "calendar-294524",
+      "sourceFingerprint": "753070513a86419b5d8400a9783a55bda35b688e55081efc66fcf3000be26e0f",
+      "title": "天体生物学、行星保护与寻找外星生命",
+      "description": "如果有一天我们发现其他生命，区分真实事实与媒体炒作或科幻内容将至关重要。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://www.hiller.org/event/astro_planet_et/"
+    },
+    {
       "id": "chcp-54fbd23d1ca02837",
       "sourceFingerprint": "b39b71520a49d46a625d887d458edaf9abb76e3f03ffa19764aea51f88fe5969",
       "title": "CHCP 外展活动：HSJ San José Roots Celebration",
@@ -289,6 +300,17 @@
       "override": true
     },
     {
+      "id": "cinelux-d20be5d97b024db4",
+      "sourceFingerprint": "2f5f3c509995082da1bc2e431ad36499ed4e47df9eb1d5024290fef4cd44d0af",
+      "title": "《极地特快》",
+      "description": "在 CineLux Los Gatos 放映，影片分级为 G。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-los-gatos-theatre/tickets/073146000060"
+    },
+    {
       "id": "cupertino-1ad798fe691514cf",
       "sourceFingerprint": "932b6eb53b21601422d4dfc255ff940e692044c401458d323deee7034583d795",
       "title": "2026–27 学年库比蒂诺安全上学路线工作组会议",
@@ -320,6 +342,17 @@
       "translationSource": "chatgpt-reviewed",
       "reviewedAt": "2026-10-26T15:16:01.519Z",
       "override": true
+    },
+    {
+      "id": "cupertino-302b640ec03d88dd",
+      "sourceFingerprint": "10ea87314a511708b01e249d517c5e0b59426aaa3574d3c239042364b545de22",
+      "title": "Baer 铁匠铺演示",
+      "description": "Cupertino 市的会议议程及视频链接目前无法访问。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Baer-Blacksmith-Shop-Demonstrations"
     },
     {
       "id": "cupertino-5893855b99cf3ded",
@@ -375,6 +408,28 @@
       "reviewedAt": "2026-11-12T00:21:05.515Z",
       "override": true,
       "sourceUrl": "https://www.cupertino.gov/Your-City/Departments/Public-Works/Transportation-Mobility/Safe-Routes-to-School-SR2S/SR2S-Working-Group"
+    },
+    {
+      "id": "cupertino-a3fcffa4fa3634e0",
+      "sourceFingerprint": "4d3b74728e1f6052504f389b723ae217a391bed31f1c1778df22f1d7f1b0863c",
+      "title": "Cupertino 咖啡馆",
+      "description": "安心准备考试的同时，可享用免费的 Panda Express 餐食、零食和咖啡。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://www.cupertino.gov/Parks-Recreation/Events/Cupertino-Caf%C3%A9"
+    },
+    {
+      "id": "cupertino-b80a09915afd9bac",
+      "sourceFingerprint": "b56d26cbb0e4aa04b01970cfd3117b13591d7cc55006a748929206efe37cea75",
+      "title": "甜心社交会",
+      "description": "Cupertino 市的会议议程及视频链接目前无法访问。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://www.cupertino.gov/Parks-Recreation/Events/Sweetheart-Social"
     },
     {
       "id": "cupertino-d464f2babbdf75fb",
@@ -737,6 +792,17 @@
       "reviewedAt": "2026-12-12T22:17:33.924Z",
       "override": true,
       "sourceUrl": "https://sjpl.bibliocommons.com/events/677c54effea9b97171fe8f9c"
+    },
+    {
+      "id": "rss-677d78bede0d01f3611a7be4",
+      "sourceFingerprint": "f580b45a15acf5788702e40a1db445197d4200803ca4d775125906caa889e27c",
+      "title": "家庭故事时间",
+      "description": "一起体验有趣的故事、手指游戏、动作童谣和歌曲！",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sccl.bibliocommons.com/events/677d78bede0d01f3611a7be4"
     },
     {
       "id": "rss-67ae6d3ab77ff728002c069a",
@@ -1487,6 +1553,28 @@
       "description": "在 LEGO® 乐高俱乐部动手搭建、发挥创意与想象力！"
     },
     {
+      "id": "rss-6920f1ccd6833e76917eb703",
+      "sourceFingerprint": "0dab109b2f4cf51414df91ca071edb41c1b647c410828dd8f34a130f064a61d7",
+      "title": "乐高俱乐部",
+      "description": "在 LEGO® 俱乐部尽情搭建、创作，发挥想象力！",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6920f1ccd6833e76917eb703"
+    },
+    {
+      "id": "rss-69224c2d017605530000d4ea",
+      "sourceFingerprint": "598496bfdf48715b8ce548382cb8b74a6ae7e43cea5cea4f4506104c9fcededa",
+      "title": "家庭故事时间",
+      "description": "活动兼顾不同年龄段，邀请全家参加故事、歌曲、童谣、手指游戏及律动等早期读写活动。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/69224c2d017605530000d4ea"
+    },
+    {
       "id": "rss-692610abd923da4200b2473a",
       "sourceFingerprint": "c372da3aa69863244a5cc090410c3531e927b1def0da65fda7e9ce9e2385fd38",
       "title": "科学学院：气球充气实验",
@@ -2015,6 +2103,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/694450b8ea69de6e00104862"
     },
     {
+      "id": "rss-694450b8ea69de6e00104865",
+      "sourceFingerprint": "a4b60e5f9b8320cc8180bcab24d4702fe693af5f3317f0a7c5e72b43001027de",
+      "title": "电子游戏专区",
+      "description": "在 Nintendo Switch 上畅玩多款热门游戏并与他人竞技，包括《马力欧卡丁车 8 豪华版》和《任天堂明星大乱斗》。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/694450b8ea69de6e00104865"
+    },
+    {
       "id": "rss-69445123571fb4d550be6383",
       "sourceFingerprint": "b7deee1a47d781185b7cfbd8688bdfa0583133384ba296ab151796bb864c45d1",
       "title": "周六欢乐活动：艺术、手工等",
@@ -2345,6 +2444,17 @@
       "description": "适合全家参与的趣味互动体验，让各年龄段参与者感受学习的乐趣。"
     },
     {
+      "id": "rss-6958022976261f280061ffbb",
+      "sourceFingerprint": "b7dec20eafc0be739360f9b967aeaeda39dc214f141fdd4622e3ca7bbb4b1fc5",
+      "title": "音乐与律动",
+      "description": "这是一项面向全家的趣味互动体验，让各年龄段的参与者感受学习的乐趣。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6958022976261f280061ffbb"
+    },
+    {
       "id": "rss-6958181b6724c63d00e9d29b",
       "sourceFingerprint": "7f322e68ae4d4bb98a8b13a271fca44f7d173982d1db90775943a27921623a29",
       "title": "幼儿故事会",
@@ -2519,6 +2629,17 @@
       "reviewedAt": "2026-12-12T22:17:33.924Z",
       "override": true,
       "sourceUrl": "https://sjpl.bibliocommons.com/events/69975d196583d22e3c0c80df"
+    },
+    {
+      "id": "rss-699f51ef2866a5b4883e515b",
+      "sourceFingerprint": "bc29a5b82a5563580372efa6782326cd209ff20649f97986a306dc84711a4f01",
+      "title": "宝宝与我：儿童及照护者游戏聚会",
+      "description": "孩子们将探索新的玩具和活动，成人则有机会聊天并相互认识。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/699f51ef2866a5b4883e515b"
     },
     {
       "id": "rss-699f624cb0595799c09f6053",
@@ -3027,6 +3148,17 @@
       "description": "想看看其他人的作品、提升自己的技艺，或结识其他手工艺爱好者吗？"
     },
     {
+      "id": "rss-69ebee76b1165a41a6617b83",
+      "sourceFingerprint": "94715d1a133e5b66e1f0e4653bc036b15b842f416faa3f5e473b21869e6fe478",
+      "title": "Almaden 纤维艺术交流会",
+      "description": "想看看其他人的作品、提升自己的技巧，或认识其他手工爱好者吗？",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/69ebee76b1165a41a6617b83"
+    },
+    {
       "id": "rss-69f10f40fb87a3c2e2ac6f3e",
       "sourceFingerprint": "eaf3d4db81dd7dc403ffa131f1312e5556f9ed095ab01e876fb03792a2cd3763",
       "title": "茶与玩具：儿童及照护者玩伴聚会",
@@ -3390,6 +3522,17 @@
       "description": "适合学龄前儿童及幼儿园至三年级学生，在儿童区的儿童阅读角举行。不收费。"
     },
     {
+      "id": "rss-6a063389177319280019cdc5",
+      "sourceFingerprint": "ecb91e0ea78a06e7e005f9a3be2a57c425936da799d7e62fe7c0babd542443e8",
+      "title": "儿童阅读时光",
+      "description": "本活动最适合学龄前儿童及 K–3 年级儿童，在儿童区的儿童阅读角举行。免费。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a063389177319280019cdc5"
+    },
+    {
       "id": "rss-6a08e108e13d3b4603b486f1",
       "sourceFingerprint": "cda6c8a33fab6051bf9316bd6a5ef379bf65f6a9b12cc3e547dfc9c6354f86f5",
       "title": "Soul 4Kidz 社区礼堂演出",
@@ -3564,6 +3707,17 @@
       "translationSource": "chatgpt-reviewed",
       "reviewedAt": "2026-10-26T15:16:01.519Z",
       "override": true
+    },
+    {
+      "id": "rss-6a25aace2ea730c17ab50497",
+      "sourceFingerprint": "269da052ede38fff6ba354a04e34a072cc7bece27d4901f6f71d10192fb44309",
+      "title": "周五乐高时光",
+      "description": "发挥想象力，搭建有趣的作品！",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6a25aace2ea730c17ab50497"
     },
     {
       "id": "rss-6a2b3ca7c7d3cd58005fc035",
@@ -3852,6 +4006,17 @@
       "description": "每周通过不同的 STEAM 动手活动，融合科学、技术、工程、艺术和数学的多个方面，展示 STEAM 概念如何应用于现实生活。活动主题列表可在原页面查看。"
     },
     {
+      "id": "rss-6a3d7ba06db61d280097f4be",
+      "sourceFingerprint": "c482027e6623b231080478ca5ec8443a91ec5b25d735bb905f4c3e14ca18977d",
+      "title": "STEAM 俱乐部",
+      "description": "每周参与者将体验新的 STEAM 探索活动，通过融合不同 STEAM 领域的动手实践，了解相关概念在现实生活中的应用（各场次主题列表见原活动页面）。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3d7ba06db61d280097f4be"
+    },
+    {
       "id": "rss-6a3d7bfbed35742f00fe48d0",
       "sourceFingerprint": "0dd8347a5685447c14a07213a012ff2988d9ffd48656885300f2dcb7d8374f73",
       "title": "Calabazas Teens Reach 会议",
@@ -3916,6 +4081,17 @@
       "reviewedAt": "2026-12-12T22:17:33.924Z",
       "override": true,
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3d7c4a86636e3d0050a03a"
+    },
+    {
+      "id": "rss-6a3d7c4a86636e3d0050a03b",
+      "sourceFingerprint": "bb7e08c76b3d6ae809306217a6f16b3b3cb3894fb3fdad7e2d2105bbf066f293",
+      "title": "周一手工：指印花环",
+      "description": "每周安排不同活动，通过艺术培养创造力、社交情绪能力及入学准备技能。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3d7c4a86636e3d0050a03b"
     },
     {
       "id": "rss-6a3da4746db61d2800980383",
@@ -4070,6 +4246,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a405cd36db61d280098800e",
       "title": "一起学钩针编织",
       "description": "由志愿者组织的活动，教参与者学习钩针编织。"
+    },
+    {
+      "id": "rss-6a405cd36db61d2800988012",
+      "sourceFingerprint": "156cbea1de3ff909125b66755d7e89050265fc639f6fcd39bc60727e13a185c4",
+      "title": "一起学钩针编织",
+      "description": "这是一项由志愿者组织、教授参与者钩针编织方法的活动。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a405cd36db61d2800988012"
     },
     {
       "id": "rss-6a4434d9df2acadc8b406bbb",
@@ -4424,6 +4611,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a5008e7cca66c2f00a25b0c"
     },
     {
+      "id": "rss-6a5008e7cca66c2f00a25b0d",
+      "sourceFingerprint": "ee154a7002146c36af2eb5a9342684ea0117d15a53be23408411697bad5f4470",
+      "title": "STEM 俱乐部：飞行纸杯火箭",
+      "description": "每周一下午 4 点至 5 点可直接前来，体验与 STEM 相关的家庭趣味活动！",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a5008e7cca66c2f00a25b0d"
+    },
+    {
       "id": "rss-6a500d76c7e02e3d006801f0",
       "sourceFingerprint": "36cb4a683c428cbf97071ec16d60c39676a7104ea828ec8e6af70eaab871ab15",
       "status": "approved",
@@ -4732,6 +4930,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a5e909bf4e5db3d00c30f11"
     },
     {
+      "id": "rss-6a5e922a4523092f00316844",
+      "sourceFingerprint": "09faec03545341cb1efb2e82dd202f07549a4ab7c39b58e15ed63b3240435d0f",
+      "title": "越南语故事与手工",
+      "description": "孩子与父母或照护者将一起体验越南语故事、歌曲和趣味活动，培养早期语言及读写能力。故事时间结束后，孩子们将学习制作简单而富有创意的手工作品，并带回家。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a5e922a4523092f00316844"
+    },
+    {
       "id": "rss-6a5eb69c88e9bf28003235d9",
       "sourceFingerprint": "ef12511b8faab3b260efeb41b1212b1e12250cbbac95962e8c8064773bb506a4",
       "title": "今秋如何顺利规划大学申请",
@@ -4741,6 +4950,17 @@
       "translationSource": "chatgpt-reviewed",
       "reviewedAt": "2026-11-03T15:46:35.780Z",
       "override": true
+    },
+    {
+      "id": "rss-6a5fb2a488e9bf28003254bc",
+      "sourceFingerprint": "551b535f6407d746ae6fcd6c579aaa130b5725d7fad57d173019e0857efe30d6",
+      "title": "家庭故事时间及自由游戏",
+      "description": "故事时间兼顾不同年龄段，邀请全家参与故事、歌曲、童谣、手指游戏及律动等早期读写活动。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a5fb2a488e9bf28003254bc"
     },
     {
       "id": "rss-6a5fb46a0d65ac360041411b",
@@ -6140,6 +6360,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a989e34be148200298c0f6c"
     },
     {
+      "id": "rss-6a989e34be148200298c0f6f",
+      "sourceFingerprint": "074495727822bb2847f12e5fdcf4466885655c1c200c9ee7c346539731f5a2d2",
+      "title": "儿童阅读时光",
+      "description": "孩子们将与阅读志愿者进行一对一或小组互动。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a989e34be148200298c0f6f"
+    },
+    {
       "id": "rss-6a99d554aafa610029616009",
       "sourceFingerprint": "ac10bfa587d1c9496f43122eb253577e39d3b97796f4aee689b816d09f517147",
       "status": "approved",
@@ -6204,6 +6435,17 @@
       "reviewedAt": "2026-11-14T14:25:22.803Z",
       "override": true,
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a99d5583b6c71003e5d974b"
+    },
+    {
+      "id": "rss-6a99d5583b6c71003e5d974f",
+      "sourceFingerprint": "b91bc65f91bba9d4196e2ce2de215a14361b3af0b4b65e732e46a077b391ed91",
+      "title": "Joyce Ellington 分馆周五手工下午",
+      "description": "每周五一起体验新的手工活动！",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a99d5583b6c71003e5d974f"
     },
     {
       "id": "rss-6a99d55caafa610029616047",
@@ -6481,6 +6723,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6aa4454bf9ed2e00384fe31d"
     },
     {
+      "id": "rss-6aa4454bf9ed2e00384fe320",
+      "sourceFingerprint": "47cb855cbd2b39b9dff7232a56e29e8da0d3f1ab82752f762d3b5c4a16e54b60",
+      "title": "LEGO® 工程俱乐部",
+      "description": "参加每周工程挑战，或自由创作。建议 5 岁及以上儿童参加。小块 LEGO® 积木可能使低龄儿童窒息。无需报名。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6aa4454bf9ed2e00384fe320"
+    },
+    {
       "id": "rss-6aa44585101eb7003f2f539a",
       "sourceFingerprint": "8f5ba687ff7c8d30db5c7ceff1251e003864d57051082c716c3d1a8cd508ae14",
       "title": "每月首个周四机器人活动：Bellarmine FTC",
@@ -6545,6 +6798,17 @@
       "reviewedAt": "2026-11-14T14:25:22.803Z",
       "override": true,
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6aa970bd101eb7003f303fcf"
+    },
+    {
+      "id": "rss-6aa970bd101eb7003f303fd2",
+      "sourceFingerprint": "0fa5fe0c1f208def805416be68fff9decd1c3f51bb762026bc5956a650ae1ffb",
+      "title": "西班牙语儿童阅读",
+      "description": "参加本活动有助于孩子发展想象力、培养对书籍的热爱。可提出 ADA 无障碍便利安排申请。志愿者将用英语和西班牙语为孩子及其家人朗读故事。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6aa970bd101eb7003f303fd2"
     },
     {
       "id": "rss-6aa984c186d8450031165272",
@@ -8373,6 +8637,28 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae52e449d27a00045549a92"
     },
     {
+      "id": "rss-6ae52e689dbc2b002c924404",
+      "sourceFingerprint": "9a6aba6997601805a8181ce9ae05342b70d0442ce25cb62cc4ca433fe5b494c8",
+      "title": "幼儿游戏聚会：小小搭建",
+      "description": "通过游戏学习，并共同创造难忘的回忆。活动免费。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae52e689dbc2b002c924404"
+    },
+    {
+      "id": "rss-6ae63884de300e00451e4315",
+      "sourceFingerprint": "21521d4e04f49230678af667a393a7e285b500a4d5b1d1b4a9cd584eacc25fc5",
+      "title": "家庭烹饪：肉桂扭结点心",
+      "description": "活动将介绍一道新食谱，所有参与者都将亲自动手学习和制作。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae63884de300e00451e4315"
+    },
+    {
       "id": "rss-6ae638bdf9d28050ccb02a67",
       "sourceFingerprint": "4cc495d3cac1fddb0079b483966ca2ebd5c796e657c90ba7abdeac0d93611ae9",
       "title": "Tinkercad 3D 打印随到随学",
@@ -8945,6 +9231,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6af61fc5ec8cc5003a238a74"
     },
     {
+      "id": "rss-6af620679bd80b00451902fb",
+      "sourceFingerprint": "084c69b74349a6e05af5b1270403d8c2dbea85607b416adebd3869b94923ad7b",
+      "title": "拼豆手工下午",
+      "description": "参与者将在工作坊中使用彩色熔融拼豆制作自己的艺术作品。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6af620679bd80b00451902fb"
+    },
+    {
       "id": "rss-6af622d7899b61003313400e",
       "sourceFingerprint": "dc7b70f9a70a79dee6607f4698e436f6ea3c50d6d16d0d42371f155053673979",
       "title": "Fratello Marionettes：《北极综艺秀》",
@@ -9020,6 +9317,28 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6af8f58a8b254c003ad9700d",
       "title": "青少年前期儿童艺术疗愈活动",
       "description": "创作一件独特的艺术作品并带回家。"
+    },
+    {
+      "id": "rss-6af901914653e9002c38364f",
+      "sourceFingerprint": "0e8e75515cbad4dd22ddb3efee0b4cc5632b4249838eb2ca5ccf59cb637fc906",
+      "title": "K–5 年级节日手工",
+      "description": "邀请孩子们参加节日手工系列活动！",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6af901914653e9002c38364f"
+    },
+    {
+      "id": "rss-6afca29622b92c0041aa731f",
+      "sourceFingerprint": "152faed869c927f526783c96ce3a164487936345b398f132eb4035fd51d0abcc",
+      "title": "音乐与律动：特邀嘉宾 Marylee Sunseri",
+      "description": "邀请孩子及其家人一起跳舞、唱歌和学习！",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6afca29622b92c0041aa731f"
     },
     {
       "id": "rss-6afce7440ad4ed003a03ec72",
@@ -9583,6 +9902,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f102514ad16002cb78e04"
     },
     {
+      "id": "rss-6b0f12d26aa6bd003a31adee",
+      "sourceFingerprint": "ef5773666276545040f2369839a5e6e11a860dd6663793fae37a77c7a992af8c",
+      "title": "LEGO® 积木乐",
+      "description": "发挥创意和想象力，使用 LEGO® 和 DUPLO® 积木搭建独特模型。未满 5 岁的儿童必须由父母陪同，因为小块 LEGO® 积木可能造成窒息。面向儿童及家庭。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f12d26aa6bd003a31adee"
+    },
+    {
       "id": "rss-6b0f1372f73c4c0284f3f0ad",
       "sourceFingerprint": "cdfe19f5728a08da94bc5c13b68c7b43141229f70ce98044117ee57ed276fe83",
       "title": "钩针编织俱乐部",
@@ -9628,12 +9958,12 @@
     },
     {
       "id": "rss-6b0f5ee2f73c4c0284f40ef1",
-      "sourceFingerprint": "310aa0989f178b51ed03f005236799ec695b4d33832d3e7bb693799ecb3856fc",
+      "sourceFingerprint": "40188e3319ea77dfdbe7fe328807883271c4601b4803cbd61f8ea321bc2e2a0f",
       "title": "成人及青少年冬季自取手工包：水彩明信片",
-      "description": "第 1 周是水彩明信片。材料包可用来手绘一张明信片，为亲友的冬天添点色彩。",
+      "description": "第 1 周：水彩明信片。材料包包含制作手绘水彩明信片所需的用品，可将明信片寄给亲友，为他们的冬日增添一点亮色。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-12T22:17:33.924Z",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b0f5ee2f73c4c0284f40ef1"
     },
@@ -9726,6 +10056,17 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b1219a212cb5700450a60ce"
     },
     {
+      "id": "rss-6b13275e6c2ff6003a12c393",
+      "sourceFingerprint": "85ebff22a345f73d0b09713eb7534c0d890ca8c5b204dbc68538b8a3c6aa7cc1",
+      "title": "儿童冬季电影",
+      "description": "将观看两部冬季主题的儿童动画短片。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b13275e6c2ff6003a12c393"
+    },
+    {
       "id": "rss-6b1336fdd1d542002ccb79e3",
       "sourceFingerprint": "84773ec59fbc03604b6006c9357d58beeaa91f623712422462a3ce150837f9fd",
       "title": "2027 梦想与目标愿景板",
@@ -9781,6 +10122,17 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b146b0f14ad16002cb8b9a9"
     },
     {
+      "id": "rss-6b146b0f14ad16002cb8b9aa",
+      "sourceFingerprint": "c4db28a51f04eb7a6b9747b83bd05987f90fc0c7f65e2f1b446000344c5d9022",
+      "title": "成人及青少年艺术下午",
+      "description": "邀请 13 岁及以上的读者于每月第 3 个周日参加不同的手工或艺术项目。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b146b0f14ad16002cb8b9aa"
+    },
+    {
       "id": "rss-6b146ef5b2d36d171550dc6e",
       "sourceFingerprint": "b1f8f25aabc1e45448545ae739ea7bf49765092b5145e30392c08b7fce25ed33",
       "title": "特别节日亲子故事时间",
@@ -9801,6 +10153,17 @@
       "reviewedAt": "2026-12-12T22:17:33.924Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b15a7a945a1e71d79590076"
+    },
+    {
+      "id": "rss-6b172a8a12cb5700450ce650",
+      "sourceFingerprint": "ff6ea1340cc2f5371dd0a9441fc3f344c9d59e9ee4b0537df5e2210df2cec9e1",
+      "title": "人人都能编程：Swift Playgrounds 入门",
+      "description": "参与者将通过解谜和游戏学习编程基础。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b172a8a12cb5700450ce650"
     },
     {
       "id": "rss-6b172b40a2cc91003a54baa5",
@@ -10376,14 +10739,14 @@
     },
     {
       "id": "series-60845ad2da8df525",
-      "sourceFingerprint": "d27744c227c40181def3e26d9247c7c8020d3cab22e9f8d1ef52a9c706cb8671",
-      "title": "《蜘蛛侠：崭新的一天》",
-      "description": "在 CineLux Morgan Hill 放映，影片分级为 PG13。",
+      "sourceFingerprint": "de4a97a0a6a940db0dba93d2688d911ce6a767bda8b4bbeea0a80f216deb6195",
+      "title": "《蜘蛛侠：崭新崭新的一天》",
+      "description": "在 CineLux Almaden 放映，影片分级为 PG13。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-12T22:17:33.924Z",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
       "override": true,
-      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-tennant-station/tickets/278020000371"
+      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-almaden-cafe-lounge/tickets/156642000048"
     },
     {
       "id": "series-647f3a6898683094",
@@ -10604,6 +10967,17 @@
       "reviewedAt": "2026-12-12T22:17:33.924Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b14a230782dd61648213754"
+    },
+    {
+      "id": "series-a3414a107d30e39e",
+      "sourceFingerprint": "8200479ec5f762c86c01ff12ae8253fd84ee54e7a7941261311d2cf39f229a77",
+      "title": "与朋友一起缝补",
+      "description": "现场提供有限的手缝修补用品及非正式指导，也欢迎自带喜欢的工具、备用纽扣、碎布，或分享自己的经验。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "override": true,
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6934d94204caba2f00d3a3de"
     },
     {
       "id": "series-a672c8c5c160b2b4",
