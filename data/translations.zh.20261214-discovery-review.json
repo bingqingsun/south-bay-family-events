@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official organizer discovery review on December 14, 2026",
+  "entries": [
+    {
+      "id": "editorial-santa-clara-lunar-new-year-2027",
+      "title": "Santa Clara 农历新年庆典",
+      "description": "这场为期两天、适合全年龄参加的社区庆典设有文化表演、美食、互动体验和亲子农历新年活动。",
+      "sourceFingerprint": "9bf3ec20856e9efc24db03e34047a436caf274ad52ae642b04060416cb78b66b",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-14T17:00:00Z"
+    },
+    {
+      "id": "editorial-cdm-lunar-new-year-2027-01-30",
+      "title": "Children's Discovery Museum 农历新年庆典",
+      "description": "全家可在博物馆内通过动手活动和现场表演，体验中国与越南的农历新年传统。",
+      "sourceFingerprint": "7c5f30efb7d0e7f987210330249bba6c87359e0d240a566211f850b0af14db5a",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-14T17:00:00Z"
+    },
+    {
+      "id": "editorial-cmt-shrek-the-musical-2027",
+      "title": "《怪物史瑞克》音乐剧 — CMT San Jose",
+      "description": "CMT San Jose 的青少年演员把这部幽默童话音乐剧搬上 Montgomery Theater 舞台，讲述接纳自身独特之处的故事。",
+      "sourceFingerprint": "44b1cbcc3ddff6ce93791ac76714aa15187994ea505193ae623ff90248887ace",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-14T17:00:00Z"
+    }
+  ]
+}
