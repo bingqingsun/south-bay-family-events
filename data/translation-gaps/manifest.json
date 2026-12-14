@@ -1,12 +1,12 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-14T07:16:30.208Z",
-  "generatedForDate": "2026-12-13",
+  "generatedAt": "2026-12-14T16:45:18.894Z",
+  "generatedForDate": "2026-12-14",
   "sourceEventCount": 526,
-  "activeEventCount": 526,
+  "activeEventCount": 491,
   "stats": {
-    "current": 526,
+    "current": 491,
     "gaps": 0,
     "missing": 0,
     "stale": 0,
