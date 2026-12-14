@@ -190,6 +190,17 @@
       "sourceUrl": "https://www.hiller.org/event/astro_planet_et/"
     },
     {
+      "id": "chcp-444bb422412b487a",
+      "sourceFingerprint": "a9118f8eb5b6e9d0bd3e311221b8d801c4857b9d486d38071caf22a9599f15f3",
+      "title": "CHCP 文化传承节日庆祝活动",
+      "description": "华裔美国人历史博物馆（CAHM）位于 Ng Shing Gung 建筑内，该建筑属于 San Jose 市 Kelley Park 内的 History Park。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://www.chcp.org/event-6918749"
+    },
+    {
       "id": "chcp-54fbd23d1ca02837",
       "sourceFingerprint": "b39b71520a49d46a625d887d458edaf9abb76e3f03ffa19764aea51f88fe5969",
       "title": "CHCP 外展活动：HSJ San José Roots Celebration",
@@ -430,6 +441,17 @@
       "reviewedAt": "2026-12-13T11:15:46.780Z",
       "override": true,
       "sourceUrl": "https://www.cupertino.gov/Parks-Recreation/Events/Sweetheart-Social"
+    },
+    {
+      "id": "cupertino-d2b6e1c8432445e7",
+      "sourceFingerprint": "4d3b74728e1f6052504f389b723ae217a391bed31f1c1778df22f1d7f1b0863c",
+      "title": "Cupertino 咖啡馆",
+      "description": "安心准备考试，同时享用免费的 Panda Express 餐食、点心和咖啡。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://www.cupertino.gov/Parks-Recreation/Events/Cupertino-Caf%C3%A9"
     },
     {
       "id": "cupertino-d464f2babbdf75fb",
@@ -750,6 +772,17 @@
       "sourceUrl": "https://www.paloalto.gov/Events-Directory/Community-Services/Main-Stage-A-Year-with-Frog-and-Toad"
     },
     {
+      "id": "paloalto-9a55277f0e2de91d",
+      "sourceFingerprint": "66e7105331837a9a2d1444c57d0e42a43aedee4d21df77d6e1f5cae181c9fab1",
+      "title": "主舞台音乐剧：《青蛙和蟾蜍的一年》",
+      "description": "这部充满奇趣的音乐剧改编自 Arnold Lobel 深受喜爱的图书，讲述两位好朋友——开朗受欢迎的青蛙和脾气有些古怪的蟾蜍——度过充满乐趣的四季的故事。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://www.paloalto.gov/Events-Directory/Community-Services/Main-Stage-A-Year-with-Frog-and-Toad"
+    },
+    {
       "id": "paloalto-fdf913bcaf6fa1ab",
       "sourceFingerprint": "0caf26b84cab8ef0df96a85bcc598067a59c33de8962b7329b82cbb4f7dd5de6",
       "title": "Lytton Plaza 节日树点灯仪式",
@@ -891,6 +924,17 @@
       "reviewedAt": "2026-12-12T22:17:33.924Z",
       "override": true,
       "sourceUrl": "https://sjpl.bibliocommons.com/events/68af786309c63c2f007beba9"
+    },
+    {
+      "id": "rss-68af786309c63c2f007bebaa",
+      "sourceFingerprint": "eec4763ddcbdc18b7fc6062c505e76222fd2099f315955961e9f2c568e0e2224",
+      "title": "趣味周三：姜饼人手工",
+      "description": "所有材料均会提供。十二月 23 日——姜饼人手工。免费。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/68af786309c63c2f007bebaa"
     },
     {
       "id": "rss-68afa7b0022de53d00d2717e",
@@ -1584,6 +1628,17 @@
       "reviewedAt": "2026-11-07T14:43:26.210Z",
       "override": true,
       "sourceUrl": "https://sjpl.bibliocommons.com/events/692610abd923da4200b2473a"
+    },
+    {
+      "id": "rss-6927797a0886c5530056c25d",
+      "sourceFingerprint": "5c284764ba0d7c2f33c3a527469546779ff28d834c79c7ab50c5ebd1bf8844d6",
+      "title": "TeenHQ 创客工作室",
+      "description": "每次最多可有 5 名青少年使用该空间，操作 3D 打印机、海报打印机、GlowForge、包缝机、Cricut、徽章压制机，并使用各种手工材料。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6927797a0886c5530056c25d"
     },
     {
       "id": "rss-692e108051da852800c45915",
@@ -2464,6 +2519,17 @@
       "reviewedAt": "2026-12-12T22:17:33.924Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6958181b6724c63d00e9d29b"
+    },
+    {
+      "id": "rss-69581a64491b809c6f108099",
+      "sourceFingerprint": "ed9ac7d3fff0cc9c86d0da726fa60c74b5a8deb713d443b7c500a2682863af45",
+      "title": "志愿者 Venkat 为孩子们读故事",
+      "description": "你希望孩子们在愉快地听故事的同时，积累词汇、培养听力技能并提高阅读理解能力吗？",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/69581a64491b809c6f108099"
     },
     {
       "id": "rss-695845d8e3e3999b5c057bdf",
@@ -3973,6 +4039,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a371822f56bd86e00b8098f"
     },
     {
+      "id": "rss-6a397278c7d3cd5800621211",
+      "sourceFingerprint": "a1b7fc100f88c51e7f3d74d4f906c161ae9fe64c7847db1470d6f8f215f240fb",
+      "title": "摄影交流会",
+      "description": "每次活动将讨论摄影技巧、提升拍摄能力的方法以及摄影的其他方面。有关 5-10 分钟主题、摄影故事或演示的构想，可发送邮件至 matthewtwhuang@gmail.com。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6a397278c7d3cd5800621211"
+    },
+    {
       "id": "rss-6a3973187550c8bf9f5f0c1a",
       "sourceFingerprint": "bd01dfc5e57f36e4233ff96645f03427b77eb4bf537f19b216a6fd8e7f433a2f",
       "status": "approved",
@@ -4180,6 +4257,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3f10c0f56bd86e00b95e6d",
       "title": "语言与文化交流",
       "description": "会说英语，想学习西班牙语吗？"
+    },
+    {
+      "id": "rss-6a3f10c0f56bd86e00b95e71",
+      "sourceFingerprint": "31bc580e9752b8f47233967d36e6ae686d029cf1fda114870fa9ec0a7e9c4321",
+      "title": "语言与文化交流",
+      "description": "你会说英语，想学习西班牙语吗？",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3f10c0f56bd86e00b95e71"
     },
     {
       "id": "rss-6a4007fc29ca8dc67ac6f60c",
@@ -6281,6 +6369,17 @@
       "reviewedAt": "2026-11-07T14:43:26.210Z",
       "override": true,
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a9734ac60ccaf01c022a3c4"
+    },
+    {
+      "id": "rss-6a985d0e29a7dd0d6748884c",
+      "sourceFingerprint": "3ba7545142c14fcffed867aff1aa9f3bf222e12c858ebabfffeeab54106c5fec",
+      "title": "背带亲子舞蹈",
+      "description": "带上宝宝和婴儿背带，伴随流行音乐学习一支舞蹈。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6a985d0e29a7dd0d6748884c"
     },
     {
       "id": "rss-6a9863ec69166f088b96d0ac",
@@ -8857,6 +8956,17 @@
       "description": "通过游戏、创意活动和互动课程，帮助学生提高英语和数学能力、建立自信，并发现学习的乐趣。"
     },
     {
+      "id": "rss-6aeb81303c35b95bcb29b2b1",
+      "sourceFingerprint": "7d2d091800e377095aee66b991972c4286039e73616be923547d2cfb1a12f478",
+      "title": "Tutoring Kidz 儿童辅导",
+      "description": "通过有趣的游戏、创意活动和互动课程，他们帮助学生提升英语和数学能力，同时建立自信，发现学习的乐趣。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6aeb81303c35b95bcb29b2b1"
+    },
+    {
       "id": "rss-6aeb8b83f9d28050ccb13256",
       "sourceFingerprint": "07ac1d367ba761bd367896085b6feaa381a2964bf9dde41d3858f5abfb07a7cb",
       "title": "图书馆家庭电影之夜",
@@ -9396,6 +9506,17 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6afe44a76aae8314dad938e9"
     },
     {
+      "id": "rss-6afe83a38b254c003ada6a08",
+      "sourceFingerprint": "3df5d4606d9dab3b6aa049c62972790150dfa81313b43d2abd2fd01b20aeec35",
+      "title": "3–4 年级 Voyagers 读书会",
+      "description": "本月选读书目为 Kekla Magoon 和 Cynthia Leitich Smith 合著的《Blue Stars Vice Principal Problem》。活动提供手工活动和点心。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6afe83a38b254c003ada6a08"
+    },
+    {
       "id": "rss-6afe8547e4f7a1002c08ec05",
       "sourceFingerprint": "fc3467728ed4961ecf69840197ec8583b21a43580d6f2f2ef918a0d714dfbf58",
       "title": "冬季故事会",
@@ -9474,12 +9595,12 @@
     },
     {
       "id": "rss-6aff9cab22b92c0041ab1a92",
-      "sourceFingerprint": "c09b856f789285fdab3aa8e765c391e091a4a92bd80bbb3cb2d3a62ddd35f61d",
+      "sourceFingerprint": "922b58be1c0eb206d56eb6a2fc2bdaf1d548448d1f8b03a0f42afe52a2c1de4e",
       "title": "冬季节日电影：《小鬼当家》",
-      "description": "影片时长 103 分钟，分级为 PG。",
+      "description": "如果填写表格需要帮助，请咨询当地图书馆工作人员，拨打 (408) 540-39477，或发送邮件至 ask@lib.sccgov.org。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-11-21T15:43:17.571Z",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6aff9cab22b92c0041ab1a92"
     },
@@ -9526,6 +9647,17 @@
       "reviewedAt": "2026-11-21T15:43:17.571Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b00a0a93d532329887617e2"
+    },
+    {
+      "id": "rss-6b03515932ce6d08d54cd3e6",
+      "sourceFingerprint": "10e20f5c18e5df4f82b6b9156f0275d831b07a1e7165e2a73b6e69a21894517b",
+      "title": "图书与律动双语故事会",
+      "description": "欢迎每周四上午来到 Gilroy 图书馆，参加图书与律动故事会！",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b03515932ce6d08d54cd3e6"
     },
     {
       "id": "rss-6b037b0c22b92c0041abc43f",
@@ -9715,6 +9847,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0631deb2246f0033360dbd"
     },
     {
+      "id": "rss-6b0644fe3e2a5f0050f1a4f0",
+      "sourceFingerprint": "9fae26752bcf69e037777a386d7c7a20d43e6cfbc107f538d140ddd5b0024fbf",
+      "title": "周日影院：《小鬼当家》",
+      "description": "欣赏 Kevin 用精巧机关保护家园、对付两个笨贼，并最终与家人团聚的故事。影片分级为 PG。无需报名。这是我们最后一次周日影院活动！",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0644fe3e2a5f0050f1a4f0"
+    },
+    {
       "id": "rss-6b0773d8df15b4003a4454b5",
       "sourceFingerprint": "781c96d0a169541f380d94a83ab2c039e9b1ed6ec103d061f2e7628ed8825977",
       "title": "Alum Rock 图书馆之友图书义卖",
@@ -9735,6 +9878,17 @@
       "reviewedAt": "2026-12-12T22:17:33.924Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b0b4610d1d542002cc9edab"
+    },
+    {
+      "id": "rss-6b0c74156c2ff6003a1166d2",
+      "sourceFingerprint": "e802ae77476539eb37cd46ebd552549c0487baaf1f3a5c68fc5d5cfa2425d264",
+      "title": "专心备考：青少年期末复习空间！",
+      "description": "欢迎来到 Rinconada 图书馆，享用额外的学习空间和点心！",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b0c74156c2ff6003a1166d2"
     },
     {
       "id": "rss-6b0cc404d1d542002cca2b68",
@@ -9947,12 +10101,12 @@
     },
     {
       "id": "rss-6b0f5ea314ad16002cb7a9ca",
-      "sourceFingerprint": "66e0c984bf97ccb56cfcf3e9e0b39029ae11ca72fe7316153f5dfa445f567ebf",
+      "sourceFingerprint": "b3a76be67afbb16c935ceb6ac73ff83a6e73d8fb9fbe7029503454df2826e772",
       "title": "成人及青少年冬季自取手工包：棒针与钩针编织",
-      "description": "提前实践新年目标，学一门新技能，给自己织一顶帽子或一条围巾过冬。",
+      "description": "第 2 周：棒针与钩针编织材料包（https://sccl.bibliocommons.com...）。材料包内含学习棒针或钩针编织所需的材料，并附视频指导。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-12T22:17:33.924Z",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b0f5ea314ad16002cb7a9ca"
     },
@@ -9977,6 +10131,17 @@
       "reviewedAt": "2026-12-12T22:17:33.924Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b0f5f23f73c4c0284f40efa"
+    },
+    {
+      "id": "rss-6b10936d12cb5700450a1037",
+      "sourceFingerprint": "593c365d69c4d23f5174f47c84556141c96773340ec9836292e6da0699aa2fbd",
+      "title": "西班牙语学习者口语练习",
+      "description": "无论你来自何种背景，是在家说西班牙语，还是初次学习，都可以参加这个小组。每周六举行。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b10936d12cb5700450a1037"
     },
     {
       "id": "rss-6b1097aaad4af600f8999880",
@@ -10034,6 +10199,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b538ae0a8e0110bf9dfa"
     },
     {
+      "id": "rss-6b11b576ad4af600f899b0b3",
+      "sourceFingerprint": "3b90379e32d8f12932aff19ecbb28fccb0a64f1ff36cdc9bf8fbcf4010b0f636",
+      "title": "仿真食物艺术：奶油胶装饰热巧克力",
+      "description": "参与者还将学习艺术家在创作初期使用的不同规划技巧，之后亲手制作自己的热巧克力模型。建议 8 岁及以上参加。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b576ad4af600f899b0b3"
+    },
+    {
       "id": "rss-6b11f96d6aa6bd003a325b7f",
       "sourceFingerprint": "4d27ef5c82913bfc700ca947613424d0ffbc924bbf87675da68f4bba855d688f",
       "title": "地球日与植树节庆典",
@@ -10046,23 +10222,23 @@
     },
     {
       "id": "rss-6b1219a212cb5700450a60ce",
-      "sourceFingerprint": "79457e921ad0589c186fd45489574018adb1390c2d108564b9832534fc867b70",
+      "sourceFingerprint": "935efb87f38fb5a146837b96c890b536919778b3e5dadcdff489f474b1744fc3",
       "title": "用贴纸作画（5–12 岁）",
-      "description": "下午 2:00 至 3:00 随时来，用贴纸拼出一幅画。",
+      "description": "一起来玩贴纸吧！",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-12T22:17:33.924Z",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b1219a212cb5700450a60ce"
     },
     {
       "id": "rss-6b13275e6c2ff6003a12c393",
-      "sourceFingerprint": "85ebff22a345f73d0b09713eb7534c0d890ca8c5b204dbc68538b8a3c6aa7cc1",
+      "sourceFingerprint": "e211a43bc0348b663c4e818cad7fefce3dc3751b999e8e08cefcef053cb6d2e5",
       "title": "儿童冬季电影",
-      "description": "将观看两部冬季主题的儿童动画短片。",
+      "description": "踏上北极之旅，观看雪人 Frosty 著名的肚皮滑行表演。我们将观看两部冬季主题的儿童动画短片。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-13T11:15:46.780Z",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
       "override": true,
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b13275e6c2ff6003a12c393"
     },
@@ -10450,6 +10626,17 @@
       "translationSource": "chatgpt-reviewed",
       "reviewedAt": "2026-11-02T23:57:30.582Z",
       "override": true
+    },
+    {
+      "id": "series-060c502735ea1369",
+      "sourceFingerprint": "77d59b3f3c29c317ef533c29f99516d30109cc2bbaee83a14d4ce9a9976e08fa",
+      "title": "魔术师 Mike Della Penna 冬季魔术秀",
+      "description": "欢迎各年龄段的观众前来欢笑、互动，欣赏这场特别的季节主题魔术表演。魔术师 Mike Della Penna 深受幼儿园、图书馆和家庭活动场所的欢迎。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-14T07:15:54.744Z",
+      "override": true,
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0243903d53232988764151"
     },
     {
       "id": "series-0636d4d6025ec14e",
