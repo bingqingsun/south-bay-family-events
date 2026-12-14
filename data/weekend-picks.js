@@ -1,19 +1,19 @@
 window.SBFF_WEEKEND_PICKS = {
-  "id": "2026-12-12",
-  "weekendStart": "2026-12-11",
-  "weekendEnd": "2026-12-13",
+  "id": "2026-12-19",
+  "weekendStart": "2026-12-18",
+  "weekendEnd": "2026-12-20",
   "status": "published",
-  "publishedAt": "2026-12-07T16:49:07.984Z",
-  "updatedAt": "2026-12-07T16:49:07.984Z",
-  "intro": "14 curated South Bay family activities for Dec 11–Dec 13, selected from verified organizer listings.",
-  "introZh": "精选 12月11日周五–12月13日周日 14 个南湾亲子活动，活动信息来自主办方官方渠道。",
+  "publishedAt": "2026-12-14T16:47:39.215Z",
+  "updatedAt": "2026-12-14T16:47:39.215Z",
+  "intro": "14 curated South Bay family activities for Dec 18–Dec 20, selected from verified organizer listings.",
+  "introZh": "精选 12月18日周五–12月20日周日 14 个南湾亲子活动，活动信息来自主办方官方渠道。",
   "picks": [
     {
       "eventRef": {
         "id": "editorial-polar-play-days-2026",
         "title": "Polar Play Days",
         "url": "https://www.thetech.org/explore/upcoming-events/polar-play-days/",
-        "dateValue": "2026-12-11"
+        "dateValue": "2026-12-18"
       },
       "label": "Family Show Pick",
       "labelZh": "亲子演出精选",
@@ -22,22 +22,34 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "editorial-once-upon-nutcracker-2026",
-        "title": "Once Upon a Nutcracker",
-        "url": "https://www.sanjose.org/events/once-upon-nutcracker",
-        "dateValue": "2026-12-11T13:00"
+        "id": "series-86d52f44a3681140",
+        "title": "Winter Bird Count Hike",
+        "url": "https://curiodyssey.org/event/winter-bird-count-hike/2026-12-18/",
+        "dateValue": "2026-12-18T09:30:00"
       },
-      "label": "Family Show Pick",
-      "labelZh": "亲子演出精选",
-      "whyWePicked": "Once Upon a Nutcracker is a 55-minute family-friendly performance designed for toddlers, preschoolers, and young children, Friday December 11, 2026 at 1:00 PM at Center for the Performing Arts.",
-      "whyWePickedZh": "这是一场为幼儿、学龄前儿童和低龄孩子设计的 55 分钟亲子演出，将于 2026 年十二月 11 日星期五下午 1:00 在 Center for the Performing Arts 上演。"
+      "label": "Outdoor Adventure Pick",
+      "labelZh": "户外探索精选",
+      "whyWePicked": "Bundle up and discover who’s spending the winter in the baylands right outside our doors.",
+      "whyWePickedZh": "穿暖一些，到湾区湿地参加户外徒步，观察有哪些鸟类在这里过冬。"
+    },
+    {
+      "eventRef": {
+        "id": "google-visitor-0e1b166565153816",
+        "title": "Miniature Snowmen with Local Color",
+        "url": "https://rsvp.withgoogle.com/events/miniature-snowmen-with-local-color?psv=1",
+        "dateValue": "2026-12-18T13:00"
+      },
+      "label": "Creative Arts Pick",
+      "labelZh": "艺术体验精选",
+      "whyWePicked": "Learn the art of the miniature in this free winter workshop (for ages 8+).",
+      "whyWePickedZh": "在这场免费的冬季工作坊中学习微缩艺术，适合 8 岁及以上参加。"
     },
     {
       "eventRef": {
         "id": "series-f49752ef4651da8b",
         "title": "North Pole Nights",
         "url": "https://www.gilroygardens.org/holiday/",
-        "dateValue": "2026-12-11T17:00:00+00:00"
+        "dateValue": "2026-12-18T17:00:00+00:00"
       },
       "label": "Family Show Pick",
       "labelZh": "亲子演出精选",
@@ -46,58 +58,46 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "midpen-d21fef1d3eb2c485",
-        "title": "Newt Knowledge",
-        "url": "https://www.openspace.org/events/guided-activities/newt-knowledge",
-        "dateValue": "2026-12-12T09:00"
+        "id": "cupertino-cdaf7a775091ec9a",
+        "title": "Join-A-Ranger: Night Hike and Flashlight Tour",
+        "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Join-A-Ranger-Night-Hike-and-Flashlight-Tour",
+        "dateValue": "2026-12-18T18:00:00"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Join Docent Naturalists Roberta and Jaime Cavazos and Melissa Hero on a family-friendly hike looking for one of the most charismatic amphibians calling the Santa Cruz Mountains home: Newts!",
-      "whyWePickedZh": "跟随自然导览员 Roberta、Jaime Cavazos 和 Melissa Hero 参加适合家庭的徒步活动，寻找圣克鲁斯山脉中极具魅力的两栖动物——蝾螈！"
+      "whyWePicked": "Explore McClellan Ranch Preserve and Blackberry Farm after dark on a one-mile ranger-led hike with games about nocturnal animals and how senses adapt at night.",
+      "whyWePickedZh": "在护林员带领下夜游 McClellan Ranch Preserve 和 Blackberry Farm，完成约一英里的徒步，通过游戏了解夜行动物及其感官适应方式。"
     },
     {
       "eventRef": {
-        "id": "calendar-293023",
-        "title": "Members Only: Wings & Winter Wishes",
-        "url": "https://www.hiller.org/event/members-only-wings-and-winter-wishes/",
-        "dateValue": "2026-12-12T09:00:00"
+        "id": "series-c52271eabbc94706",
+        "title": "Bay Area Games Day",
+        "url": "https://sccl.bibliocommons.com/events/6961562d8b29ea2800c880a9",
+        "dateValue": "2026-12-19T10:00"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Cozy up with a warm cup of hot chocolate and settle in at our holiday card making station.",
-      "whyWePickedZh": "喝一杯热可可，在节日贺卡制作区动手创作。"
+      "whyWePicked": "We play mostly more recent hobbyist games, but also classic strategy games such as Catan or Pandemic, and family and party games.",
+      "whyWePickedZh": "现场以较新的爱好类桌游为主，也会玩《卡坦岛》《瘟疫危机》等经典策略游戏，以及家庭和派对游戏。"
     },
     {
       "eventRef": {
-        "id": "cupertino-5be30e48bfaff040",
-        "title": "Signing Santa",
-        "url": "https://www.cupertino.gov/Parks-Recreation/Events/Signing-Santa/Signing-Santa-Event",
-        "dateValue": "2026-12-12T10:00:00"
-      },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "Deaf and hard-of-hearing children and their families can visit a Santa who communicates in sign language, with an interpreter available for friends and family.",
-      "whyWePickedZh": "聋人及听障儿童可以和家人一起拜访会使用手语交流的圣诞老人，现场还为亲友提供手语翻译。"
-    },
-    {
-      "eventRef": {
-        "id": "series-854bcdc9ae9353e1",
+        "id": "rss-6afca29622b92c0041aa731f",
         "title": "Music & Movement Special Guest-Marylee Sunseri",
-        "url": "https://sccl.bibliocommons.com/events/6afca213e4f7a1002c0879e0",
-        "dateValue": "2026-12-12T10:30"
+        "url": "https://sccl.bibliocommons.com/events/6afca29622b92c0041aa731f",
+        "dateValue": "2026-12-19T10:30"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
       "whyWePicked": "Children and their families are invited to dance sing and learn together!",
-      "whyWePickedZh": "孩子与家人一起唱歌、跳舞和学习。"
+      "whyWePickedZh": "邀请孩子及其家人一起跳舞、唱歌和学习！"
     },
     {
       "eventRef": {
-        "id": "cupertino-021a65bcc4a2e659",
+        "id": "cupertino-b0ac73a2bd976f84",
         "title": "Environmental Education Center Open House",
         "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Environmental-Education-Center-Open-House",
-        "dateValue": "2026-12-12T11:00:00"
+        "dateValue": "2026-12-19T11:00:00"
       },
       "label": "Hands-on Learning Pick",
       "labelZh": "探索学习精选",
@@ -106,58 +106,34 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "series-34c990cbc6599462",
-        "title": "The Night Before Christmas",
-        "url": "https://pytnet.org/stories-on-stage/the-night-before-christmas/",
-        "dateValue": "2026-12-12T11:30"
+        "id": "series-d052ee8f9baf9053",
+        "title": "The San Jose Nutcracker – New Ballet & Symphony San Jose",
+        "url": "https://www.sanjose.org/theaters/events/san-jose-nutcracker",
+        "dateValue": "2026-12-19T14:00"
       },
       "label": "Family Show Pick",
       "labelZh": "亲子演出精选",
-      "whyWePicked": "Find out what REALLY happened on that famous night before Christmas, told by someone who was actually there, and wants it known for the record that she absolutely was stirring!",
-      "whyWePickedZh": "从一位“亲历者”的讲述中，看看那个著名的圣诞前夜究竟发生了什么。"
+      "whyWePicked": "Swirling snowflakes, waltzing flowers and The Sugarplum Fairy will make this holiday ballet a new favorite for the entire family.",
+      "whyWePickedZh": "旋转的雪花、跳华尔兹的花朵和糖梅仙子一同登台。这是 New Ballet 与 Symphony San Jose 为全家带来的节日芭蕾。"
     },
     {
       "eventRef": {
-        "id": "series-a7c6afc9c40574c3",
-        "title": "Lunch with Santa at Gilroy Gardens",
-        "url": "https://www.gilroygardens.org/holiday/#lunch-with-santa",
-        "dateValue": "2026-12-12T13:00"
+        "id": "series-c433703f1b40e742",
+        "title": "Holiday Feast at Gilroy Gardens",
+        "url": "https://www.gilroygardens.org/holiday/#holiday-feast",
+        "dateValue": "2026-12-19T17:00"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Enjoy a holiday lunch with Santa, a special storytime and a Christmas craft during this limited-capacity North Pole Nights add-on.",
-      "whyWePickedZh": "参加名额有限的北极之夜加购体验，与圣诞老人共进节日午餐，并参加特别故事时间和圣诞手工活动。"
-    },
-    {
-      "eventRef": {
-        "id": "history-055bd5cc62bc862e",
-        "title": "History Park Children’s Heritage Holiday",
-        "url": "https://historysanjose.org/programs-events/",
-        "dateValue": "2026-12-12T14:00"
-      },
-      "label": "Family Show Pick",
-      "labelZh": "亲子演出精选",
-      "whyWePicked": "These cookies track visitors across websites and collect information to provide customized ads.",
-      "whyWePickedZh": "History Park 的 Children’s Heritage Holiday 儿童节庆活动。"
-    },
-    {
-      "eventRef": {
-        "id": "series-0007c81bcc1ba61b",
-        "title": "Laser Holiday Magic",
-        "url": "https://daweb2.deanza.edu/events/event.html?id=191549858",
-        "dateValue": "2026-12-12T19:00"
-      },
-      "label": "Family Show Pick",
-      "labelZh": "亲子演出精选",
-      "whyWePicked": "This laser light show contains holiday music selections such as: Joy to the World, Jingle Bell Rock, Let it Snow, Rockin' Round the Christmas Tree and more!",
-      "whyWePickedZh": "这场激光灯光秀包含多首节日音乐，如 Joy to the World、Jingle Bell Rock、Let it Snow、Rockin' Round the Christmas Tree 等！"
+      "whyWePicked": "Gather for an all-you-can-eat holiday dinner with roasted turkey, honey-baked ham, mashed potatoes, stuffing and dessert during North Pole Nights.",
+      "whyWePickedZh": "在北极之夜期间与家人享用节日自助晚餐，包括烤火鸡、蜜汁烤火腿、土豆泥、馅料和甜点。"
     },
     {
       "eventRef": {
         "id": "series-8cf0cb2b2bf1662f",
         "title": "Tai Chi with Nelson Ng",
-        "url": "https://paloalto.bibliocommons.com/events/6948560c1e64afd01e503295",
-        "dateValue": "2026-12-13T10:00"
+        "url": "https://paloalto.bibliocommons.com/events/6948560c1e64afd01e503296",
+        "dateValue": "2026-12-20T10:00"
       },
       "label": "Hands-on Learning Pick",
       "labelZh": "探索学习精选",
@@ -166,15 +142,39 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "series-2de9456420b5788e",
-        "title": "Baby Wearing Dance",
-        "url": "https://sccl.bibliocommons.com/events/6a985d0e29a7dd0d6748884b",
-        "dateValue": "2026-12-13T11:00"
+        "id": "series-5751489816c1c0d1",
+        "title": "Glider Discovery",
+        "url": "https://www.hiller.org/event/glider-discovery/2026-12-20/",
+        "dateValue": "2026-12-20T11:00:00"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Bring your baby and a baby carrier and learn a dance to popular tunes.",
-      "whyWePickedZh": "带上宝宝和婴儿背带，跟着流行音乐一起学习舞蹈。"
+      "whyWePicked": "Discover the world of flight in a special outdoor family event!",
+      "whyWePickedZh": "参加户外家庭活动，探索飞行世界。"
+    },
+    {
+      "eventRef": {
+        "id": "rss-6b04a30b6d7b4d002c68600c",
+        "title": "Holiday Program Celebration",
+        "url": "https://sjpl.bibliocommons.com/events/6b04a30b6d7b4d002c68600c",
+        "dateValue": "2026-12-20T12:00"
+      },
+      "label": "Community Favorite",
+      "labelZh": "社区亲子精选",
+      "whyWePicked": "All ages are welcome, and we will have a variety of fun, free activities and games with snacks.\\nHoliday Photo OpportunityArts CraftsColoring PagesCookies Hot ChocolateSmall Prize Giveaway\\nFirst…",
+      "whyWePickedZh": "欢迎各年龄参加，提供免费的游戏和活动、零食、节日合影、美术手工、涂色纸、饼干、热巧克力和小奖品。先到先得，送完为止。这是图书馆冬季节庆和圣诞系列的一部分。"
+    },
+    {
+      "eventRef": {
+        "id": "google-visitor-8e2038e8c7f10f70",
+        "title": "Winter Terrarium with Pixie Pop-Ups",
+        "url": "https://rsvp.withgoogle.com/events/winter-terrarium-with-pixie-pop-ups?psv=1",
+        "dateValue": "2026-12-20T12:00"
+      },
+      "label": "Community Favorite",
+      "labelZh": "社区亲子精选",
+      "whyWePicked": "Get creative and build your own unique terrarium in this free all ages workshop with Pixie Pop-Ups.",
+      "whyWePickedZh": "在这场适合所有年龄的免费工作坊中发挥创意，制作独特的冬季生态瓶。"
     }
   ]
 };
