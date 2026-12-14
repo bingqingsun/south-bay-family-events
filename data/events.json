@@ -4223,7 +4223,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "专心备考：青少年期末复习空间！",
+        "description": "欢迎来到 Rinconada 图书馆，享用额外的学习空间和点心！",
+        "fingerprint": "e802ae77476539eb37cd46ebd552549c0487baaf1f3a5c68fc5d5cfa2425d264",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-f49752ef4651da8b",
@@ -5384,7 +5394,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "主舞台音乐剧：《青蛙和蟾蜍的一年》",
+        "description": "这部充满奇趣的音乐剧改编自 Arnold Lobel 深受喜爱的图书，讲述两位好朋友——开朗受欢迎的青蛙和脾气有些古怪的蟾蜍——度过充满乐趣的四季的故事。",
+        "fingerprint": "66e7105331837a9a2d1444c57d0e42a43aedee4d21df77d6e1f5cae181c9fab1",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6aff8c25ec8cc5003a253c75",
@@ -6963,7 +6983,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "Cupertino 咖啡馆",
+        "description": "安心准备考试，同时享用免费的 Panda Express 餐食、点心和咖啡。",
+        "fingerprint": "4d3b74728e1f6052504f389b723ae217a391bed31f1c1778df22f1d7f1b0863c",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6a722151e30fe4845966cabe",
@@ -43899,7 +43929,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "CHCP 文化传承节日庆祝活动",
+        "description": "华裔美国人历史博物馆（CAHM）位于 Ng Shing Gung 建筑内，该建筑属于 San Jose 市 Kelley Park 内的 History Park。",
+        "fingerprint": "a9118f8eb5b6e9d0bd3e311221b8d801c4857b9d486d38071caf22a9599f15f3",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-3857938fa09f769a",
@@ -45121,7 +45161,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "Tutoring Kidz 儿童辅导",
+        "description": "通过有趣的游戏、创意活动和互动课程，他们帮助学生提升英语和数学能力，同时建立自信，发现学习的乐趣。",
+        "fingerprint": "7d2d091800e377095aee66b991972c4286039e73616be923547d2cfb1a12f478",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6ac40913de300e0045186d96",
@@ -45681,7 +45731,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "西班牙语学习者口语练习",
+        "description": "无论你来自何种背景，是在家说西班牙语，还是初次学习，都可以参加这个小组。每周六举行。",
+        "fingerprint": "593c365d69c4d23f5174f47c84556141c96773340ec9836292e6da0699aa2fbd",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-69581a64491b809c6f108099",
@@ -45815,7 +45875,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "志愿者 Venkat 为孩子们读故事",
+        "description": "你希望孩子们在愉快地听故事的同时，积累词汇、培养听力技能并提高阅读理解能力吗？",
+        "fingerprint": "ed9ac7d3fff0cc9c86d0da726fa60c74b5a8deb713d443b7c500a2682863af45",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6ae22b3696ec3a003add9b58",
@@ -46937,8 +47007,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing",
-    "summaryQualityRepairVersion": "summary-quality-repair-v1"
+    "translationStatus": "current",
+    "summaryQualityRepairVersion": "summary-quality-repair-v1",
+    "translations": {
+      "zh": {
+        "title": "语言与文化交流",
+        "description": "你会说英语，想学习西班牙语吗？",
+        "fingerprint": "31bc580e9752b8f47233967d36e6ae686d029cf1fda114870fa9ec0a7e9c4321",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-c433703f1b40e742",
@@ -47807,7 +47887,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "背带亲子舞蹈",
+        "description": "带上宝宝和婴儿背带，伴随流行音乐学习一支舞蹈。",
+        "fingerprint": "3ba7545142c14fcffed867aff1aa9f3bf222e12c858ebabfffeeab54106c5fec",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6af11f59035faf0033e25148",
@@ -53259,8 +53349,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "e211a43bc0348b663c4e818cad7fefce3dc3751b999e8e08cefcef053cb6d2e5"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "e211a43bc0348b663c4e818cad7fefce3dc3751b999e8e08cefcef053cb6d2e5",
+    "translations": {
+      "zh": {
+        "title": "儿童冬季电影",
+        "description": "踏上北极之旅，观看雪人 Frosty 著名的肚皮滑行表演。我们将观看两部冬季主题的儿童动画短片。",
+        "fingerprint": "e211a43bc0348b663c4e818cad7fefce3dc3751b999e8e08cefcef053cb6d2e5",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6927797a0886c5530056c25d",
@@ -53393,7 +53493,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "TeenHQ 创客工作室",
+        "description": "每次最多可有 5 名青少年使用该空间，操作 3D 打印机、海报打印机、GlowForge、包缝机、Cricut、徽章压制机，并使用各种手工材料。",
+        "fingerprint": "5c284764ba0d7c2f33c3a527469546779ff28d834c79c7ab50c5ebd1bf8844d6",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b11b576ad4af600f899b0b3",
@@ -53525,7 +53635,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "仿真食物艺术：奶油胶装饰热巧克力",
+        "description": "参与者还将学习艺术家在创作初期使用的不同规划技巧，之后亲手制作自己的热巧克力模型。建议 8 岁及以上参加。",
+        "fingerprint": "3b90379e32d8f12932aff19ecbb28fccb0a64f1ff36cdc9bf8fbcf4010b0f636",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-68af786309c63c2f007bebaa",
@@ -53658,7 +53778,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "趣味周三：姜饼人手工",
+        "description": "所有材料均会提供。十二月 23 日——姜饼人手工。免费。",
+        "fingerprint": "eec4763ddcbdc18b7fc6062c505e76222fd2099f315955961e9f2c568e0e2224",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b04c5d922b92c0041abfc17",
@@ -54076,8 +54206,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "10e20f5c18e5df4f82b6b9156f0275d831b07a1e7165e2a73b6e69a21894517b"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "10e20f5c18e5df4f82b6b9156f0275d831b07a1e7165e2a73b6e69a21894517b",
+    "translations": {
+      "zh": {
+        "title": "图书与律动双语故事会",
+        "description": "欢迎每周四上午来到 Gilroy 图书馆，参加图书与律动故事会！",
+        "fingerprint": "10e20f5c18e5df4f82b6b9156f0275d831b07a1e7165e2a73b6e69a21894517b",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-060c502735ea1369",
@@ -54258,8 +54398,18 @@
     "redirectTarget": "https://sccl.bibliocommons.com/events/6b0243903d53232988764151",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "77d59b3f3c29c317ef533c29f99516d30109cc2bbaee83a14d4ce9a9976e08fa"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "77d59b3f3c29c317ef533c29f99516d30109cc2bbaee83a14d4ce9a9976e08fa",
+    "translations": {
+      "zh": {
+        "title": "魔术师 Mike Della Penna 冬季魔术秀",
+        "description": "欢迎各年龄段的观众前来欢笑、互动，欣赏这场特别的季节主题魔术表演。魔术师 Mike Della Penna 深受幼儿园、图书馆和家庭活动场所的欢迎。",
+        "fingerprint": "77d59b3f3c29c317ef533c29f99516d30109cc2bbaee83a14d4ce9a9976e08fa",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6aff9cab22b92c0041ab1a92",
@@ -54396,8 +54546,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "922b58be1c0eb206d56eb6a2fc2bdaf1d548448d1f8b03a0f42afe52a2c1de4e"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "922b58be1c0eb206d56eb6a2fc2bdaf1d548448d1f8b03a0f42afe52a2c1de4e",
+    "translations": {
+      "zh": {
+        "title": "冬季节日电影：《小鬼当家》",
+        "description": "如果填写表格需要帮助，请咨询当地图书馆工作人员，拨打 (408) 540-39477，或发送邮件至 ask@lib.sccgov.org。",
+        "fingerprint": "922b58be1c0eb206d56eb6a2fc2bdaf1d548448d1f8b03a0f42afe52a2c1de4e",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "midpen-d23c4e01139840b4",
@@ -55288,8 +55448,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "a1b7fc100f88c51e7f3d74d4f906c161ae9fe64c7847db1470d6f8f215f240fb"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "a1b7fc100f88c51e7f3d74d4f906c161ae9fe64c7847db1470d6f8f215f240fb",
+    "translations": {
+      "zh": {
+        "title": "摄影交流会",
+        "description": "每次活动将讨论摄影技巧、提升拍摄能力的方法以及摄影的其他方面。有关 5-10 分钟主题、摄影故事或演示的构想，可发送邮件至 matthewtwhuang@gmail.com。",
+        "fingerprint": "a1b7fc100f88c51e7f3d74d4f906c161ae9fe64c7847db1470d6f8f215f240fb",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "google-visitor-4f7c26ceaae8960d",
@@ -55665,8 +55835,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "9fae26752bcf69e037777a386d7c7a20d43e6cfbc107f538d140ddd5b0024fbf"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "9fae26752bcf69e037777a386d7c7a20d43e6cfbc107f538d140ddd5b0024fbf",
+    "translations": {
+      "zh": {
+        "title": "周日影院：《小鬼当家》",
+        "description": "欣赏 Kevin 用精巧机关保护家园、对付两个笨贼，并最终与家人团聚的故事。影片分级为 PG。无需报名。这是我们最后一次周日影院活动！",
+        "fingerprint": "9fae26752bcf69e037777a386d7c7a20d43e6cfbc107f538d140ddd5b0024fbf",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b0f5ea314ad16002cb7a9ca",
@@ -55792,8 +55972,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "b3a76be67afbb16c935ceb6ac73ff83a6e73d8fb9fbe7029503454df2826e772"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "b3a76be67afbb16c935ceb6ac73ff83a6e73d8fb9fbe7029503454df2826e772",
+    "translations": {
+      "zh": {
+        "title": "成人及青少年冬季自取手工包：棒针与钩针编织",
+        "description": "第 2 周：棒针与钩针编织材料包（https://sccl.bibliocommons.com...）。材料包内含学习棒针或钩针编织所需的材料，并附视频指导。",
+        "fingerprint": "b3a76be67afbb16c935ceb6ac73ff83a6e73d8fb9fbe7029503454df2826e772",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6afe83a38b254c003ada6a08",
@@ -55926,8 +56116,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "3df5d4606d9dab3b6aa049c62972790150dfa81313b43d2abd2fd01b20aeec35"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "3df5d4606d9dab3b6aa049c62972790150dfa81313b43d2abd2fd01b20aeec35",
+    "translations": {
+      "zh": {
+        "title": "3–4 年级 Voyagers 读书会",
+        "description": "本月选读书目为 Kekla Magoon 和 Cynthia Leitich Smith 合著的《Blue Stars Vice Principal Problem》。活动提供手工活动和点心。",
+        "fingerprint": "3df5d4606d9dab3b6aa049c62972790150dfa81313b43d2abd2fd01b20aeec35",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "calendar-293802",
@@ -56324,8 +56524,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "935efb87f38fb5a146837b96c890b536919778b3e5dadcdff489f474b1744fc3"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "935efb87f38fb5a146837b96c890b536919778b3e5dadcdff489f474b1744fc3",
+    "translations": {
+      "zh": {
+        "title": "用贴纸作画（5–12 岁）",
+        "description": "一起来玩贴纸吧！",
+        "fingerprint": "935efb87f38fb5a146837b96c890b536919778b3e5dadcdff489f474b1744fc3",
+        "translatedAt": "2026-12-14T07:15:54.744Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6afe82e4e4f7a1002c08eba4",
@@ -57622,7 +57832,7 @@
         "title": "San Jose Barracuda vs Eagles 冰球比赛",
         "description": "San Jose Barracuda 在 Tech CU Arena 主场迎战 Eagles。特别活动包括 Jurassic World、Frenzy 的生日庆祝，以及向前 2,000 名球迷赠送 Frenzy 毛绒玩偶。",
         "fingerprint": "46f1cbf520789c315450e366f51b7c35dd161fbd1f57209e93dd1ab555f05a19",
-        "translatedAt": "2026-12-13T21:56:05.911Z",
+        "translatedAt": "2026-12-14T07:16:30.044Z",
         "translationSource": "reviewed-batch",
         "status": "approved"
       }
