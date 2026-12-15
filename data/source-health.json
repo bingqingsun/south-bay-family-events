@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:57:30.263Z",
+  "generatedAt": "2026-12-15T01:13:02.463Z",
   "configuredSources": 120,
   "directSources": 105,
   "fallbackSourcesRun": 0,
@@ -22,7 +22,7 @@
       "method": "rss",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 334,
+      "eventCount": 333,
       "failureStreak": 0,
       "error": ""
     },
@@ -96,7 +96,7 @@
       "method": "rss",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 433,
+      "eventCount": 434,
       "failureStreak": 0,
       "error": ""
     },
@@ -288,7 +288,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 146,
+      "failureStreak": 147,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -298,7 +298,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 146,
+      "failureStreak": 147,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -308,7 +308,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 146,
+      "failureStreak": 147,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -358,7 +358,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 56,
+      "failureStreak": 57,
       "error": "MLS official schedule was not valid: 404"
     },
     {
@@ -416,10 +416,10 @@
       "name": "Los Altos History Museum",
       "method": "lahm",
       "mode": "direct",
-      "status": "failed",
+      "status": "ok",
       "eventCount": 0,
-      "failureStreak": 1,
-      "error": "Los Altos History Museum event list was not valid: 202"
+      "failureStreak": 0,
+      "error": ""
     },
     {
       "key": "Museum of American Heritage|moah.org|https://www.moah.org/moahevents",
@@ -448,7 +448,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 79,
+      "failureStreak": 80,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
@@ -588,7 +588,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 10,
+      "failureStreak": 11,
       "error": "Google Visitor Experience calendar was not valid: 404"
     },
     {
@@ -618,7 +618,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 68,
+      "failureStreak": 69,
       "error": "Wix official event list was not valid: 200"
     },
     {
@@ -1025,7 +1025,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 48,
+      "failureStreak": 49,
       "error": "Annual festival official page was not valid: 404"
     },
     {
@@ -1083,10 +1083,10 @@
       "name": "Environmental Volunteers",
       "method": "official-venue-calendar",
       "mode": "direct",
-      "status": "failed",
-      "eventCount": 0,
-      "failureStreak": 1,
-      "error": "Venue calendar has neither official Event data nor a confirmed empty state"
+      "status": "ok",
+      "eventCount": 7,
+      "failureStreak": 0,
+      "error": ""
     },
     {
       "key": "Santa Clara County Fairgrounds|thefairgrounds.org|https://www.thefairgrounds.org/events-list/",
@@ -1165,42 +1165,42 @@
   "alerts": [
     {
       "name": "Cinemark Century Oakridge 20",
-      "failureStreak": 146,
+      "failureStreak": 147,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark Century Great Mall 20",
-      "failureStreak": 146,
+      "failureStreak": 147,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark CineArts Santana Row",
-      "failureStreak": 146,
+      "failureStreak": 147,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "San Jose Earthquakes",
-      "failureStreak": 56,
+      "failureStreak": 57,
       "error": "MLS official schedule was not valid: 404"
     },
     {
       "name": "City of Los Altos Parks & Recreation",
-      "failureStreak": 79,
+      "failureStreak": 80,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
       "name": "Google Visitor Experience",
-      "failureStreak": 10,
+      "failureStreak": 11,
       "error": "Google Visitor Experience calendar was not valid: 404"
     },
     {
       "name": "365 Night Market",
-      "failureStreak": 68,
+      "failureStreak": 69,
       "error": "Wix official event list was not valid: 200"
     },
     {
       "name": "South Bay Clean Creeks Coalition",
-      "failureStreak": 48,
+      "failureStreak": 49,
       "error": "Annual festival official page was not valid: 404"
     }
   ],
@@ -1208,12 +1208,12 @@
     "usable-official-description": {
       "before": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 334,
+        "San José Public Library": 333,
         "Midpeninsula Regional Open Space District": 3,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 433,
+        "Santa Clara County Library District": 434,
         "City of Cupertino": 8,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1235,22 +1235,21 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
       },
       "after": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 334,
+        "San José Public Library": 333,
         "Midpeninsula Regional Open Space District": 3,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 433,
+        "Santa Clara County Library District": 434,
         "City of Cupertino": 8,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1272,10 +1271,9 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
@@ -1284,12 +1282,12 @@
     "not-closure": {
       "before": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 334,
+        "San José Public Library": 333,
         "Midpeninsula Regional Open Space District": 3,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 433,
+        "Santa Clara County Library District": 434,
         "City of Cupertino": 8,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1311,22 +1309,21 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
       },
       "after": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 334,
+        "San José Public Library": 333,
         "Midpeninsula Regional Open Space District": 3,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 433,
+        "Santa Clara County Library District": 434,
         "City of Cupertino": 8,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1348,10 +1345,9 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
@@ -1360,12 +1356,12 @@
     "not-routine-venue-access": {
       "before": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 334,
+        "San José Public Library": 333,
         "Midpeninsula Regional Open Space District": 3,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 433,
+        "Santa Clara County Library District": 434,
         "City of Cupertino": 8,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1387,22 +1383,21 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
       },
       "after": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 334,
+        "San José Public Library": 333,
         "Midpeninsula Regional Open Space District": 3,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 433,
+        "Santa Clara County Library District": 434,
         "City of Cupertino": 8,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1424,10 +1419,9 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
@@ -1436,12 +1430,12 @@
     "not-routine-support-service": {
       "before": {
         "Palo Alto City Library": 196,
-        "San José Public Library": 334,
+        "San José Public Library": 333,
         "Midpeninsula Regional Open Space District": 3,
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 433,
+        "Santa Clara County Library District": 434,
         "City of Cupertino": 8,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1463,10 +1457,9 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
@@ -1478,7 +1471,7 @@
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 407,
+        "Santa Clara County Library District": 409,
         "City of Cupertino": 7,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1500,10 +1493,9 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
@@ -1517,7 +1509,7 @@
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 407,
+        "Santa Clara County Library District": 409,
         "City of Cupertino": 7,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1539,10 +1531,9 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
@@ -1554,7 +1545,7 @@
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 407,
+        "Santa Clara County Library District": 409,
         "City of Cupertino": 7,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1576,10 +1567,9 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
@@ -1593,7 +1583,7 @@
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 407,
+        "Santa Clara County Library District": 409,
         "City of Cupertino": 7,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1615,10 +1605,9 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
@@ -1630,7 +1619,7 @@
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 407,
+        "Santa Clara County Library District": 409,
         "City of Cupertino": 7,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1652,10 +1641,9 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
@@ -1669,7 +1657,7 @@
         "The Tech Interactive": 8,
         "City of Palo Alto": 3,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 407,
+        "Santa Clara County Library District": 409,
         "City of Cupertino": 7,
         "Gilroy Gardens": 14,
         "Foothill College": 11,
@@ -1691,10 +1679,9 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 7,
         "Santa Clara County Fairgrounds": 3,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "History San José": 1,
         "CMT San Jose": 8,
         "Visit San Jose": 1
@@ -1728,45 +1715,44 @@
         "CuriOdyssey": 3,
         "The Great Dickens Christmas Fair": 1,
         "Christmas in the Park": 1,
+        "Environmental Volunteers": 6,
         "Santa Clara County Fairgrounds": 2,
-        "Environmental Volunteers": 5,
         "Google Visitor Experience": 3,
-        "Computer History Museum": 2,
         "Visit San Jose": 1
       }
     }
   },
   "paloAltoChildrensTheatreEnrichment": {
-    "checkedAt": "2026-12-15T00:57:30.263Z",
+    "checkedAt": "2026-12-15T01:13:02.463Z",
     "enriched": 4
   },
   "canonicalDetailEnrichment": {
     "frameworkVersion": "canonical-detail-enrichment-v1",
-    "checkedAt": "2026-12-15T00:57:30.263Z",
+    "checkedAt": "2026-12-15T01:13:02.463Z",
     "cached": 6,
-    "enriched": 458,
-    "fetch-blocked": 27,
+    "enriched": 401,
+    "fetch-blocked": 81,
     "identity-mismatch": 26,
     "fieldUpdates": {
-      "place": 254,
-      "description": 378,
-      "endDateValue": 354,
-      "address": 17,
+      "place": 207,
+      "description": 325,
+      "endDateValue": 298,
+      "address": 13,
       "image": 1,
       "ageSource": 2
     }
   },
   "officialImageEnrichment": {
     "frameworkVersion": "official-image-enrichment-v2",
-    "checkedAt": "2026-12-15T00:57:30.263Z",
-    "official": 442,
+    "checkedAt": "2026-12-15T01:13:02.463Z",
+    "official": 386,
     "missing": 3,
     "failure:no_verified_official_image_candidate": 3,
-    "unclassified": 69
+    "unclassified": 122
   },
   "editorialCoverGeneration": {
     "frameworkVersion": "editorial-cover-v1",
-    "checkedAt": "2026-12-15T00:57:30.263Z",
+    "checkedAt": "2026-12-15T01:13:02.463Z",
     "generated": 3,
     "byReason": {
       "no_verified_official_image_candidate": 3
@@ -1784,7 +1770,7 @@
     "Santa Clara County Library District": 149,
     "Santana Row": 3,
     "The Tech Interactive": 6,
-    "San José Public Library": 186,
+    "San José Public Library": 184,
     "Filoli Historic House & Garden": 3,
     "Palo Alto City Library": 45,
     "San Jose Sharks": 25,
@@ -1793,7 +1779,7 @@
     "Midpeninsula Regional Open Space District": 3,
     "City of Palo Alto": 1,
     "Palo Alto Children's Theatre": 4,
-    "Environmental Volunteers": 5,
+    "Environmental Volunteers": 4,
     "Google Visitor Experience": 3,
     "Gilroy Gardens": 2,
     "City of Cupertino": 7,
@@ -1814,15 +1800,15 @@
   },
   "officialImageMirror": {
     "frameworkVersion": "official-image-mirror-v1",
-    "checkedAt": "2026-12-15T00:59:20.768Z",
+    "checkedAt": "2026-12-15T01:14:38.466Z",
     "configuredSources": 1,
     "mirroredEvents": 4,
     "mirroredAssets": 4,
     "failures": []
   },
   "publishedImageCoverage": {
-    "checkedAt": "2026-12-15T00:59:21.772Z",
-    "officialOrSource": 524,
+    "checkedAt": "2026-12-15T01:14:39.001Z",
+    "officialOrSource": 522,
     "illustration": 9,
     "missing": 0,
     "unresolvedOfficial": [

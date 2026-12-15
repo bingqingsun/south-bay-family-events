@@ -1,21 +1,21 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-15T00:59:26.102Z",
+  "generatedAt": "2026-12-15T01:14:42.840Z",
   "generatedForDate": "2026-12-14",
-  "sourceEventCount": 533,
-  "activeEventCount": 533,
+  "sourceEventCount": 531,
+  "activeEventCount": 531,
   "stats": {
-    "current": 512,
-    "gaps": 21,
-    "missing": 5,
-    "stale": 16,
+    "current": 514,
+    "gaps": 17,
+    "missing": 8,
+    "stale": 9,
     "invalid": 0
   },
   "batches": [
     {
       "file": "batch-001.json",
-      "count": 21
+      "count": 17
     }
   ]
 }

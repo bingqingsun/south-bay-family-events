@@ -16,8 +16,8 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events",
       "status": "ok",
-      "next60Days": 182,
-      "next90Days": 182
+      "next60Days": 180,
+      "next90Days": 180
     },
     {
       "source": "Palo Alto City Library",
@@ -175,7 +175,7 @@
       "source": "Environmental Volunteers",
       "method": "official-venue-calendar",
       "feedUrl": "https://www.environmentalvolunteers.org/events/",
-      "status": "failed",
+      "status": "ok",
       "next60Days": 5,
       "next90Days": 5
     },
@@ -277,7 +277,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 21,
+  "translationGaps": 17,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -456,11 +456,6 @@
       "detail": "No published events in the next 60 days; check the official calendar."
     },
     {
-      "kind": "source-health",
-      "source": "Environmental Volunteers",
-      "detail": "Venue calendar has neither official Event data nor a confirmed empty state"
-    },
-    {
       "kind": "search-only",
       "source": "Hidden Villa",
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
@@ -583,7 +578,7 @@
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "21 current translations require review in data/translation-gaps/."
+      "detail": "17 current translations require review in data/translation-gaps/."
     }
   ]
 }
