@@ -2415,7 +2415,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "STEM：冰球科学探索套件",
+        "description": "通过这些以冰球运动介绍相关概念的套件，探索力、方向和角度等 STEM 原理。",
+        "fingerprint": "864829393735af1cf68c098e3c9683b62d27999cc7c490799dea67affd8d84a3",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-7fd1d8f6e9df7c9c",
@@ -26814,7 +26824,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "EcoCenter 科学星期五",
+        "description": "一起来探索有关动物迁徙的这些问题及其他问题。",
+        "fingerprint": "d0b248894cb216675adc1f5219ac8e0fa02fe0a071a2a88e86ad3813ffbe2330",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-695845d8e3e3999b5c057bdf",
@@ -47074,7 +47094,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "Alum Rock 3D 打印俱乐部",
+        "description": "我们每月聚会一次，使用 Tinkercad，发挥想象力设计物品，并用 3D 打印机打印。工作人员将演示 Tinkercad 和 OrcaSlicer，并协助设计物品和切片。",
+        "fingerprint": "8b13a720efbf3a7c456d3021c76ce3f0ff9346e73e4ad7c5b9bcdfd6983d1720",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-2d7445fb8cd82ec7",
@@ -47253,7 +47283,17 @@
     "redirectTarget": "https://sjpl.bibliocommons.com/events/6931d4246f9261360009395c",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "儿童国际象棋俱乐部",
+        "description": "来学习国际象棋，或者直接下一局！",
+        "fingerprint": "6f57e45e62e9de04a92fa0f45318df440450252f9b07f41d3709335a4c70f22b",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-74627d664908bb5f",
@@ -47431,8 +47471,18 @@
     "redirectTarget": "https://sjpl.bibliocommons.com/events/6a7e0ad9d4b10d0030064677",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "9f6e8e022024cb216a2e90daf929d2cb8c2af2e86d27c7b270f4235b7e3fc3a5"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "9f6e8e022024cb216a2e90daf929d2cb8c2af2e86d27c7b270f4235b7e3fc3a5",
+    "translations": {
+      "zh": {
+        "title": "国际象棋入门",
+        "description": "无论是初次接触国际象棋，还是希望提高棋艺，都欢迎在轻松、互相支持的环境中学习和对弈。",
+        "fingerprint": "9f6e8e022024cb216a2e90daf929d2cb8c2af2e86d27c7b270f4235b7e3fc3a5",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6a3d7c4a86636e3d0050a03b",
@@ -47881,7 +47931,17 @@
     "redirectTarget": "https://sjpl.bibliocommons.com/events/6a655635f494c55649eb2df0",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "棒针编织、钩针编织、梭编及棒槌花边俱乐部",
+        "description": "你想学习这些技艺、看看其他人在制作什么、提高自己的技巧，还是聊聊各种针线手工艺？",
+        "fingerprint": "f203dd8f0f54c90e97ad1baa72a479c50f5f580af0e1dee2492ed38ea3714407",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-77c4e8b5cd22cc24",
@@ -53708,7 +53768,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "周一手工：冬日红雀",
+        "description": "每周安排不同的活动，通过艺术培养创造力、社交情感能力及入学准备技能。",
+        "fingerprint": "be5222526c387e0dc79c9bf87e17fe853e75d10b3e06287160ebef54f83ddf7f",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6a5008e7cca66c2f00a25b0e",
@@ -53826,7 +53896,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "STEM 俱乐部：企鹅滑索挑战",
+        "description": "每周一下午 4 点至 5 点，欢迎直接到场，与家人一起享受 STEM 活动的乐趣！",
+        "fingerprint": "fd382889263b74af1f948326e4908f25e3ccb392469dd8ab792056215db015e8",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6a945b4836204e08fbb85177",
@@ -53958,7 +54038,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "亲子烹饪：香蕉面包",
+        "description": "学习基本烹饪技能和流程。\n2.",
+        "fingerprint": "9dd865c81d11fcee324a307aa55e308566a91b6bc18fceb50d0effb7e9813e9d",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "calendar-293802",
@@ -54498,7 +54588,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "STEAM 下午活动：夜空感官瓶",
+        "description": "我们将讨论密度、浮力、混合物和溶液，然后在混合手工制作材料的过程中探索所学知识。",
+        "fingerprint": "b6b34180d60a6bd552c0769cccf66bf29ba7c57a2bd78b43e049a159eb024c6d",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6afe82e4e4f7a1002c08eba4",
@@ -56267,7 +56367,7 @@
         "title": "San Jose Barracuda vs Eagles 冰球比赛",
         "description": "San Jose Barracuda 在 Tech CU Arena 主场迎战 Eagles。特别活动包括 Jurassic World、Frenzy 的生日庆祝，以及向前 2,000 名球迷赠送 Frenzy 毛绒玩偶。",
         "fingerprint": "46f1cbf520789c315450e366f51b7c35dd161fbd1f57209e93dd1ab555f05a19",
-        "translatedAt": "2026-12-15T02:08:18.943Z",
+        "translatedAt": "2026-12-15T06:16:26.697Z",
         "translationSource": "reviewed-batch",
         "status": "approved"
       }
@@ -59359,7 +59459,17 @@
     "redirectTarget": "https://www.environmentalvolunteers.org/event/science_friday_jan-8th-2027/",
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "EcoCenter 科学星期五",
+        "description": "从被称为世界上最可爱的哺乳动物——鼠兔的角度，一起来探索这些问题及其他问题。",
+        "fingerprint": "32285f8a93054345eeab5bae495e852b27b82640e86cb5377e741236aab0a94e",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b1338a8c3c08a003369ac57",
@@ -59802,7 +59912,17 @@
     "redirectTarget": "https://www.environmentalvolunteers.org/event/science-saturday_jan-9th-2027/",
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "EcoCenter 科学星期六",
+        "description": "从被称为世界上最可爱的哺乳动物——鼠兔的角度，一起来探索这些问题及其他问题。",
+        "fingerprint": "538720845db3ee9d37d39ef26ef09bfe8787f7f7cfa58dc78a1a59b2bac91e9e",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "calendar-26197",
@@ -62915,8 +63035,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "4a8676537fe67d0da6827ac83f0be0e61945a364543557aa5bfc25d15d67ac1c"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "4a8676537fe67d0da6827ac83f0be0e61945a364543557aa5bfc25d15d67ac1c",
+    "translations": {
+      "zh": {
+        "title": "亲子欢乐夜：自制图书",
+        "description": "欢迎直接到场，度过一个充满探索和乐趣的夜晚。有 5–14 岁学龄儿童的家庭可以创作艺术作品、制作手工或参加动手 STEM 活动。\n冬春系列：\n一月 12 日：兴趣爱好月自制图书\n二月 9 日：制作情人节卡片\n三月 9 日：Silicon Valley Reads 冥想绘画\n四月 6 日：待定\n五月 11 日：亚裔、夏威夷原住民及太平洋岛民（AANHPI）传统月纸花环制作。",
+        "fingerprint": "4a8676537fe67d0da6827ac83f0be0e61945a364543557aa5bfc25d15d67ac1c",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-a2bd26f095f2a424",
@@ -64954,7 +65084,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "2027 圣何塞冬季国际公开赛",
+        "description": "来自该地区各地的运动员将齐聚一堂，检验自己的巴西柔术技艺，在赛垫上展现纪律、技巧和决心。",
+        "fingerprint": "9bf3723f34ad4859f3bc6b44bb0d9630a7e4ff256e06a410ca66a6a6052b2538",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "editorial-sjprns-little-snowflakes-2027-01-16",
@@ -65378,8 +65518,18 @@
     "redirectTarget": "https://paloalto.bibliocommons.com/events/6a3313053e640a440019dd7f",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "fe69e3b7d38fcee1deead79e51dcc37111e17a762e9de86deafbe61216f2e925"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "fe69e3b7d38fcee1deead79e51dcc37111e17a762e9de86deafbe61216f2e925",
+    "translations": {
+      "zh": {
+        "title": "亲子故事时间",
+        "description": "一起来唱歌、念童谣、读故事！",
+        "fingerprint": "fe69e3b7d38fcee1deead79e51dcc37111e17a762e9de86deafbe61216f2e925",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "thetech-223044ed7d1ff388",
@@ -65969,8 +66119,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "7ae41a8d751b338a718d383a7f0e1fb5e89effa1bbaed7450c8aebb5b45d5a03"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "7ae41a8d751b338a718d383a7f0e1fb5e89effa1bbaed7450c8aebb5b45d5a03",
+    "translations": {
+      "zh": {
+        "title": "Joss Lee 青少年故事工作坊：风暴、塞壬与独眼巨人——《奥德赛》与英雄之旅",
+        "description": "2027 年一月 16 日（周六），201 室。跟随特洛伊战争英雄奥德修斯的故事，看他如何在地中海漂泊 10 年，试图找到回家的路。",
+        "fingerprint": "7ae41a8d751b338a718d383a7f0e1fb5e89effa1bbaed7450c8aebb5b45d5a03",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-de03ef300325d4c0",
@@ -66606,8 +66766,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "6e91a90516905b97039030d86e7a4246d6ff65fe8e56c9d2cd2b6b2ea97d9b8f"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "6e91a90516905b97039030d86e7a4246d6ff65fe8e56c9d2cd2b6b2ea97d9b8f",
+    "translations": {
+      "zh": {
+        "title": "成人及青少年艺术下午：3D 拼贴",
+        "description": "如有演示，将在下午 3 点活动开始时进行；活动期间随时都有操作说明和工作人员解答问题。一月将使用种类繁多的材料创作 3 维拼贴作品。",
+        "fingerprint": "6e91a90516905b97039030d86e7a4246d6ff65fe8e56c9d2cd2b6b2ea97d9b8f",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-5b2bcc9d188e0bb4",
@@ -67377,7 +67547,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "Book Bugs 读书俱乐部：面向 2、3 年级学生",
+        "description": "读书会期间，我们将讨论书籍，并享受有趣的手工或活动。请到 Los Altos 图书馆儿童服务台或 Woodland 图书馆借阅一本活动用书。",
+        "fingerprint": "1840fe72396daf4dd36880cf02a5ccf8c49ecb0d7224f60b761c2bc4f142be92",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6afc84ef4896360041d208ee",
@@ -67510,8 +67690,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "4d8393318a7dad48b03cd4f0be24bfaf443b843aae49340690993bf6c222dd82"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "4d8393318a7dad48b03cd4f0be24bfaf443b843aae49340690993bf6c222dd82",
+    "translations": {
+      "zh": {
+        "title": "诗歌写作工作坊",
+        "description": "参加有趣的互动工作坊，学习写诗时如何选择和运用语言。欢迎具有各种写作经验水平的人参加。请携带写作材料。由诗人 Hilary King 指导。",
+        "fingerprint": "4d8393318a7dad48b03cd4f0be24bfaf443b843aae49340690993bf6c222dd82",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-32a14599d6424927",
@@ -67732,8 +67922,18 @@
     "redirectTarget": "https://paloalto.bibliocommons.com/events/6aee37c330b4d5b2f42c0da6",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "fe99d843dbc9f67caf75f6a53c335d5c5cc5ce7fbd7d0d11e136952056f59fb9"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "fe99d843dbc9f67caf75f6a53c335d5c5cc5ce7fbd7d0d11e136952056f59fb9",
+    "translations": {
+      "zh": {
+        "title": "青少年徽章制作快闪活动",
+        "description": "放学后来青少年专区制作徽章吧！",
+        "fingerprint": "fe99d843dbc9f67caf75f6a53c335d5c5cc5ce7fbd7d0d11e136952056f59fb9",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b1c7a2516b9173d3a5ab08d",
@@ -67866,8 +68066,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "0a01b1cb69beb5c6192951621693526257cb09f9c171cac69bef757521bba4f7"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "0a01b1cb69beb5c6192951621693526257cb09f9c171cac69bef757521bba4f7",
+    "translations": {
+      "zh": {
+        "title": "儿童艺术俱乐部：染色绘画",
+        "description": "加入儿童艺术俱乐部，度过充满创意和乐趣的下午。\n冬春系列：\n一月 20 日：受 Richard Diebenkorn 启发的染色绘画\n二月 17 日：受 Grafton Tyler Brown 启发的层叠风景\n三月 17 日：受 Lyubov Popova 启发的表现性几何绘画\n四月 14 日：受 Don Freeman、Beth Krommes 和 Claudia McGehee 启发的刮画\n五月 19 日：受 Ruth Asawa 启发的金属丝雕塑。\n欢迎 5–14 岁儿童及陪同成人直接到场参加。",
+        "fingerprint": "0a01b1cb69beb5c6192951621693526257cb09f9c171cac69bef757521bba4f7",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-6dd5628d2589ccb8",
@@ -68179,8 +68389,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "66e677eab2792aa35afddd9d0d827ad665b95683b1f967487e4c2193b4d21ae7"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "66e677eab2792aa35afddd9d0d827ad665b95683b1f967487e4c2193b4d21ae7",
+    "translations": {
+      "zh": {
+        "title": "亲子手工：雪面团小人",
+        "description": "所有材料均会提供。亲子手工活动旨在让孩子和陪同成人共同享受手工乐趣。",
+        "fingerprint": "66e677eab2792aa35afddd9d0d827ad665b95683b1f967487e4c2193b4d21ae7",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "pyt-12ab169e6b033576",
@@ -68419,7 +68639,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "Jurassic Quest 侏罗纪探险",
+        "description": "Jurassic Quest 是唯一能让全家体验规模最大、最逼真的巡回恐龙展的地方，展品忠实还原细节（以及体型！）。",
+        "fingerprint": "3594d8fbbd28d9862ad7b7c283ce85c29b573a2f7b33953927d7a4c3b9a3aee7",
+        "translatedAt": "2026-12-15T06:15:46.767Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b186ed745a1e71d79593c1f",
