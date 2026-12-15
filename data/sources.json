@@ -1456,11 +1456,12 @@
     "place": "Santana Row",
     "address": "377 Santana Row, San Jose",
     "city": "San Jose",
-    "familyPattern": "family|families|children|kids?|all ages|pumpkin|halloween|trick-or-treat|día de|dia de|craft|glassblowing|costume",
+    "familyPattern": "family|families|children|kids?|all ages|pumpkin|halloween|trick-or-treat|día de|dia de|craft|glassblowing|costume|scavenger hunt|elf on the shelf|snow showers",
     "id": "santana-row",
     "landingUrl": "https://santanarow.com/events/",
     "linkPolicy": "first_party_detail_with_listing_fallback",
-    "runnerAccessPolicy": "transient-fetch-failures-observed"
+    "runnerAccessPolicy": "transient-fetch-failures-observed",
+    "maxSpanDays": 31
   },
   {
     "id": "guadalupe-river-park-pumpkins",
@@ -1823,5 +1824,92 @@
         "preferVerifiedDescription": true
       }
     ]
+  },
+  {
+    "id": "environmental-volunteers",
+    "name": "Environmental Volunteers",
+    "domain": "environmentalvolunteers.org",
+    "method": "official-venue-calendar",
+    "feedUrl": "https://www.environmentalvolunteers.org/events/",
+    "landingUrl": "https://www.environmentalvolunteers.org/events/",
+    "detailPathPattern": "^/event/[^/]+/?$",
+    "familyPattern": "baylands explorations|science (saturday|friday)|family nature walk|family|kids|children|all ages|hands-on science",
+    "city": "Palo Alto",
+    "address": "2560 Embarcadero Rd, Palo Alto"
+  },
+  {
+    "id": "scc-fairgrounds-calendar",
+    "name": "Santa Clara County Fairgrounds",
+    "domain": "thefairgrounds.org",
+    "method": "official-venue-calendar",
+    "feedUrl": "https://www.thefairgrounds.org/events-list/",
+    "landingUrl": "https://www.thefairgrounds.org/events-list/",
+    "detailPathPattern": "^/events/[^/]+/?$",
+    "familyPattern": "family|children|kids|all ages|toy|comic|collectible|culture|festival|fair|holiday",
+    "city": "San Jose",
+    "address": "344 Tully Rd, San Jose"
+  },
+  {
+    "id": "hidden-villa",
+    "name": "Hidden Villa",
+    "domain": "hiddenvilla.org",
+    "landingUrl": "https://www.hiddenvilla.org/programs/individuals-families/",
+    "query": "family farm tours nature programs children archery seasonal events"
+  },
+  {
+    "id": "bayer-ballet",
+    "name": "Bayer Ballet",
+    "domain": "bayerballet.com",
+    "landingUrl": "https://www.bayerballet.com/onstage",
+    "query": "upcoming family ballet performances Mountain View"
+  },
+  {
+    "id": "mountain-view-center-performing-arts",
+    "name": "Mountain View Center for the Performing Arts",
+    "domain": "mvcpa.com",
+    "landingUrl": "https://tickets.mvcpa.com/",
+    "query": "upcoming family shows ballet performances children"
+  },
+  {
+    "id": "billy-jones-wildcat-railroad",
+    "name": "Billy Jones Wildcat Railroad",
+    "domain": "bjwrr.org",
+    "landingUrl": "https://www.bjwrr.org/calendar",
+    "query": "holiday train carousel special events children families"
+  },
+  {
+    "id": "campbell-museums",
+    "name": "Campbell Museums",
+    "domain": "campbellmuseums.com",
+    "landingUrl": "https://www.campbellmuseums.com/events-main",
+    "query": "special events family workshops holidays exhibitions Ainsley House"
+  },
+  {
+    "id": "south-valley-civic-theatre",
+    "name": "South Valley Civic Theatre",
+    "domain": "svct.org",
+    "landingUrl": "https://www.svct.org/",
+    "query": "upcoming family musical theatre Morgan Hill"
+  },
+  {
+    "id": "bigbang-artwork",
+    "name": "BigBang Artwork",
+    "domain": "bigbangartwork.org",
+    "landingUrl": "https://bigbangartwork.org/event-home-en/",
+    "query": "youth family cultural art exhibitions performances community events"
+  },
+  {
+    "id": "cupertino-symphonic-band",
+    "name": "Cupertino Symphonic Band",
+    "domain": "cupertinosymphonicband.org",
+    "landingUrl": "https://www.cupertinosymphonicband.org/",
+    "query": "upcoming free family concerts"
+  },
+  {
+    "id": "alameda-county-library-fremont",
+    "name": "Alameda County Library",
+    "domain": "aclibrary.bibliocommons.com",
+    "landingUrl": "https://aclibrary.bibliocommons.com/v2/events",
+    "query": "Fremont library kids family special programs"
   }
 ]

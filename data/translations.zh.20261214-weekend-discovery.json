@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official organizer discovery review: December 19–20, 2026",
+  "entries": [
+    {
+      "id": "editorial-ev-baylands-explorations-20261219",
+      "title": "湿地自然探索",
+      "description": "跟随自然导师探索 Palo Alto Baylands 湿地，了解动植物如何在盐碱环境中生存。6 岁以上，14 岁以下需成人陪同。免费，名额有限，建议提前报名。",
+      "sourceFingerprint": "e1bc5c1f80dd97aa192d01447038024e80021fb3680052b7317af4ed4ed19bd7",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-ev-science-saturday-20261219",
+      "title": "EcoCenter 科学星期六：动物迁徙",
+      "description": "通过桌面动手实验、互动触摸屏和湿地实时摄像头了解候鸟及其他动物的迁徙。活动期间可随时到场。",
+      "sourceFingerprint": "d2a4520061ef3ce2e77f0526edb3af5311e5d02dbcbcbe2ce7441b755ca03c8c",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-hidden-villa-farm-tour-20261219",
+      "title": "周末农场动物探索",
+      "description": "跟随导览近距离认识奶牛、猪、鸡、山羊和绵羊，了解如何照顾农场动物；行程可能包括有机菜园参观。须提前报名。",
+      "sourceFingerprint": "a28820576d36dfcab0e63e712ba3155218a41b8433cf840221b765558030c3bc",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-bigbang-artwork-year-end-20261219",
+      "title": "BigBang Artwork 2026 年终艺术文化庆典",
+      "description": "欣赏青少年艺术展、表彰仪式、中国文化绘本、文化营故事及青少年才艺演出。",
+      "sourceFingerprint": "e3e28ada106550faac2eda11cc4cfba4b55702f4c777ee530cc67e5449acf4b3",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-bayer-snow-queen-20261219",
+      "title": "冰雪女王芭蕾舞剧",
+      "description": "欣赏改编自安徒生童话的亲子芭蕾舞剧，跟随 Gerda 踏上冒险旅途，从冰雪女王手中救出好友 Kai。适合所有年龄。",
+      "sourceFingerprint": "d34d2d1cf652bedb8d191181e5c9770f740abaaa36d0c5f2d7a137d5b31371a1",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-aclibrary-holiday-cookie-20261219",
+      "title": "圣诞饼干装饰",
+      "description": "孩子可以使用现场提供的材料装饰节日饼干。",
+      "sourceFingerprint": "64e308c3aae648a628602709cd2ebfa34b1b167cf1683ab766f193d952eee777",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-svct-white-christmas-20261219",
+      "title": "白色圣诞 — 现场音乐剧",
+      "description": "欧文·柏林的经典节日音乐剧，讲述歌舞搭档与姐妹携手拯救佛蒙特州一家旅馆的故事，伴随经典节日歌曲和现场歌舞。",
+      "sourceFingerprint": "96e7f4fcd8f5f211f120d1f98e98870328e362916f761ee37861e93419c6605a",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-bjwrr-holiday-train-2026",
+      "title": "圣诞灯光小火车与旋转木马",
+      "description": "乘坐装饰着节日彩灯的小火车穿过灯光树丛，体验旋转木马，并可在小吃亭购买热巧克力。现场购票，视天气开放；今年从列车上看不到 Fantasy of Lights 灯展。",
+      "sourceFingerprint": "0d286b78f6604332350cd971132ec0b72fb2b3a78a3ba9f9b8057304fd2ce234",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-ainsley-hollywood-holiday-2026",
+      "title": "好莱坞圣诞主题古宅展",
+      "description": "自由参观装饰一新的 Ainsley House 历史古宅，欣赏以《红鼻子驯鹿鲁道夫》《精灵总动员》《极地特快》等节日电影为灵感的主题布置。",
+      "sourceFingerprint": "baf099385d910402216cd498df0b158f966941022a402be5317b1c6e8ac359a8",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-fairgrounds-christmas-celebration-20261220",
+      "title": "圣诞家庭庆典与玩具赠送",
+      "description": "与圣诞老人和圣诞奶奶见面，品尝热巧克力与墨西哥甜面包，装饰饼干并体验闪粉彩绘。免费入场及停车；领取玩具须事先登记。",
+      "sourceFingerprint": "36f259858ed52ecdf9d6e182ceb6b8490e7d496f0f1d4ed001807735014eb9bd",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-cupertino-band-holiday-concert-20261220",
+      "title": "Cupertino 交响管乐团节日音乐会",
+      "description": "欣赏免费 Christmas 与光明节主题管乐音乐会，适合全年龄，无需提前报名。可自愿捐赠罐头食品，支持 West Valley Community Services。",
+      "sourceFingerprint": "ebf0d20b2021c95dbe0ce4d971bfbfff0c6ee7c60e64a4abb4621b765d616984",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-santana-row-elf-hunt-2026",
+      "title": "圣诞精灵寻宝",
+      "description": "在 Sugarfina 领取或从活动页面打印寻宝护照，在参与活动的店铺寻找隐藏的精灵并收集印章，集齐后可领取免费儿童礼物并参加抽奖。",
+      "sourceFingerprint": "6f2b3632eaec3d73de4254d67faac6c6c9374fc061668e5412a3195d2d94efb8",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-sjprns-holiday-candy-cottages-20261219",
+      "title": "节日糖果小屋制作",
+      "description": "用农场动物形状的糖果及其他甜点装饰预先搭建好的饼干谷仓，拍摄节日照片、品尝热可可。适合 3 岁以上；每位已报名儿童可免费携带一位陪同成人。",
+      "sourceFingerprint": "cfbf019602ef639583f2d799601a48e4c2a5e6c8169a8821e73402b06dee4e56",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    },
+    {
+      "id": "editorial-history-park-heritage-holiday-20261219",
+      "title": "历史公园文化传承节日庆典",
+      "description": "通过手工制作、节日点心、文化表演和圣诞老人见面活动，了解 San José 的多元节日传统。华裔美国人历史博物馆将在节庆期间分享中国冬至文化，并举办儿童手工活动。",
+      "sourceFingerprint": "015cfa5ebe5e94fcca6aed98e5fe27f5228afa13ce39877fb4b50ace40067965",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:40:00Z"
+    }
+  ]
+}

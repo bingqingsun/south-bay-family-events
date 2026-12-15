@@ -272,3 +272,22 @@ const renamedTurkey = mergeEventSupplements([
 assert.equal(renamedTurkey.length, 1);
 assert.equal(renamedTurkey[0].id, 'official-turkey');
 assert(renamedTurkey[0].legacyIds.includes('editorial-turkey'));
+
+
+// Parent/affiliate deduplication must remain occurrence-specific.
+{
+  const parent = {
+    id: 'editorial-parent', title: 'Parent Festival', url: 'https://example.com/festival',
+    dateValue: '2026-12-19T14:00', endDateValue: '2026-12-19T18:00',
+    description: 'Family festival with crafts.', replaceExisting: true, replaceDateTime: true,
+    replaceAliases: [{ title: 'Affiliate Crafts', url: 'https://example.com/crafts', dateValue: '2026-12-19' }]
+  };
+  const child = { id: 'child-existing', title:'Affiliate Crafts', url:'https://example.com/crafts', dateValue:'2026-12-19T14:00', endDateValue:'2026-12-19T16:00' };
+  const other = { ...child, id:'child-other', dateValue:'2026-12-20T14:00', endDateValue:'2026-12-20T16:00' };
+  const now = '2026-12-14T12:00:00';
+  const result = mergeEventSupplements([child, other], [parent], { now });
+  assert.equal(result.length, 2);
+  assert.ok(result.find(event => event.id === parent.id).legacyIds.includes(child.id));
+  assert.ok(result.some(event => event.id === other.id));
+  assert.equal(mergeEventSupplements(result, [parent], { now }).length, 2);
+}

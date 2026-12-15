@@ -2585,12 +2585,42 @@
     "type": "learning",
     "format": "program",
     "sessions": [
-      { "id": "editorial-hiller-starlab-2027-01-10-1100", "dateValue": "2027-01-10T11:00", "endDateValue": "2027-01-10T11:30", "url": "https://www.hiller.org/event/starlab/2027-01-10/" },
-      { "id": "editorial-hiller-starlab-2027-01-10-1300", "dateValue": "2027-01-10T13:00", "endDateValue": "2027-01-10T13:30", "url": "https://www.hiller.org/event/starlab/2027-01-10/" },
-      { "id": "editorial-hiller-starlab-2027-01-30-1100", "dateValue": "2027-01-30T11:00", "endDateValue": "2027-01-30T11:30", "url": "https://www.hiller.org/event/starlab/2027-01-30/" },
-      { "id": "editorial-hiller-starlab-2027-01-30-1300", "dateValue": "2027-01-30T13:00", "endDateValue": "2027-01-30T13:30", "url": "https://www.hiller.org/event/starlab/2027-01-30/" },
-      { "id": "editorial-hiller-starlab-2027-02-27-1100", "dateValue": "2027-02-27T11:00", "endDateValue": "2027-02-27T11:30", "url": "https://www.hiller.org/event/starlab/2027-02-27/" },
-      { "id": "editorial-hiller-starlab-2027-02-27-1300", "dateValue": "2027-02-27T13:00", "endDateValue": "2027-02-27T13:30", "url": "https://www.hiller.org/event/starlab/2027-02-27/" }
+      {
+        "id": "editorial-hiller-starlab-2027-01-10-1100",
+        "dateValue": "2027-01-10T11:00",
+        "endDateValue": "2027-01-10T11:30",
+        "url": "https://www.hiller.org/event/starlab/2027-01-10/"
+      },
+      {
+        "id": "editorial-hiller-starlab-2027-01-10-1300",
+        "dateValue": "2027-01-10T13:00",
+        "endDateValue": "2027-01-10T13:30",
+        "url": "https://www.hiller.org/event/starlab/2027-01-10/"
+      },
+      {
+        "id": "editorial-hiller-starlab-2027-01-30-1100",
+        "dateValue": "2027-01-30T11:00",
+        "endDateValue": "2027-01-30T11:30",
+        "url": "https://www.hiller.org/event/starlab/2027-01-30/"
+      },
+      {
+        "id": "editorial-hiller-starlab-2027-01-30-1300",
+        "dateValue": "2027-01-30T13:00",
+        "endDateValue": "2027-01-30T13:30",
+        "url": "https://www.hiller.org/event/starlab/2027-01-30/"
+      },
+      {
+        "id": "editorial-hiller-starlab-2027-02-27-1100",
+        "dateValue": "2027-02-27T11:00",
+        "endDateValue": "2027-02-27T11:30",
+        "url": "https://www.hiller.org/event/starlab/2027-02-27/"
+      },
+      {
+        "id": "editorial-hiller-starlab-2027-02-27-1300",
+        "dateValue": "2027-02-27T13:00",
+        "endDateValue": "2027-02-27T13:30",
+        "url": "https://www.hiller.org/event/starlab/2027-02-27/"
+      }
     ],
     "replaceExisting": true,
     "replaceDateTime": true,
@@ -2760,14 +2790,38 @@
     "type": "shows",
     "format": "live-show",
     "sessions": [
-      { "id": "editorial-cmt-shrek-2027-02-19-1900", "dateValue": "2027-02-19T19:00" },
-      { "id": "editorial-cmt-shrek-2027-02-20-1900", "dateValue": "2027-02-20T19:00" },
-      { "id": "editorial-cmt-shrek-2027-02-21-1300", "dateValue": "2027-02-21T13:00" },
-      { "id": "editorial-cmt-shrek-2027-02-21-1800", "dateValue": "2027-02-21T18:00" },
-      { "id": "editorial-cmt-shrek-2027-02-26-1900", "dateValue": "2027-02-26T19:00" },
-      { "id": "editorial-cmt-shrek-2027-02-27-1400", "dateValue": "2027-02-27T14:00" },
-      { "id": "editorial-cmt-shrek-2027-02-27-1900", "dateValue": "2027-02-27T19:00" },
-      { "id": "editorial-cmt-shrek-2027-02-28-1300", "dateValue": "2027-02-28T13:00" }
+      {
+        "id": "editorial-cmt-shrek-2027-02-19-1900",
+        "dateValue": "2027-02-19T19:00"
+      },
+      {
+        "id": "editorial-cmt-shrek-2027-02-20-1900",
+        "dateValue": "2027-02-20T19:00"
+      },
+      {
+        "id": "editorial-cmt-shrek-2027-02-21-1300",
+        "dateValue": "2027-02-21T13:00"
+      },
+      {
+        "id": "editorial-cmt-shrek-2027-02-21-1800",
+        "dateValue": "2027-02-21T18:00"
+      },
+      {
+        "id": "editorial-cmt-shrek-2027-02-26-1900",
+        "dateValue": "2027-02-26T19:00"
+      },
+      {
+        "id": "editorial-cmt-shrek-2027-02-27-1400",
+        "dateValue": "2027-02-27T14:00"
+      },
+      {
+        "id": "editorial-cmt-shrek-2027-02-27-1900",
+        "dateValue": "2027-02-27T19:00"
+      },
+      {
+        "id": "editorial-cmt-shrek-2027-02-28-1300",
+        "dateValue": "2027-02-28T13:00"
+      }
     ],
     "verifiedAt": "2026-12-14T17:00:00Z"
   },
@@ -2818,5 +2872,543 @@
     "replaceExisting": true,
     "replaceDateTime": true,
     "verifiedAt": "2026-12-15T00:28:20Z"
+  },
+  {
+    "id": "editorial-ev-baylands-explorations-20261219",
+    "title": "Baylands Explorations",
+    "dateValue": "2026-12-19T10:00",
+    "endDateValue": "2026-12-19T11:30",
+    "description": "Join a guided walk to learn how the plants and animals of Palo Alto Baylands survive salty conditions. Ages 6 and up; children under 14 need an adult. Free with limited space; advance registration is recommended.",
+    "sourceDescriptionRaw": "Join a guided walk to learn how the plants and animals of Palo Alto Baylands survive salty conditions. Ages 6 and up; children under 14 need an adult. Free with limited space; advance registration is recommended.",
+    "place": "Palo Alto Baylands",
+    "address": "2560 Embarcadero Rd, Palo Alto, CA 94303",
+    "city": "Palo Alto",
+    "source": "Environmental Volunteers",
+    "url": "https://www.environmentalvolunteers.org/event/baylands-explorations-dec-19th/",
+    "type": "outdoor",
+    "format": "program",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "ageLabel": "Ages 6+; under 14 accompanied",
+    "ageSource": "https://www.environmentalvolunteers.org/event/baylands-explorations-dec-19th/",
+    "ageMin": 6,
+    "costStatus": "free",
+    "costLabel": "免费",
+    "costSource": "https://www.environmentalvolunteers.org/event/baylands-explorations-dec-19th/",
+    "costEvidence": "These walks are FREE but space is limited.",
+    "registrationStatus": "recommended",
+    "registrationSource": "https://www.environmentalvolunteers.org/event/baylands-explorations-dec-19th/",
+    "registrationEvidence": "Advance registration strongly encouraged.",
+    "image": "https://www.environmentalvolunteers.org/wp-content/uploads/2023/03/IMG_20200924_093430772-edited-2-e1771625624213.jpg",
+    "imageSourceUrl": "https://www.environmentalvolunteers.org/event/baylands-explorations-dec-19th/"
+  },
+  {
+    "id": "editorial-ev-science-saturday-20261219",
+    "title": "Science Saturday at the EcoCenter",
+    "dateValue": "2026-12-19T10:00",
+    "endDateValue": "2026-12-19T13:00",
+    "description": "Explore bird migration and other animals that move through hands-on tabletop activities, interactive touchscreens and the live MarshCam. Drop in any time during the event.",
+    "sourceDescriptionRaw": "Explore bird migration and other animals that move through hands-on tabletop activities, interactive touchscreens and the live MarshCam. Drop in any time during the event.",
+    "place": "EcoCenter",
+    "address": "2560 Embarcadero Rd, Palo Alto, CA 94303",
+    "city": "Palo Alto",
+    "source": "Environmental Volunteers",
+    "url": "https://www.environmentalvolunteers.org/event/science_saturday_dec-19th-2026/",
+    "type": "learning",
+    "format": "program",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "costStatus": "unknown",
+    "costLabel": "费用未注明",
+    "registrationStatus": "walk-in",
+    "registrationSource": "https://www.environmentalvolunteers.org/event/science_saturday_dec-19th-2026/",
+    "registrationEvidence": "Drop by any time.",
+    "image": "https://www.environmentalvolunteers.org/wp-content/uploads/2021/03/hummingbird-banner-e1707957275513.jpeg",
+    "imageSourceUrl": "https://www.environmentalvolunteers.org/event/science_saturday_dec-19th-2026/"
+  },
+  {
+    "id": "editorial-hidden-villa-farm-tour-20261219",
+    "title": "Weekend Farm Tour",
+    "dateValue": "2026-12-19T10:00",
+    "endDateValue": "2026-12-19T11:30",
+    "description": "Meet cows, pigs, chickens, goats and sheep with a guide and learn how farm animals are cared for. Explore the organic garden when included on the tour. Advance registration required.",
+    "sourceDescriptionRaw": "Meet cows, pigs, chickens, goats and sheep with a guide and learn how farm animals are cared for. Explore the organic garden when included on the tour. Advance registration required.",
+    "place": "Hidden Villa",
+    "address": "26870 Moody Rd, Los Altos Hills, CA 94022",
+    "city": "Los Altos Hills",
+    "source": "Hidden Villa",
+    "url": "https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/",
+    "type": "outdoor",
+    "format": "program",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "sessions": [
+      {
+        "id": "editorial-hidden-villa-farm-tour-20261219-1",
+        "dateValue": "2026-12-19T10:00",
+        "endDateValue": "2026-12-19T11:30",
+        "url": "https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/"
+      },
+      {
+        "id": "editorial-hidden-villa-farm-tour-20261219-2",
+        "dateValue": "2026-12-20T10:00",
+        "endDateValue": "2026-12-20T11:30",
+        "url": "https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/"
+      }
+    ],
+    "costStatus": "paid",
+    "costLabel": "$18/人",
+    "costSource": "https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/",
+    "costEvidence": "$18 per person, adults and children.",
+    "registrationStatus": "required",
+    "registrationSource": "https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/",
+    "registrationEvidence": "Registration in advance is required; both December dates displayed Register.",
+    "image": "https://hiddenvilla.arlo.co/content/img/goats.jpg",
+    "imageSourceUrl": "https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/"
+  },
+  {
+    "id": "editorial-bigbang-artwork-year-end-20261219",
+    "title": "BigBang Artwork 2026 Year-End Celebration",
+    "dateValue": "2026-12-19T11:00",
+    "endDateValue": "2026-12-19T13:00",
+    "description": "Celebrate youth creativity with an art exhibition, recognition ceremony, Chinese culture picture books, cultural camp stories and youth performances.",
+    "sourceDescriptionRaw": "Celebrate youth creativity with an art exhibition, recognition ceremony, Chinese culture picture books, cultural camp stories and youth performances. Free admission; RSVP required.",
+    "place": "Cupertino Community Hall",
+    "address": "10350 Torre Ave, Cupertino, CA 95014",
+    "city": "Cupertino",
+    "source": "BigBang Artwork",
+    "url": "https://bigbangartwork.org/2026-year-end-celebration/",
+    "type": "arts",
+    "format": "festival",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "ageLabel": "Family-friendly",
+    "ageSource": "https://bigbangartwork.org/2026-year-end-celebration/",
+    "costStatus": "free",
+    "costLabel": "免费",
+    "costSource": "https://bigbangartwork.org/2026-year-end-celebration/",
+    "costEvidence": "Free admission.",
+    "registrationStatus": "required",
+    "registrationSource": "https://bigbangartwork.org/2026-year-end-celebration/",
+    "registrationEvidence": "RSVP required.",
+    "image": "https://bigbangartwork.org/wp-content/uploads/2026/11/art-for-tibet-english-545x315.jpg",
+    "imageSourceUrl": "https://bigbangartwork.org/2026-year-end-celebration/"
+  },
+  {
+    "id": "editorial-bayer-snow-queen-20261219",
+    "title": "Snow Queen",
+    "dateValue": "2026-12-19T13:00",
+    "endDateValue": "2026-12-19T15:30",
+    "description": "Follow Gerda on her journey to rescue Kai from the Snow Queen in a family ballet inspired by Hans Christian Andersen's fairy tale. Appropriate for all ages.",
+    "sourceDescriptionRaw": "Follow Gerda on her journey to rescue Kai from the Snow Queen in a family ballet inspired by Hans Christian Andersen's fairy tale. Appropriate for all ages.",
+    "place": "Mountain View Center for the Performing Arts",
+    "address": "500 Castro St, Mountain View, CA 94041",
+    "city": "Mountain View",
+    "source": "Bayer Ballet",
+    "url": "https://tickets.mvcpa.com/eventperformances.asp?evt=805",
+    "type": "shows",
+    "format": "live-show",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "sessions": [
+      {
+        "id": "editorial-bayer-snow-queen-20261219-1",
+        "dateValue": "2026-12-19T13:00",
+        "endDateValue": "2026-12-19T15:30",
+        "url": "https://tickets.mvcpa.com/eventperformances.asp?evt=805"
+      },
+      {
+        "id": "editorial-bayer-snow-queen-20261219-2",
+        "dateValue": "2026-12-19T18:00",
+        "endDateValue": "2026-12-19T20:30",
+        "url": "https://tickets.mvcpa.com/eventperformances.asp?evt=805"
+      },
+      {
+        "id": "editorial-bayer-snow-queen-20261219-3",
+        "dateValue": "2026-12-20T13:00",
+        "endDateValue": "2026-12-20T15:30",
+        "url": "https://tickets.mvcpa.com/eventperformances.asp?evt=805"
+      },
+      {
+        "id": "editorial-bayer-snow-queen-20261219-4",
+        "dateValue": "2026-12-20T18:00",
+        "endDateValue": "2026-12-20T20:30",
+        "url": "https://tickets.mvcpa.com/eventperformances.asp?evt=805"
+      }
+    ],
+    "ageLabel": "All ages",
+    "ageSource": "https://tickets.mvcpa.com/eventperformances.asp?evt=805",
+    "ageMin": 0,
+    "costStatus": "paid",
+    "costLabel": "$43–58",
+    "costSource": "https://tickets.mvcpa.com/eventperformances.asp?evt=805",
+    "costEvidence": "Balcony $43, Orchestra $58, includes facility fee.",
+    "registrationStatus": "required",
+    "registrationSource": "https://tickets.mvcpa.com/eventperformances.asp?evt=805",
+    "registrationEvidence": "Reserved seating; tickets required.",
+    "image": "https://tickets.mvcpa.com/uplimage/BB_SQ26_Showare2.jpg",
+    "imageSourceUrl": "https://tickets.mvcpa.com/eventperformances.asp?evt=805",
+    "seasonalTheme": "christmas"
+  },
+  {
+    "id": "editorial-aclibrary-holiday-cookie-20261219",
+    "title": "Holiday Cookie Decorating",
+    "dateValue": "2026-12-19T14:00",
+    "endDateValue": "2026-12-19T15:00",
+    "description": "Children can decorate holiday cookies with the supplies provided.",
+    "sourceDescriptionRaw": "Children decorate holiday cookies with supplies provided. Designed for ages 5 and up; children under 8 need an adult. Free limited-capacity tickets are distributed 15 minutes before the event.",
+    "place": "Fremont Main Library · Fukaya Room A & B",
+    "address": "2400 Stevenson Blvd, Fremont, CA 94538",
+    "city": "Fremont",
+    "source": "Alameda County Library",
+    "url": "https://aclibrary.bibliocommons.com/v2/events/6af667cb899b610033135348",
+    "type": "arts",
+    "format": "program",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "ageLabel": "Ages 5+; under 8 accompanied",
+    "ageSource": "https://aclibrary.bibliocommons.com/v2/events/6af667cb899b610033135348",
+    "ageMin": 5,
+    "costStatus": "free",
+    "costLabel": "免费",
+    "costSource": "https://aclibrary.bibliocommons.com/v2/events/6af667cb899b610033135348",
+    "costEvidence": "Free ticketed event.",
+    "registrationStatus": "walk-in",
+    "registrationSource": "https://aclibrary.bibliocommons.com/v2/events/6af667cb899b610033135348",
+    "registrationEvidence": "Tickets distributed first come first served 15 minutes before start.",
+    "image": "https://aclibrary.bibliocommons.com/events/uploads/images/full/a2d892d12ae3f4d7c1a2f6dfcc59d29f/WinterWonderlandCrafting%281780x445px%29%281%29.png",
+    "imageSourceUrl": "https://aclibrary.bibliocommons.com/v2/events/6af667cb899b610033135348",
+    "seasonalTheme": "christmas"
+  },
+  {
+    "id": "editorial-svct-white-christmas-20261219",
+    "title": "White Christmas – South Valley Civic Theatre",
+    "dateValue": "2026-12-18T20:00",
+    "endDateValue": "2026-12-18T22:30",
+    "description": "Irving Berlin's holiday musical follows a song-and-dance duo and a pair of sisters banding together to save a Vermont inn. Enjoy a stage production filled with classic holiday songs.",
+    "sourceDescriptionRaw": "Irving Berlin's holiday musical follows a song-and-dance duo and a pair of sisters banding together to save a Vermont inn. Enjoy a stage production filled with classic holiday songs.",
+    "place": "Morgan Hill Community Playhouse",
+    "address": "17090 Monterey Rd, Morgan Hill, CA 95037",
+    "city": "Morgan Hill",
+    "source": "South Valley Civic Theatre",
+    "url": "https://www.ticketor.com/svct/Tickets/white-christmas-371533",
+    "type": "shows",
+    "format": "live-show",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "sessions": [
+      {
+        "id": "editorial-svct-white-christmas-20261219-1",
+        "dateValue": "2026-12-18T20:00",
+        "endDateValue": "2026-12-18T22:30",
+        "url": "https://www.ticketor.com/svct/tickets"
+      },
+      {
+        "id": "editorial-svct-white-christmas-20261219-2",
+        "dateValue": "2026-12-19T14:30",
+        "endDateValue": "2026-12-19T17:00",
+        "url": "https://www.ticketor.com/svct/Tickets/white-christmas-371533"
+      },
+      {
+        "id": "editorial-svct-white-christmas-20261219-3",
+        "dateValue": "2026-12-20T14:30",
+        "endDateValue": "2026-12-20T17:00",
+        "url": "https://www.ticketor.com/svct/Tickets/white-christmas-371637"
+      }
+    ],
+    "costStatus": "paid",
+    "costLabel": "成人 $35；18 岁及以下 $25；60+ $32",
+    "costSource": "https://www.ticketor.com/svct/tickets",
+    "costEvidence": "Adult $35, senior 60+ $32, youth 18 and younger $25.",
+    "registrationStatus": "required",
+    "registrationSource": "https://www.ticketor.com/svct/tickets",
+    "registrationEvidence": "Official ticketing page lists reserved performances; check available seats.",
+    "image": "https://www.svct.org/wp-content/uploads/2026_white_blog2.jpg",
+    "imageSourceUrl": "https://www.svct.org/",
+    "seasonalTheme": "christmas"
+  },
+  {
+    "id": "editorial-bjwrr-holiday-train-2026",
+    "title": "Holiday Night Train & Carousel",
+    "dateValue": "2026-12-14T18:00",
+    "endDateValue": "2026-12-27T21:00",
+    "description": "Ride the decorated holiday train through illuminated trees and enjoy the carousel and hot chocolate at the Snack Shack. Tickets sold on site; weather permitting. The Fantasy of Lights display is not visible from the train this year.",
+    "sourceDescriptionRaw": "Ride the decorated holiday train through illuminated trees and enjoy the carousel and hot chocolate at the Snack Shack. Tickets sold on site; weather permitting. The Fantasy of Lights display is not visible from the train this year.",
+    "place": "Billy Jones Wildcat Railroad · Oak Meadow Park",
+    "address": "233 Blossom Hill Rd, Los Gatos, CA 95032",
+    "city": "Los Gatos",
+    "source": "Billy Jones Wildcat Railroad",
+    "url": "https://www.bjwrr.org/holiday-train",
+    "type": "community",
+    "format": "festival",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "sessions": [
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-1",
+        "dateValue": "2026-12-14T18:00",
+        "endDateValue": "2026-12-14T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      },
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-2",
+        "dateValue": "2026-12-15T18:00",
+        "endDateValue": "2026-12-15T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      },
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-3",
+        "dateValue": "2026-12-16T18:00",
+        "endDateValue": "2026-12-16T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      },
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-4",
+        "dateValue": "2026-12-17T18:00",
+        "endDateValue": "2026-12-17T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      },
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-5",
+        "dateValue": "2026-12-18T18:00",
+        "endDateValue": "2026-12-18T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      },
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-6",
+        "dateValue": "2026-12-19T18:00",
+        "endDateValue": "2026-12-19T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      },
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-7",
+        "dateValue": "2026-12-20T18:00",
+        "endDateValue": "2026-12-20T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      },
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-8",
+        "dateValue": "2026-12-21T18:00",
+        "endDateValue": "2026-12-21T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      },
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-9",
+        "dateValue": "2026-12-22T18:00",
+        "endDateValue": "2026-12-22T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      },
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-10",
+        "dateValue": "2026-12-23T18:00",
+        "endDateValue": "2026-12-23T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      },
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-11",
+        "dateValue": "2026-12-26T18:00",
+        "endDateValue": "2026-12-26T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      },
+      {
+        "id": "editorial-bjwrr-holiday-train-2026-12",
+        "dateValue": "2026-12-27T18:00",
+        "endDateValue": "2026-12-27T21:00",
+        "url": "https://www.bjwrr.org/holiday-train"
+      }
+    ],
+    "costStatus": "paid",
+    "costLabel": "小火车 $10；旋转木马 $6；组合 $15；2 岁及以下随付费成人免费",
+    "costSource": "https://www.bjwrr.org/holiday-train",
+    "costEvidence": "Train $10, carousel $6, combo $15; ages 2 and under free with paying adult.",
+    "registrationStatus": "walk-in",
+    "registrationSource": "https://www.bjwrr.org/holiday-train",
+    "registrationEvidence": "Tickets sold on site; entrance and ticket sales close 8:45 PM.",
+    "image": "https://static.wixstatic.com/media/70640b_710223a13af6404888698ec0dd3a3302~mv2.png",
+    "imageSourceUrl": "https://www.bjwrr.org/holiday-train",
+    "seasonalTheme": "christmas",
+    "ageLabel": "Families; ages 2 and under free with paid adult",
+    "ageSource": "https://www.bjwrr.org/holiday-train"
+  },
+  {
+    "id": "editorial-ainsley-hollywood-holiday-2026",
+    "title": "Hollywood Holiday at the Ainsley House",
+    "dateValue": "2026-11-12T11:00",
+    "endDateValue": "2026-12-20T15:00",
+    "description": "Explore decorated rooms in the historic Ainsley House at your own pace. Displays are inspired by Rudolph the Red-Nosed Reindeer, Elf, The Polar Express and other holiday movies.",
+    "sourceDescriptionRaw": "Explore decorated rooms in the historic Ainsley House at your own pace. Displays are inspired by Rudolph the Red-Nosed Reindeer, Elf, The Polar Express and other holiday movies.",
+    "place": "Ainsley House",
+    "address": "300 Grant St, Campbell, CA 95008",
+    "city": "Campbell",
+    "source": "Campbell Museums",
+    "url": "https://www.campbellmuseums.com/event-details/holidays-at-the-ainsley-house-2026-12-17-11-00",
+    "type": "museums",
+    "format": "special-exhibition",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "sessions": [
+      {
+        "id": "editorial-ainsley-hollywood-holiday-2026-1",
+        "dateValue": "2026-12-17T11:00",
+        "endDateValue": "2026-12-17T15:00",
+        "url": "https://www.campbellmuseums.com/event-details/holidays-at-the-ainsley-house-2026-12-17-11-00"
+      },
+      {
+        "id": "editorial-ainsley-hollywood-holiday-2026-2",
+        "dateValue": "2026-12-18T11:00",
+        "endDateValue": "2026-12-18T15:00",
+        "url": "https://www.campbellmuseums.com/event-details/holidays-at-the-ainsley-house-2026-12-17-11-00"
+      },
+      {
+        "id": "editorial-ainsley-hollywood-holiday-2026-3",
+        "dateValue": "2026-12-19T11:00",
+        "endDateValue": "2026-12-19T15:00",
+        "url": "https://www.campbellmuseums.com/event-details/holidays-at-the-ainsley-house-2026-12-17-11-00"
+      },
+      {
+        "id": "editorial-ainsley-hollywood-holiday-2026-4",
+        "dateValue": "2026-12-20T11:00",
+        "endDateValue": "2026-12-20T15:00",
+        "url": "https://www.campbellmuseums.com/event-details/holidays-at-the-ainsley-house-2026-12-17-11-00"
+      }
+    ],
+    "costStatus": "paid",
+    "costLabel": "成人 $12；7–17 岁 $8；65+ $10；会员免费",
+    "costSource": "https://www.campbellmuseums.com/event-details/holidays-at-the-ainsley-house-2026-12-17-11-00",
+    "costEvidence": "Adults $12, youth 7–17 $8, seniors 65+ $10, members free.",
+    "registrationStatus": "unknown",
+    "image": "https://static.wixstatic.com/media/0845a5_4af9c57a6ce440759b71487065012cb7~mv2.jpg",
+    "imageSourceUrl": "https://www.campbellmuseums.com/event-details/holidays-at-the-ainsley-house-2026-12-17-11-00",
+    "seasonalTheme": "christmas"
+  },
+  {
+    "id": "editorial-fairgrounds-christmas-celebration-20261220",
+    "title": "Christmas Celebration & Toy Giveaway",
+    "dateValue": "2026-12-20T13:00",
+    "endDateValue": "2026-12-20T17:00",
+    "description": "Meet Santa and Mrs. Claus, enjoy hot chocolate and pan dulce, decorate cookies and get glitter tattoos. Admission and parking are free; toy recipients must register for a gift.",
+    "sourceDescriptionRaw": "Meet Santa and Mrs. Claus, enjoy hot chocolate and pan dulce, decorate cookies and get glitter tattoos. Admission and parking are free; toy recipients must register for a gift.",
+    "place": "Santa Clara County Fairgrounds · Fiesta Hall",
+    "address": "344 Tully Rd, San Jose, CA 95111",
+    "city": "San Jose",
+    "source": "Santa Clara County Fairgrounds",
+    "url": "https://www.thefairgrounds.org/events/christmas-celebration-toy-giveaway/",
+    "type": "community",
+    "format": "festival",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "costStatus": "free",
+    "costLabel": "免费入场；礼物需登记",
+    "costSource": "https://www.thefairgrounds.org/events/christmas-celebration-toy-giveaway/",
+    "costEvidence": "Free admission and parking; gift registration required.",
+    "registrationStatus": "unknown",
+    "image": "https://www.thefairgrounds.org/storage/bb/bbeb3d424b78bb884811d3f385d5e376e27d670141d2ac22ddfbd9cc126b6da4.webp",
+    "imageSourceUrl": "https://www.thefairgrounds.org/events/christmas-celebration-toy-giveaway/",
+    "seasonalTheme": "christmas"
+  },
+  {
+    "id": "editorial-cupertino-band-holiday-concert-20261220",
+    "title": "Cupertino Symphonic Band Holiday Concert",
+    "dateValue": "2026-12-20T15:00",
+    "endDateValue": "2026-12-20T16:00",
+    "description": "Enjoy Christmas and Hanukkah music at a free, all-ages concert. No advance registration is needed. Optional canned-food donations benefit West Valley Community Services.",
+    "sourceDescriptionRaw": "Enjoy Christmas and Hanukkah music at a free, all-ages concert. No advance registration is needed. Optional canned-food donations benefit West Valley Community Services.",
+    "place": "Quinlan Community Center",
+    "address": "10185 N Stelling Rd, Cupertino, CA 95014",
+    "city": "Cupertino",
+    "source": "Cupertino Symphonic Band",
+    "url": "https://www.eventbrite.com/e/holiday-concert-free-admission-tickets-2004991494533",
+    "type": "shows",
+    "format": "live-show",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "ageLabel": "All ages",
+    "ageSource": "https://www.eventbrite.com/e/holiday-concert-free-admission-tickets-2004991494533",
+    "ageMin": 0,
+    "costStatus": "free",
+    "costLabel": "免费",
+    "costSource": "https://www.eventbrite.com/e/holiday-concert-free-admission-tickets-2004991494533",
+    "costEvidence": "Free admission.",
+    "registrationStatus": "not-required",
+    "registrationSource": "https://www.eventbrite.com/e/holiday-concert-free-admission-tickets-2004991494533",
+    "registrationEvidence": "No advance registration or sign up needed.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198211756%2F3016803917602%2F1%2Foriginal.20261118-020104?crop=focalpoint&fit=crop&w=1880&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.275&s=2810d9ff9d514a76d802fb55d3a0efe9",
+    "imageSourceUrl": "https://www.eventbrite.com/e/holiday-concert-free-admission-tickets-2004991494533",
+    "seasonalTheme": "christmas"
+  },
+  {
+    "id": "editorial-santana-row-elf-hunt-2026",
+    "title": "Elf on the Shelf Scavenger Hunt",
+    "dateValue": "2026-12-01",
+    "endDateValue": "2026-12-23T23:59:59",
+    "description": "Pick up a scavenger-hunt passport at Sugarfina or print it from the event page. Find hidden elves in participating shops, collect stamps and return the completed passport for a free children's gift and a prize drawing.",
+    "sourceDescriptionRaw": "Pick up a scavenger-hunt passport at Sugarfina or print it from the event page. Find hidden elves in participating shops, collect stamps and return the completed passport for a free children's gift and a prize drawing.",
+    "place": "Santana Row · Sugarfina",
+    "address": "378 Santana Row #1005, San Jose, CA 95128",
+    "city": "San Jose",
+    "source": "Santana Row",
+    "url": "https://santanarow.com/event/elf-on-the-shelf-scavenger-hunt/",
+    "type": "play",
+    "format": "festival",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "costStatus": "unknown",
+    "costLabel": "费用未注明",
+    "registrationStatus": "walk-in",
+    "registrationSource": "https://santanarow.com/event/elf-on-the-shelf-scavenger-hunt/",
+    "registrationEvidence": "Pick up or print the passport and visit participating shops.",
+    "image": "https://santanarow.com/wp-content/uploads/2025/11/Web-Image-V2-scaled.jpg",
+    "imageSourceUrl": "https://santanarow.com/event/elf-on-the-shelf-scavenger-hunt/",
+    "seasonalTheme": "christmas"
+  },
+  {
+    "id": "editorial-sjprns-holiday-candy-cottages-20261219",
+    "title": "Holiday Candy Cottages",
+    "dateValue": "2026-12-19",
+    "endDateValue": "2026-12-19T23:59:59",
+    "description": "Decorate a preassembled graham-cracker barn with farm-animal-shaped candies and other treats, take festive photos and enjoy hot cocoa. Ages 3 and up. One accompanying adult per registered child is free.",
+    "sourceDescriptionRaw": "Decorate a preassembled graham-cracker barn with farm-animal-shaped candies and other treats, take festive photos and enjoy hot cocoa. Ages 3 and up. One accompanying adult per registered child is free.",
+    "place": "Emma Prusch Farm Park · Multicultural Center",
+    "address": "647 S King Rd, San Jose, CA 95116",
+    "city": "San Jose",
+    "source": "City of San José Parks, Recreation and Neighborhood Services",
+    "url": "https://www.active.com/san-jose-ca/classes/holiday-candy-cottages-2026-111241565",
+    "type": "arts",
+    "format": "workshop",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "ageLabel": "Ages 3+",
+    "ageSource": "https://www.active.com/san-jose-ca/classes/holiday-candy-cottages-2026-111241565",
+    "ageMin": 3,
+    "costStatus": "paid",
+    "costLabel": "需付费；价格见报名页",
+    "costSource": "https://www.active.com/san-jose-ca/classes/holiday-candy-cottages-2026-111241565",
+    "costEvidence": "See Price At Registration; paid participants receive materials.",
+    "registrationStatus": "required",
+    "registrationSource": "https://www.active.com/san-jose-ca/classes/holiday-candy-cottages-2026-111241565",
+    "registrationEvidence": "Register Now; one adult accompanying each paid child at no additional cost. Exact time and live capacity not confirmed.",
+    "seasonalTheme": "christmas"
+  },
+  {
+    "id": "editorial-history-park-heritage-holiday-20261219",
+    "title": "History Park Heritage Holiday",
+    "dateValue": "2026-12-19T14:00",
+    "endDateValue": "2026-12-19T18:00",
+    "description": "Celebrate San José's diverse holiday traditions with crafts, treats, cultural performances and Santa visits. The Chinese American Historical Museum shares Chinese winter-solstice traditions and children's crafts during the festival.",
+    "sourceDescriptionRaw": "History San José lists History Park Heritage Holiday on December 19 from 2–6 PM and $5–$10 admission. CHCP official participant page says the park-wide celebration includes festive activities, crafts, seasonal treats, and cultural performances; Santa from 2:30–5 PM; CHCP shares Chinese winter solstice traditions and children's crafts from 2–4 PM.",
+    "place": "History Park",
+    "address": "635 Phelan Ave, San Jose, CA 95112",
+    "city": "San Jose",
+    "source": "History San José",
+    "url": "https://historysanjose.org/programs-events/",
+    "type": "community",
+    "format": "festival",
+    "verifiedAt": "2026-12-15T00:40:00Z",
+    "costStatus": "paid",
+    "costLabel": "$5–10",
+    "costSource": "https://historysanjose.org/programs-events/",
+    "costEvidence": "History San José lists $5–$10 admission.",
+    "registrationStatus": "unknown",
+    "image": "https://www.chcp.org/resources/Pictures/Events/2026.12.19_Heritage_Holiday.jpg",
+    "imageSourceUrl": "https://www.chcp.org/event-6918749",
+    "seasonalTheme": "christmas",
+    "replaceExisting": true,
+    "replaceDateTime": true,
+    "replaceAliases": [
+      {
+        "url": "https://www.chcp.org/event-6918749",
+        "title": "CHCP Celebrates Heritage Holiday",
+        "dateValue": "2026-12-19"
+      }
+    ],
+    "ageLabel": "Children and families",
+    "ageSource": "https://www.chcp.org/event-6918749"
   }
 ]
