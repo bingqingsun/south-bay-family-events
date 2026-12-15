@@ -2922,7 +2922,8 @@
     "registrationSource": "https://www.environmentalvolunteers.org/event/science_saturday_dec-19th-2026/",
     "registrationEvidence": "Drop by any time.",
     "image": "https://www.environmentalvolunteers.org/wp-content/uploads/2021/03/hummingbird-banner-e1707957275513.jpeg",
-    "imageSourceUrl": "https://www.environmentalvolunteers.org/event/science_saturday_dec-19th-2026/"
+    "imageSourceUrl": "https://www.environmentalvolunteers.org/event/science_saturday_dec-19th-2026/",
+    "replaceExisting": true
   },
   {
     "id": "editorial-hidden-villa-farm-tour-20261219",
