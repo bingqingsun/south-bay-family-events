@@ -213,6 +213,8 @@ assert.equal(hasUsableSourceContent('Registration required. Parking is available
   'source gate should reject logistics-only content');
 assert.equal(hasPublishableSummary('…', { title: 'Cupertino Fall Bike Fest' }), false,
   'a visual placeholder must never replace an official calendar description');
+assert.equal(hasPublishableSummary("The city's meeting agendas and videos link is currently offline.", { title: 'Community Workshop' }), false,
+  'a site-wide service banner must not become an event description');
 assert.equal(
   selectPublishableOfficialDescription(['…'], value => hasPublishableSummary(value, { title: 'Cupertino Fall Bike Fest' })),
   '',

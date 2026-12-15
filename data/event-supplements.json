@@ -2489,6 +2489,7 @@
   {
     "id": "editorial-cupertino-sweetheart-social-2027",
     "title": "Sweetheart Social",
+    "replaceExisting": true,
     "dateValue": "2027-02-13T17:30",
     "endDateValue": "2027-02-13T19:30",
     "description": "Families can celebrate Valentine’s weekend with treats, games, crafts and other activities at Quinlan Community Center.",
