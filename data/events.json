@@ -47344,7 +47344,17 @@
     "redirectTarget": "https://sjpl.bibliocommons.com/events/6a67cb469943bdf31ea202ff",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "游戏专区",
+        "description": "来展示你的游戏技巧，也可以从基础开始学。",
+        "fingerprint": "b1a6fc907c7b811be72b8b1234da0ce30eecdb2fe003683394df1ccb47b84f98",
+        "translatedAt": "2026-12-15T00:34:09.425Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6a3d7c4a86636e3d0050a03b",
@@ -55251,7 +55261,7 @@
         "title": "San Jose Barracuda vs Eagles 冰球比赛",
         "description": "San Jose Barracuda 在 Tech CU Arena 主场迎战 Eagles。特别活动包括 Jurassic World、Frenzy 的生日庆祝，以及向前 2,000 名球迷赠送 Frenzy 毛绒玩偶。",
         "fingerprint": "46f1cbf520789c315450e366f51b7c35dd161fbd1f57209e93dd1ab555f05a19",
-        "translatedAt": "2026-12-15T00:33:24.528Z",
+        "translatedAt": "2026-12-15T00:34:42.570Z",
         "translationSource": "reviewed-batch",
         "status": "approved"
       }
@@ -61405,8 +61415,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "2339797c2f5a70b3de02cf74a705571da19d475e7ab1eab2f68fb570f17286ad"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "2339797c2f5a70b3de02cf74a705571da19d475e7ab1eab2f68fb570f17286ad",
+    "translations": {
+      "zh": {
+        "title": "亲子欢乐夜：自制图书",
+        "description": "有 5–14 岁学龄儿童的家庭可一起做美术手工，或参加动手 STEM 活动。",
+        "fingerprint": "2339797c2f5a70b3de02cf74a705571da19d475e7ab1eab2f68fb570f17286ad",
+        "translatedAt": "2026-12-15T00:34:09.425Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-a2bd26f095f2a424",
@@ -63384,8 +63404,18 @@
     "redirectTarget": "https://paloalto.bibliocommons.com/events/6a3313053e640a440019dd7f",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "3aafb6be032aeaf2dc0cf4a1737861622924af3325d535d341dac41f8ea831d8"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "3aafb6be032aeaf2dc0cf4a1737861622924af3325d535d341dac41f8ea831d8",
+    "translations": {
+      "zh": {
+        "title": "亲子故事时间",
+        "description": "一起来唱歌、念童谣、听故事。",
+        "fingerprint": "3aafb6be032aeaf2dc0cf4a1737861622924af3325d535d341dac41f8ea831d8",
+        "translatedAt": "2026-12-15T00:34:09.425Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "thetech-223044ed7d1ff388",
