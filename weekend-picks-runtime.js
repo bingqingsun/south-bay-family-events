@@ -166,7 +166,89 @@
     };
   }
 
+
+  // The script tag is an offline fallback only. A cached HTML document may
+  // reference last week's (or an earlier same-week) editorial snapshot.
+  function parseEditionScript(source) {
+    const match = /^\s*window\.SBFF_WEEKEND_PICKS\s*=\s*([\s\S]+?)\s*;?\s*$/.exec(String(source || ''));
+    if (!match) throw new Error('Invalid Weekend Picks script envelope');
+    const edition = JSON.parse(match[1]);
+    if (!edition || !/^\d{4}-\d{2}-\d{2}$/.test(edition.weekendStart || '')
+      || !/^\d{4}-\d{2}-\d{2}$/.test(edition.weekendEnd || '')
+      || edition.weekendStart > edition.weekendEnd
+      || !['published', 'ended', 'draft'].includes(edition.status)
+      || !Number.isFinite(Date.parse(edition.updatedAt))
+      || !Array.isArray(edition.picks)
+      || edition.picks.some(pick => !pick?.eventRef?.id || !pick.eventRef.title))
+      throw new Error('Invalid Weekend Picks edition');
+    const ids = edition.picks.map(pick => pick.eventRef.id);
+    if (new Set(ids).size !== ids.length) throw new Error('Duplicate Weekend Picks');
+    return edition;
+  }
+
+  function syncHomepageCollection(edition = config()) {
+    const collections = window.SBFF_COLLECTIONS;
+    if (!edition || !Array.isArray(collections)) return false;
+    const dayEn = date => new Intl.DateTimeFormat('en-US', { timeZone:'UTC', month:'short', day:'numeric' })
+      .format(new Date(date + 'T12:00:00Z'));
+    const dayZh = date => {
+      const value = new Date(date + 'T12:00:00Z');
+      return (value.getUTCMonth() + 1) + '月' + value.getUTCDate() + '日';
+    };
+    const en = dayEn(edition.weekendStart) + '–' + dayEn(edition.weekendEnd);
+    const zh = dayZh(edition.weekendStart) + '周五–' + dayZh(edition.weekendEnd) + '周日';
+    const count = edition.picks.length;
+    let changed = false;
+    const next = collections.map(collection => {
+      if (collection.slug !== 'weekend-picks') return collection;
+      const nextCollection = {
+        ...collection,
+        published: edition.status === 'published',
+        publishAt: edition.publishedAt || collection.publishAt,
+        year: Number(edition.weekendStart.slice(0,4)),
+        homeDescription: count + ' curated South Bay family activities · ' + en,
+        homeTags: ["Editor's picks", en, 'South Bay'],
+        landingDescription: count + ' South Bay family activities for ' + en + ', with official event links.',
+        selectedEventRefs: edition.picks.map(({eventRef:{id,title,url}}) => ({id,title,url})),
+        translations: {
+          ...collection.translations,
+          zh: {
+            ...collection.translations?.zh,
+            homeDescription: '南湾本周末 ' + count + ' 个亲子活动 · ' + zh,
+            homeTags: ['编辑精选', zh, '南湾'],
+            landingDescription: '精选 ' + zh + ' 南湾亲子活动，详情以主办方官方页面为准。'
+          }
+        }
+      };
+      if (JSON.stringify(collection) === JSON.stringify(nextCollection)) return collection;
+      changed = true;
+      return Object.freeze(nextCollection);
+    });
+    if (changed) window.SBFF_COLLECTIONS = Object.freeze(next);
+    return changed;
+  }
+
+  async function refreshEdition(assetBase, { fetcher = window.fetch.bind(window), timestamp = Date.now() } = {}) {
+    const url = new URL(String(assetBase).replace(/\/$/, '') + '/data/weekend-picks.js', window.location.href);
+    url.searchParams.set('_sbff_refresh', String(timestamp));
+    const response = await fetcher(url.href, { cache:'no-store' });
+    if (!response.ok) throw new Error('Unable to load Weekend Picks: ' + response.status);
+    const edition = parseEditionScript(await response.text());
+    const current = config();
+    // Do not accept an older intermediary response, including when an edition
+    // has already been retired. A later update in the same week is valid.
+    const older = Number.isFinite(Date.parse(current?.updatedAt))
+      && Date.parse(edition.updatedAt) < Date.parse(current.updatedAt);
+    const changed = !older && JSON.stringify(current) !== JSON.stringify(edition);
+    if (changed) window.SBFF_WEEKEND_PICKS = edition;
+    const collectionChanged = syncHomepageCollection();
+    return changed || collectionChanged;
+  }
+
   window.SBFFWeekendPicksRuntime = Object.freeze({
+    parseEditionScript,
+    syncHomepageCollection,
+    refreshEdition,
     normalizeUrl,
     normalizeTitle,
     urlsMatch,

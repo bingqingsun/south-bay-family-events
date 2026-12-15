@@ -415,7 +415,10 @@
     const localizedConfig = isZh ? { ...config, ...(config.translations?.zh || {}) } : config;
     const card = document.createElement('a');
     card.className = 'collection-home-card collection-home-card-featured';
-    card.href = isZh ? `collections/${config.slug}/` : config.landingPath;
+    const edition = window.SBFF_WEEKEND_PICKS;
+    card.href = config.slug === 'weekend-picks'
+      ? `weekend-picks/?v=${encodeURIComponent(edition?.updatedAt || edition?.id || '')}`
+      : (isZh ? `collections/${config.slug}/` : config.landingPath);
     card.dataset.collectionSlug = config.slug;
     card.style.setProperty('--collection-cover', `url("${config.coverImage}")`);
 
@@ -609,6 +612,7 @@
     renderCollectionHome();
     renderCollectionLanding();
   });
+  window.addEventListener('sbff:weekend-picks-ready', renderCollectionHome);
   window.addEventListener('sbff:events-ready', () => {
     renderCollectionHome();
     renderCollectionLanding();
