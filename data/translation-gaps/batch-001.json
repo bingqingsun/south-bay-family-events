@@ -1,7 +1,7 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-15T00:55:57.765Z",
+  "generatedAt": "2026-12-15T00:59:26.102Z",
   "generatedForDate": "2026-12-14",
   "batch": 1,
   "totalBatches": 1,
@@ -18,19 +18,6 @@
       "sourceFingerprint": "d0b248894cb216675adc1f5219ac8e0fa02fe0a071a2a88e86ad3813ffbe2330",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
-    },
-    {
-      "id": "venue-85d327053362bc72",
-      "dateValue": "2026-12-19T10:00:00",
-      "endDateValue": "2026-12-19T13:00:00",
-      "title": "Science Saturday at the EcoCenter",
-      "description": "Come explore these - and other - questions about Animal Migrations.",
-      "source": "Environmental Volunteers",
-      "sourceUrl": "https://www.environmentalvolunteers.org/event/science_saturday_dec-19th-2026/",
-      "status": "stale",
-      "sourceFingerprint": "1c1b1a48c02fff08cd69b35ce19b222606ce3671e94e445816a36823409114fa",
-      "priorTitleZh": "EcoCenter 科学星期六：动物迁徙",
-      "priorDescriptionZh": "通过桌面动手实验、互动触摸屏和湿地实时摄像头了解候鸟及其他动物的迁徙。活动期间可随时到场。"
     },
     {
       "id": "series-0310407723eceb47",
@@ -124,6 +111,58 @@
       "priorDescriptionZh": "欢迎 13 岁及以上参加，每月第 3 个周日体验不同的手工或艺术项目。"
     },
     {
+      "id": "rss-6afc84ef4896360041d208ee",
+      "dateValue": "2027-01-19T19:00",
+      "endDateValue": "2027-01-19T20:00",
+      "title": "Poetry Workshop",
+      "description": "Join us for a fun, interactive workshop on using and choosing language when writing poetry.nbsp; nbsp;All levels of writing experience welcome.nbsp; Bring writing materials.nbsp;nbsp;Led by poet Hilary King.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6afc84ef4896360041d208ee",
+      "status": "stale",
+      "sourceFingerprint": "4d8393318a7dad48b03cd4f0be24bfaf443b843aae49340690993bf6c222dd82",
+      "priorTitleZh": "诗歌写作工作坊",
+      "priorDescriptionZh": "通过有趣的互动活动，学习写诗时如何选择和运用语言。"
+    },
+    {
+      "id": "series-32a14599d6424927",
+      "dateValue": "2027-01-20T15:30",
+      "endDateValue": "2027-01-20T16:30",
+      "title": "Button Making Pop-up for Teens!",
+      "description": "Drop by after school for button making in the Teen Zone!",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6aee37c330b4d5b2f42c0da6",
+      "status": "stale",
+      "sourceFingerprint": "fe99d843dbc9f67caf75f6a53c335d5c5cc5ce7fbd7d0d11e136952056f59fb9",
+      "priorTitleZh": "青少年徽章制作快闪活动",
+      "priorDescriptionZh": "使用旧漫画和连环画制作独特设计，或从头创作自己的图案。"
+    },
+    {
+      "id": "rss-6b1c7a2516b9173d3a5ab08d",
+      "dateValue": "2027-01-20T15:30",
+      "endDateValue": "2027-01-20T16:30",
+      "title": "Kids Art Club: Stain Painting",
+      "description": "Join us for a fun afternoon of creativity with the Kids Art Club.\\nWinter/Spring series:\\nJan 20 - Stain Painting inspired by Richard Diebenkorn\\nFeb 17 - Layered Landscapes inspired by Grafton Tyler Brown\\nMar 17 - Expressive Geometric Drawingnbsp;inspired by Lyubov Popova\\nApr 14 - Scratch Art inspired by Don Freeman, Beth Krommes, and Claudia McGeheeMay 19 - Wire Sculptures inspired by Ruth Asawa\\nThis is a drop-in program for children ages 5 - 14 and their adults.\\n",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b1c7a2516b9173d3a5ab08d",
+      "status": "stale",
+      "sourceFingerprint": "0a01b1cb69beb5c6192951621693526257cb09f9c171cac69bef757521bba4f7",
+      "priorTitleZh": "儿童艺术俱乐部：染色绘画",
+      "priorDescriptionZh": "冬春系列：一月 20 日，受 Richard Diebenkorn 启发的染色绘画。二月 17 日，受 Grafton Tyler Brown 启发的层叠风景。三月 17 日，受 Lyubov Popova 启发的表现性几何绘画。四月 14 日，受 Don Freeman、Beth Krommes 和 Claudia McGehee 启发的刮画。五月 19 日，受 Ruth Asawa 启发的金属丝雕塑。欢迎 5–14 岁儿童及陪同成人直接到场。"
+    },
+    {
+      "id": "rss-6b0218d8d164f314d93d590f",
+      "dateValue": "2027-01-21T15:30",
+      "endDateValue": "2027-01-21T16:30",
+      "title": "Family Craft: Snow Dough People",
+      "description": "All materials will be provided.Family Craft events are designed for children and their adult companions to enjoy together.",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b0218d8d164f314d93d590f",
+      "status": "stale",
+      "sourceFingerprint": "66e677eab2792aa35afddd9d0d827ad665b95683b1f967487e4c2193b4d21ae7",
+      "priorTitleZh": "家庭手工：雪面团小人",
+      "priorDescriptionZh": "孩子和陪同成人一起参加的家庭手工活动，制作雪面团小人。"
+    },
+    {
       "id": "venue-aabaeb7bb0d58cd1",
       "dateValue": "2027-01-22T09:00:00",
       "endDateValue": "2027-01-24T17:00:00",
@@ -135,6 +174,110 @@
       "sourceFingerprint": "3594d8fbbd28d9862ad7b7c283ce85c29b573a2f7b33953927d7a4c3b9a3aee7",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-44855dcb96393a58",
+      "dateValue": "2027-01-23T14:30",
+      "endDateValue": "2027-01-23T17:30",
+      "title": "Dungeons & Dragons Teen Club",
+      "description": "If you would like to be notified when we have an opening, or for any other DD events we may have, please contact Teen Librarian, Hannah Clement, at hannah.clement@lib.sccgov.org.\\nThe Dungeons Dragons Teen Club will be meeting today.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b1339987716d90049f25a33",
+      "status": "stale",
+      "sourceFingerprint": "7a4217e8eb1e0cc02703ba372935182bed6b6f3438cc403a443fb9826b7f4bcd",
+      "priorTitleZh": "青少年《龙与地下城》俱乐部",
+      "priorDescriptionZh": "加入俱乐部须参加 一月 9 日（周六）的第 0 场活动，并承诺在 2027 年春季学期全程参加。"
+    },
+    {
+      "id": "rss-6afcebd404009d0033893d4b",
+      "dateValue": "2027-01-24T15:00",
+      "endDateValue": "2027-01-24T16:00",
+      "title": "TLAB presents: The Brave Fuzzy Author Talk",
+      "description": "Members of Pen Pipette, a nonprofit publisher for children's books run entirely by high school students, will dive into the inspirations behind the book, explore how art and science collide, and dive into a fun, hands-on workshop where you can experiment with your own creative ideas.",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6afcebd404009d0033893d4b",
+      "status": "stale",
+      "sourceFingerprint": "6ae00fa18715fe6179673a534341adcf3357e5b77d249be6360b7a671309d3b4",
+      "priorTitleZh": "TLAB：《勇敢的毛茸茸》作者分享",
+      "priorDescriptionZh": "由高中生运营的儿童图书非营利出版社 Pen & Pipette 分享创作灵感，探讨艺术与科学如何结合，并带领大家动手实践创意。"
+    },
+    {
+      "id": "series-d088dd0843ee48fa",
+      "dateValue": "2027-01-25T10:30",
+      "endDateValue": "2027-01-25T11:30",
+      "title": "Playdough Playtime for Ages 2-5",
+      "description": "Squish, squash, roll, cut, stamp, shape, and more with playdough!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0f504d12cb57004509d03a",
+      "status": "stale",
+      "sourceFingerprint": "b6e030fcaf83c8cd7180618b5b24f769a2f0f4c86b07a6024ab11e577ee1092a",
+      "priorTitleZh": "彩泥游戏时间（2–5 岁）",
+      "priorDescriptionZh": "幼儿在轻松的彩泥游戏中发挥想象力，同时锻炼手部和手指的肌肉。"
+    },
+    {
+      "id": "series-60afaf0a968f82da",
+      "dateValue": "2027-01-25T15:00",
+      "endDateValue": "2027-01-25T15:30",
+      "title": "Bookcaterpillars Book Club for Grades K-1",
+      "description": "If you can attend, stop by the Children's Reference Desk to register and pick up your copy of the book.Registration and book pick up begins on the 1st of each month.We will read the book together during book club, but feel free to read it ahead of time if you'd like.Crafts and snacks will be provided.\\nMany thanks to the Friends of the Gilroy Library for making this program possible.\\n¡Bienvenidos al Club de Lectura Bookcaterpillars para niños de Kinder a 1.º grado!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6a760e36e30fe4845967b5ea",
+      "status": "stale",
+      "sourceFingerprint": "97f5acc51bda5ae9230180e2a63d9405231c3e61e7340782534e488fc464ec98",
+      "priorTitleZh": "Bookcaterpillars 读书会（K–1 年级）",
+      "priorDescriptionZh": "读书会上会一起读这本书，也可以自己提前读。"
+    },
+    {
+      "id": "series-b3b8d4af2971484a",
+      "dateValue": "2027-01-25T16:00",
+      "endDateValue": "2027-01-25T17:00",
+      "title": "Bookworms Book Club for Grades 2-3",
+      "description": "If you can attend, stop by the Children's Reference Desk to register and pick up your copy of the book.Registration and book pick up begins on the 1st of each month.We will read the book together during book club, but feel free to read it ahead of time if you'd like.Crafts and snacks will be provided.\\nMany thanks to the Friends of the Gilroy Library for making this program possible.\\n¡Bienvenidos al Club de Lectura Bookcaterpillars para niños denbsp;los grados 2.º y 3.º!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6a7fb7c9d4b10d00300695c3",
+      "status": "stale",
+      "sourceFingerprint": "c06d6bc28b5e4da9c9ea417d6c83b4db173f832da60d9a77286741c48e4801be",
+      "priorTitleZh": "Bookworms 读书会（2–3 年级）",
+      "priorDescriptionZh": "读书会上会一起读这本书，也可以自己提前读。"
+    },
+    {
+      "id": "rss-6ae39b539dbc2b002c91f864",
+      "dateValue": "2027-01-27T15:30",
+      "endDateValue": "2027-01-27T16:30",
+      "title": "Growing Readers: Early Learning at Home / Aprendizaje temprano en casa",
+      "description": "A free workshop presented by Santa Clara County Office of Education and The Reading Program of Santa Clara County Library District.nbsp;\\nThis workshop will provide practical and fun tips for parents and caregivers to support their child’s early learning skills.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6ae39b539dbc2b002c91f864",
+      "status": "stale",
+      "sourceFingerprint": "1f31f0bcc1179b2ab4eac59a23b8ea895a14c8c12d53b27198f1e61c1ca43214",
+      "priorTitleZh": "培养小读者：在家开展早期学习",
+      "priorDescriptionZh": "由 Santa Clara County Office of Education 和 Santa Clara County Library District 的 Reading Program 提供的免费工作坊。"
+    },
+    {
+      "id": "rss-6b15a7a945a1e71d79590076",
+      "dateValue": "2027-01-27T16:00",
+      "endDateValue": "2027-01-27T17:00",
+      "title": "Story Explorers: TK-1st Grade Book Club",
+      "description": "Attendees are not expected to read the book ahead of time.nbsp;We'll read together, havenbsp;a short discussion of each book, move to music, and end with a fun craft!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b15a7a945a1e71d79590076",
+      "status": "stale",
+      "sourceFingerprint": "8b0e18566fd5619775c26a0cd37ea982abae0920b8fc3d19e4aa60d80bf56a3d",
+      "priorTitleZh": "故事探索者：TK–1 年级读书会",
+      "priorDescriptionZh": "一起读书，简短讨论每本书，跟着音乐活动，最后做一个有趣的手工。"
+    },
+    {
+      "id": "rss-6afcf53fe2267c00335d2570",
+      "dateValue": "2027-01-30T10:30",
+      "endDateValue": "2027-01-30T11:30",
+      "title": "Mindful Movement: Yoga for Kids",
+      "description": "Online registration is required.nbsp;Please only reserve spots for the children participating (not adults).nbsp;Please bring a yoga mat or towel to use during the program.Let's Play and Learn!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6afcf53fe2267c00335d2570",
+      "status": "stale",
+      "sourceFingerprint": "bea457356c9c77c5f295a7e40acf354106df29bc14e50d3c5f3b3419109f19c5",
+      "priorTitleZh": "儿童正念瑜伽与律动",
+      "priorDescriptionZh": "孩子通过正念活动、伸展和呼吸，体验身心健康的乐趣。"
     }
   ]
 }
