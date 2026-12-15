@@ -197,7 +197,7 @@
     host.replaceChildren();
     const link = document.createElement('a');
     link.className = 'weekend-picks-entry-card';
-    link.href = isZh ? 'zh/weekend-picks/' : 'weekend-picks/';
+    link.href = `${assetBase}/${isZh ? 'zh/' : ''}weekend-picks/?v=${encodeURIComponent(vm.updatedAt || vm.editionId)}`;
     const copy = document.createElement('div');
     copy.className = 'weekend-picks-entry-copy';
     copy.innerHTML = isZh
@@ -280,17 +280,65 @@
     track('weekend_picks_view', { edition_id:vm.editionId, pick_count:vm.pickCount, weekend_start:vm.weekendStart, weekend_end:vm.weekendEnd });
   }
 
+  const RESUME_THROTTLE_MS = 60 * 1000;
+  const REFRESH_INTERVAL_MS = 60 * 60 * 1000;
+  let lastEditionFetchAt = 0;
+  let editionRequest = null;
+  let landingEvents = null;
+  let landingRequest = null;
+
+  function refreshEdition() {
+    if (editionRequest) return editionRequest;
+    lastEditionFetchAt = Date.now();
+    editionRequest = runtime.refreshEdition(assetBase, { timestamp:lastEditionFetchAt }).catch(error => {
+      console.warn('Weekend Picks edition refresh failed; keeping the existing edition.', error);
+      return runtime.syncHomepageCollection();
+    }).then(changed => {
+      if (changed) window.dispatchEvent(new CustomEvent('sbff:weekend-picks-ready'));
+      return changed;
+    }).finally(() => { editionRequest = null; });
+    return editionRequest;
+  }
+
   function loadLandingFeed() {
-    fetch(`${assetBase}/data/events.json`, { cache: 'no-store' }).then(response => {
+    if (landingRequest) return landingRequest;
+    const url = new URL(`${assetBase}/data/events.json`, window.location.href);
+    url.searchParams.set('_sbff_refresh', String(Date.now()));
+    landingRequest = fetch(url.href, { cache:'no-store' }).then(response => {
       if (!response.ok) throw new Error(`Unable to load events.json: ${response.status}`);
       return response.json();
-    }).then(events => renderLanding(events)).catch(error => {
+    }).then(events => {
+      if (!Array.isArray(events)) throw new Error('events.json must contain an array');
+      landingEvents = events;
+      return events;
+    }).catch(error => {
       console.error('Weekend Picks event feed failed to load.', error);
-      renderLanding([]);
+      return landingEvents || [];
+    }).finally(() => { landingRequest = null; });
+    return landingRequest;
+  }
+
+  function refreshReturnedTab() {
+    if (document.hidden || Date.now() - lastEditionFetchAt < RESUME_THROTTLE_MS) return;
+    void refreshEdition().then(changed => {
+      if (!changed) return;
+      if (isLanding) void loadLandingFeed().then(renderLanding);
+      else renderHomepage(window.SOUTH_BAY_EVENTS || []);
     });
   }
 
-  if (isLanding) loadLandingFeed();
-  else if (Array.isArray(window.SOUTH_BAY_EVENTS) && window.SOUTH_BAY_EVENTS.length) renderHomepage(window.SOUTH_BAY_EVENTS);
-  else window.addEventListener('sbff:events-ready', () => renderHomepage(window.SOUTH_BAY_EVENTS || []), { once:true });
+  if (isLanding) {
+    // Resolve the latest edition and event feed together, before rendering.
+    // Never briefly display an older set just because the HTML was cached.
+    void Promise.all([refreshEdition(), loadLandingFeed()]).then(([,events]) => renderLanding(events));
+  } else {
+    if (Array.isArray(window.SOUTH_BAY_EVENTS) && window.SOUTH_BAY_EVENTS.length) renderHomepage(window.SOUTH_BAY_EVENTS);
+    window.addEventListener('sbff:events-ready', () => renderHomepage(window.SOUTH_BAY_EVENTS || []));
+    void refreshEdition().then(changed => {
+      if (changed) renderHomepage(window.SOUTH_BAY_EVENTS || []);
+    });
+  }
+  document.addEventListener('visibilitychange', refreshReturnedTab);
+  window.addEventListener('pageshow', event => { if (event.persisted) refreshReturnedTab(); });
+  window.setInterval(refreshReturnedTab, REFRESH_INTERVAL_MS);
 })();

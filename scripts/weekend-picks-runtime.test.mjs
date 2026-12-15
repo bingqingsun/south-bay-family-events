@@ -128,3 +128,29 @@ if (config.status !== 'published') {
 }
 
 console.log(`weekend-picks-runtime tests passed: state=${model.state}, resolved=${model.resolvedPicks.length}/${config.picks.length}`);
+
+// Reproduce a mobile browser retaining an earlier same-week edition. The
+// active page must bypass the cache and synchronize homepage + landing data.
+const latest = JSON.parse(JSON.stringify(config));
+const stale = { ...latest, updatedAt:'2026-12-13T00:00:00Z', picks:latest.picks.slice(0, 2) };
+context.window.SBFF_WEEKEND_PICKS = stale;
+runtime.syncHomepageCollection(stale);
+context.window.location = { href:'https://southbayfamilyfinds.com/zh/weekend-picks/' };
+const requests = [];
+const fetchFresh = async (url, options) => {
+  requests.push({url,options});
+  return {ok:true,text:async () => 'window.SBFF_WEEKEND_PICKS = ' + JSON.stringify(latest) + ';\n'};
+};
+assert.equal(await runtime.refreshEdition('../..',{fetcher:fetchFresh,timestamp:12345}),true);
+assert.equal(requests[0].url,'https://southbayfamilyfinds.com/data/weekend-picks.js?_sbff_refresh=12345');
+assert.equal(requests[0].options.cache,'no-store');
+assert.equal(context.window.SBFF_WEEKEND_PICKS.picks.length,latest.picks.length);
+assert.deepEqual(Array.from(context.window.SBFF_COLLECTIONS.find(c=>c.slug==='weekend-picks').selectedEventRefs, ref=>ref.id),latest.picks.map(p=>p.eventRef.id));
+assert.equal(await runtime.refreshEdition('../..',{fetcher:fetchFresh,timestamp:12346}),false,'Unchanged editions must not trigger a rerender');
+const oldResponse = async () => ({ok:true,text:async ()=>'window.SBFF_WEEKEND_PICKS = '+JSON.stringify(stale)+';'});
+assert.equal(await runtime.refreshEdition('../..',{fetcher:oldResponse,timestamp:12347}),false,'Reject older intermediary response');
+assert.equal(context.window.SBFF_WEEKEND_PICKS.updatedAt,latest.updatedAt);
+await assert.rejects(()=>runtime.refreshEdition('../..',{fetcher:async()=>({ok:true,text:async()=>'<html>error</html>'}),timestamp:12348}),/Invalid Weekend Picks/);
+assert.equal(context.window.SBFF_WEEKEND_PICKS.picks.length,latest.picks.length,'Preserve last known good data on invalid response');
+assert.throws(()=>runtime.parseEditionScript('window.SBFF_WEEKEND_PICKS = '+JSON.stringify({...latest,picks:[latest.picks[0],latest.picks[0]]})+';'),/Duplicate Weekend Picks/);
+console.log('Weekend Picks cache refresh and same-week consistency tests passed');
