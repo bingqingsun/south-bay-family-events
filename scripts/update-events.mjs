@@ -2972,7 +2972,7 @@ function cupertinoDetailEnrichment(event, html, source) {
   if (officialVenue) place = officialVenue;
   else place = cleanCupertinoVenueCandidate(place, detailTitle);
 
-  const description = officialDetailDescription(html, schema, detailTitle) || event.description;
+  const detailDescription = officialDetailDescription(html, schema, detailTitle);
   const image = event.image || htmlAttribute(html, /<meta\s+property=["']og:image["']\s+content=["']([^"']+)/i);
   const pricing = costInfo('', detailText);
   const costFields = pricing.costStatus !== 'unknown' ? {
@@ -2992,7 +2992,7 @@ function cupertinoDetailEnrichment(event, html, source) {
     title: detailTitle || event.title,
     dateValue: dateValue || event.dateValue,
     endDateValue: endDateValue || event.endDateValue,
-    description,
+    ...(detailDescription ? { description: detailDescription, sourceDescriptionRaw: detailDescription } : {}),
     image,
     place: place || event.place,
     address: address || event.address,
