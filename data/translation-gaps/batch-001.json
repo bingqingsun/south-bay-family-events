@@ -1,7 +1,7 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-14T16:47:18.363Z",
+  "generatedAt": "2026-12-15T00:26:26.304Z",
   "generatedForDate": "2026-12-14",
   "batch": 1,
   "totalBatches": 1,
@@ -21,14 +21,14 @@
     },
     {
       "id": "series-60845ad2da8df525",
-      "dateValue": "2026-12-14T13:00",
-      "endDateValue": "2026-12-14T16:20:00",
+      "dateValue": "2026-12-14T19:30",
+      "endDateValue": "2026-12-14T22:50:00",
       "title": "SPIDER-MAN: BRAND NEW BRAND NEW DAY",
-      "description": "PG13-rated movie screening at CineLux Plaza.",
+      "description": "PG13-rated movie screening at CineLux Morgan Hill.",
       "source": "Official cinema listings",
-      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115334000046",
+      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-tennant-station/tickets/278166000371",
       "status": "stale",
-      "sourceFingerprint": "b6c44643f8dbe3fa129c61a8046d2932b2ae1b2e721842f0fa8656259f24205b",
+      "sourceFingerprint": "d27744c227c40181def3e26d9247c7c8020d3cab22e9f8d1ef52a9c706cb8671",
       "priorTitleZh": "《蜘蛛侠：崭新崭新的一天》",
       "priorDescriptionZh": "在 CineLux Almaden 放映，影片分级为 PG13。"
     },
@@ -59,6 +59,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "chcp-1bae7dd0db1ff914",
+      "dateValue": "2026-12-19T14:00",
+      "endDateValue": "2026-12-19T16:00:00",
+      "title": "CHCP Celebrates Heritage Holiday",
+      "description": "The Chinese American Historical Museum (CAHM) is housed in the Ng Shing Gung building, which is part of History Park, located in Kelley Park, San Jose.",
+      "source": "Chinese Historical & Cultural Project",
+      "sourceUrl": "https://www.chcp.org/event-6918749",
+      "status": "missing",
+      "sourceFingerprint": "a9118f8eb5b6e9d0bd3e311221b8d801c4857b9d486d38071caf22a9599f15f3",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-693c7e827ed7c62f00aa31b5",
       "dateValue": "2026-12-19T15:00",
       "endDateValue": "2026-12-19T16:30",
@@ -72,6 +85,19 @@
       "priorDescriptionZh": "每次用不同的材料自由创作。提供全部材料，免费。"
     },
     {
+      "id": "rss-6b202811a2cc91003a5663ad",
+      "dateValue": "2026-12-20",
+      "endDateValue": "2026-12-20T23:59:59",
+      "title": "Olaf On the Shelf - Phonics and Facts",
+      "description": "He's got a letter to share with you and a fun fact.nbsp;\\nClaim a sticker at the Information Desk if you share what letter Olaf shared that day.\\nWe may have storytime break, but you can still build your phonics skills and knowledgenbsp;with Olaf.nbsp;\\nThis program is for all ages; younger children may need the assistance of friends and family.\\nFree.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b202811a2cc91003a5663ad",
+      "status": "missing",
+      "sourceFingerprint": "8f5c872209241331078546dd28ddfaeac84eff94f0ba99d6c8ed125368fad234",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6a5abf13f4e5db3d00c28665",
       "dateValue": "2026-12-20T16:00",
       "endDateValue": "2026-12-20T16:30",
@@ -81,19 +107,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a5abf13f4e5db3d00c28665",
       "status": "missing",
       "sourceFingerprint": "98d99ad3deb48435d1c7d474fb107ac84c094d587eb5424f30a9c82a26587c80",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "cupertino-ac575f1195fbfdb8",
-      "dateValue": "2026-12-26T11:00:00",
-      "endDateValue": "2026-12-26T15:00:00",
-      "title": "Baer Blacksmith Shop Demonstrations",
-      "description": "The City of Cupertino's meeting agendas and videos link is currently offline.",
-      "source": "City of Cupertino",
-      "sourceUrl": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Baer-Blacksmith-Shop-Demonstrations",
-      "status": "missing",
-      "sourceFingerprint": "10ea87314a511708b01e249d517c5e0b59426aaa3574d3c239042364b545de22",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -306,6 +319,19 @@
       "priorDescriptionZh": "这是春季 2027 学期青少年 D&D 俱乐部的组团说明会；参加者需承诺整个学期每月参加两次游戏。"
     },
     {
+      "id": "series-ee56af77c6d51419",
+      "dateValue": "2027-01-10T11:00",
+      "endDateValue": "2027-01-10T12:00",
+      "title": "Neurosphere: Neuroscience and More! Grades 3-8",
+      "description": "This session willnbsp;dive into the basics of brain function, fun activities to test your brainpower, and an introduction to future career opportunities.",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b203be4c3c08a00336bfe8a",
+      "status": "missing",
+      "sourceFingerprint": "51c31f3f509300dbeeec6ec566baa388ba42687f04abe8a54bd2a188f436b10f",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6b1f221589c5d52f835ff859",
       "dateValue": "2027-01-10T11:00",
       "endDateValue": "2027-01-10T11:30",
@@ -410,17 +436,17 @@
       "priorDescriptionZh": "有 5–14 岁学龄儿童的家庭可一起做美术手工，或参加动手 STEM 活动。"
     },
     {
-      "id": "cupertino-e116087cdbd09061",
-      "dateValue": "2027-02-13T17:30",
-      "endDateValue": "2027-02-13T19:30:00",
-      "title": "Sweetheart Social",
-      "description": "The City of Cupertino's meeting agendas and videos link is currently offline.",
-      "source": "City of Cupertino",
-      "sourceUrl": "https://www.cupertino.gov/Parks-Recreation/Events/Sweetheart-Social",
+      "id": "series-513d4cfc97466353",
+      "dateValue": "2027-01-16T10:30",
+      "endDateValue": "2027-01-16T11:00",
+      "title": "Family Storytime",
+      "description": "nbsp;Come sing, rhyme, and read stories with us!",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6a3313053e640a440019dd7f",
       "status": "stale",
-      "sourceFingerprint": "b56d26cbb0e4aa04b01970cfd3117b13591d7cc55006a748929206efe37cea75",
-      "priorTitleZh": "甜心家庭社交会",
-      "priorDescriptionZh": "据 Cupertino 市 2027 年冬季活动表，Sweetheart Social 将于 2027 年 二月 13 日（周六）下午 5:30–7:30 在 Quinlan 社区中心举行，有点心、游戏和手工等。2–11 岁的居民 $15、非居民 $18，12 岁及以上的居民 $5、非居民 $6。冬季活动报名已于 十一月 10 日向居民开放，十一月 17 日向非居民开放。"
+      "sourceFingerprint": "fe69e3b7d38fcee1deead79e51dcc37111e17a762e9de86deafbe61216f2e925",
+      "priorTitleZh": "家庭故事会",
+      "priorDescriptionZh": "一起唱歌、念童谣、读故事，庆祝情人节。"
     },
     {
       "id": "calendar-10017597",
@@ -462,9 +488,35 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "calendar-282297",
+      "dateValue": "2027-03-15T10:00:00",
+      "endDateValue": "2027-03-15T12:00:00",
+      "title": "The Great Leprechaun Landing",
+      "description": "Celebrate St. Patrick’s Day with a morning of aviation-themed family fun, including free face painting, Paint-a-Plane GREEN, and a Museum-wide search for hidden leprechauns.",
+      "source": "Hiller Aviation Museum",
+      "sourceUrl": "https://www.hiller.org/event/leprechaun/",
+      "status": "missing",
+      "sourceFingerprint": "7b87ae4b5ebb8e3aea62c11a2d4213d6195c031a58d33733a68e820abf173920",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "mlb-866882",
       "dateValue": "2027-04-13T18:00",
       "endDateValue": "2027-04-13T22:00:00",
+      "title": "San Jose Giants vs Rancho Cucamonga Quakes",
+      "description": "Official San Jose Giants home game against Rancho Cucamonga Quakes at Excite Ballpark.",
+      "source": "San Jose Giants",
+      "sourceUrl": "https://www.milb.com/san-jose/schedule",
+      "status": "missing",
+      "sourceFingerprint": "317c00cd794c978184fc30ed41aebf26766a0b83f576d1b56bf0256811b64053",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "mlb-866886",
+      "dateValue": "2027-04-14T18:00",
+      "endDateValue": "2027-04-14T22:00:00",
       "title": "San Jose Giants vs Rancho Cucamonga Quakes",
       "description": "Official San Jose Giants home game against Rancho Cucamonga Quakes at Excite Ballpark.",
       "source": "San Jose Giants",
