@@ -1535,7 +1535,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "给圣诞老人写封信",
+        "description": "现场提供信纸、信封和邮箱，孩子们可以写信并寄出。",
+        "fingerprint": "568b2da2a7d0fcfdbb4828c8209d597874642e681540131579376616814b1cfb",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "filoli-a4ccc9c666303cfb",
@@ -6798,8 +6808,18 @@
     "redirectTarget": "https://www.cineluxtheatres.com/cinelux-tennant-station/tickets/278166000371",
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "d27744c227c40181def3e26d9247c7c8020d3cab22e9f8d1ef52a9c706cb8671"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "d27744c227c40181def3e26d9247c7c8020d3cab22e9f8d1ef52a9c706cb8671",
+    "translations": {
+      "zh": {
+        "title": "《蜘蛛侠：崭新的一天》",
+        "description": "在 CineLux Morgan Hill 放映，影片分级为 PG13。",
+        "fingerprint": "d27744c227c40181def3e26d9247c7c8020d3cab22e9f8d1ef52a9c706cb8671",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "filoli-0181170b84ec8943",
@@ -11136,7 +11156,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "儿童朗读故事时间",
+        "description": "志愿者 Ning 将用普通话或英语为孩子和家人朗读故事，帮助孩子发展想象力，培养对图书、阅读和学习的兴趣。",
+        "fingerprint": "36e8f246a9c269864cee0225956e27d8ca17b9da59548f242bf0f706e4637e26",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6ad91b45e06996003a851082",
@@ -27542,7 +27572,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "主舞台音乐剧：《青蛙和蟾蜍的一年》",
+        "description": "这部音乐剧改编自 Arnold Lobel 的经典童书。开朗受欢迎的青蛙和有点爱发牢骚的蟾蜍是一对好朋友，故事跟随他们度过趣味十足的春夏秋冬。",
+        "fingerprint": "66e7105331837a9a2d1444c57d0e42a43aedee4d21df77d6e1f5cae181c9fab1",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b0f0463bc2a230033524d87",
@@ -38341,7 +38381,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "CHCP 文化传承节日庆祝活动",
+        "description": "华裔美国人历史博物馆（CAHM）位于 Ng Shing Gung 建筑内，该建筑属于 San Jose 市 Kelley Park 内的 History Park。",
+        "fingerprint": "a9118f8eb5b6e9d0bd3e311221b8d801c4857b9d486d38071caf22a9599f15f3",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-3857938fa09f769a",
@@ -40611,8 +40661,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "57c979d072134c517cfe5b097d465ef580d5183f36757200bed4c9aa2d87afc8"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "57c979d072134c517cfe5b097d465ef580d5183f36757200bed4c9aa2d87afc8",
+    "translations": {
+      "zh": {
+        "title": "周六手工下午：节日手工",
+        "description": "用不同材料自由创作，现场提供所有用品。本次有圣诞及冬季节日手工，如串珠小树、剪纸雪花和节日挂饰。",
+        "fingerprint": "57c979d072134c517cfe5b097d465ef580d5183f36757200bed4c9aa2d87afc8",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6afe024704009d0033897865",
@@ -41779,7 +41839,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "书架上的雪宝：自然拼读和趣味知识",
+        "description": "雪宝每天分享一个字母和一条趣味知识。到咨询台说出当天的字母，就能领一张贴纸。故事时间休息期间也能跟着雪宝练习自然拼读、学新知识。各年龄段均可参加，年幼的孩子可能需要亲友帮忙。免费。",
+        "fingerprint": "8f5c872209241331078546dd28ddfaeac84eff94f0ba99d6c8ed125368fad234",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-f15693e48eeb5db6",
@@ -46406,7 +46476,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "给孩子读故事",
+        "description": "孩子们将在儿童区的 Read to Children 标牌下和志愿者一起小组阅读，发挥想象力，培养对图书和阅读的兴趣。免费。",
+        "fingerprint": "98d99ad3deb48435d1c7d474fb107ac84c094d587eb5424f30a9c82a26587c80",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b0f5ee2f73c4c0284f40ef1",
@@ -51395,7 +51475,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "周六同乐：美术、手工等",
+        "description": "参加免费的美术手工活动，一起动手做点有趣的作品。",
+        "fingerprint": "b7deee1a47d781185b7cfbd8688bdfa0583133384ba296ab151796bb864c45d1",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b1f17dc6c2ff6003a14cfa2",
@@ -51527,7 +51617,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "婴儿亲子故事时间",
+        "description": "适合还没走稳的宝宝和照护者。大人和宝宝一起听故事、看书、唱儿歌，轻轻摇一摇、挠挠痒和玩游戏。故事结束后可以留下自由玩耍。",
+        "fingerprint": "5287a7ec183aa0c2919e455d05ee298e93707114320528a2fe66b48c612e7220",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6a80ab613f18f80030bb5970",
@@ -52311,7 +52411,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "成人及青少年手工下午",
+        "description": "无需手工经验，现场提供材料，也欢迎自带材料。",
+        "fingerprint": "ffb33d9fd86c5ed6cd4ce2acdca6c214fae8e90b8ef14d5a463a8d8b00560c4f",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b0644fe3e2a5f0050f1a4f0",
@@ -52587,7 +52697,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "多元性别咖啡聚会：节日特辑",
+        "description": "现场可浏览和借阅 LGBTQ+ 主题读物，包括以多元性别角色或作者为特色的节日图书。提供简单点心、饮品和手工材料。活动为 LGBTQ+ 读者提供安心交流的空间，也欢迎所有人参加、带来读物。",
+        "fingerprint": "9c5362617aa1a0ea024d4766b72fea05a869c6b2bd5ec35facaafc1f5e3d227f",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b0f5ea314ad16002cb7a9ca",
@@ -54042,8 +54162,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "332b0fd39afce767f474cfcb249d005ef1669c729e91ec3443942d20fd0e9931"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "332b0fd39afce767f474cfcb249d005ef1669c729e91ec3443942d20fd0e9931",
+    "translations": {
+      "zh": {
+        "title": "中午跨年庆祝会",
+        "description": "一起在中午倒计时迎接新年。活动从上午 11:00 开始，有适合 2–8 岁孩子的手工和可以一起跳舞的音乐。",
+        "fingerprint": "332b0fd39afce767f474cfcb249d005ef1669c729e91ec3443942d20fd0e9931",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6aff99b4e4f7a1002c09243f",
@@ -54176,8 +54306,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "db3b92b5abe592af0b7a089b4877a5e630205001f2ade42cac5f3a6fc491e7b1"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "db3b92b5abe592af0b7a089b4877a5e630205001f2ade42cac5f3a6fc491e7b1",
+    "translations": {
+      "zh": {
+        "title": "中午跨年派对",
+        "description": "图书馆主区可停放少量婴儿推车，儿童活动室内请勿停放。活动全程会播放适合家庭的舞蹈音乐。",
+        "fingerprint": "db3b92b5abe592af0b7a089b4877a5e630205001f2ade42cac5f3a6fc491e7b1",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b0dcd7a7716d90049f13745",
@@ -54307,8 +54447,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "a59152f45390f93e4dc36f869ac44072df70bc7f3d5b06830747e3974f49fbc2"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "a59152f45390f93e4dc36f869ac44072df70bc7f3d5b06830747e3974f49fbc2",
+    "translations": {
+      "zh": {
+        "title": "中午跨年庆典",
+        "description": "欢迎孩子和家人到 Los Altos 图书馆，在中午一起为新年倒计时。",
+        "fingerprint": "a59152f45390f93e4dc36f869ac44072df70bc7f3d5b06830747e3974f49fbc2",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6a750a3788e9bf28003613ac",
@@ -54586,8 +54736,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "c21bf4d8573a5c9c516ac527b2f3a072b038313b21d9f612a597705bd3e194f7"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "c21bf4d8573a5c9c516ac527b2f3a072b038313b21d9f612a597705bd3e194f7",
+    "translations": {
+      "zh": {
+        "title": "中午跨年舞会",
+        "description": "各年龄段的孩子和家人都可以来参加舞会，一起跳舞，为新年倒计时。",
+        "fingerprint": "c21bf4d8573a5c9c516ac527b2f3a072b038313b21d9f612a597705bd3e194f7",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6ae64f3d9d27a0004554c2e9",
@@ -54720,8 +54880,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "89880e9127a7c9006ab9ef24e48a631dbb77a6a47ad7653006a7668592fd8000"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "89880e9127a7c9006ab9ef24e48a631dbb77a6a47ad7653006a7668592fd8000",
+    "translations": {
+      "zh": {
+        "title": "中午跨年庆典",
+        "description": "庆典从上午 11:30 开始，有适合 2–8 岁孩子的趣味手工和可以一起跳舞的音乐。大家将在中午倒计时迎接新年。",
+        "fingerprint": "89880e9127a7c9006ab9ef24e48a631dbb77a6a47ad7653006a7668592fd8000",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "editorial-gilroy-new-years-eve-2026",
@@ -54997,7 +55167,7 @@
         "title": "San Jose Barracuda vs Eagles 冰球比赛",
         "description": "San Jose Barracuda 在 Tech CU Arena 主场迎战 Eagles。特别活动包括 Jurassic World、Frenzy 的生日庆祝，以及向前 2,000 名球迷赠送 Frenzy 毛绒玩偶。",
         "fingerprint": "46f1cbf520789c315450e366f51b7c35dd161fbd1f57209e93dd1ab555f05a19",
-        "translatedAt": "2026-12-15T00:26:26.127Z",
+        "translatedAt": "2026-12-15T00:28:24.731Z",
         "translationSource": "reviewed-batch",
         "status": "approved"
       }
@@ -55133,8 +55303,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "398dc5244ad5f1b010f9a95bb140d4a92a14aee59a4fa571c4e0727803ab1fa7"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "398dc5244ad5f1b010f9a95bb140d4a92a14aee59a4fa571c4e0727803ab1fa7",
+    "translations": {
+      "zh": {
+        "title": "Saratoga 图书馆家庭桌游日",
+        "description": "带上家人到 Saratoga 图书馆一起玩桌游。",
+        "fingerprint": "398dc5244ad5f1b010f9a95bb140d4a92a14aee59a4fa571c4e0727803ab1fa7",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b1336fdd1d542002ccb79e3",
@@ -55267,8 +55447,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "dcda4e22ba4b726161515852d59ff715dcab16e6d17e90eb86b9d805ca744d4d"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "dcda4e22ba4b726161515852d59ff715dcab16e6d17e90eb86b9d805ca744d4d",
+    "translations": {
+      "zh": {
+        "title": "2027 梦想与目标愿景板",
+        "description": "用图片和文字做一张个人愿景板，展现你在 2027 年想实现的目标。主题可以是理财、职业、健康，也可以结合不同目标。",
+        "fingerprint": "dcda4e22ba4b726161515852d59ff715dcab16e6d17e90eb86b9d805ca744d4d",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "nhl-2026020663",
@@ -56838,8 +57028,18 @@
     "redirectTarget": "https://sccl.bibliocommons.com/events/6b14a39a92adca12d183260c",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "c595a612850e91478fe266f32bf440835587697bb1698b8cbc85f30de6593746"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "c595a612850e91478fe266f32bf440835587697bb1698b8cbc85f30de6593746",
+    "translations": {
+      "zh": {
+        "title": "少年《龙与地下城》进阶场",
+        "description": "用 3 级角色参加持续进行的冒险战役。进阶场隔周举行，时间为 3:30–5:00，共六场。报名或了解详情，请查看活动页面上的联系方式。",
+        "fingerprint": "c595a612850e91478fe266f32bf440835587697bb1698b8cbc85f30de6593746",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "nhl-2026020693",
@@ -58018,8 +58218,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "d88b13726e15323acc297a8c1dc62385fe0e7235b4e6f695a6e6be3ace02df7d"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "d88b13726e15323acc297a8c1dc62385fe0e7235b4e6f695a6e6be3ace02df7d",
+    "translations": {
+      "zh": {
+        "title": "Safe Space 电子游戏时间",
+        "description": "工作人员带领青少年一起玩游戏、参加小组活动和讨论，并结识同伴。",
+        "fingerprint": "d88b13726e15323acc297a8c1dc62385fe0e7235b4e6f695a6e6be3ace02df7d",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "nhl-2026020708",
@@ -58392,8 +58602,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "799df21ebf36d20ac30e3b814f2e61612da6646dd5433b46d20e75cd981b6421"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "799df21ebf36d20ac30e3b814f2e61612da6646dd5433b46d20e75cd981b6421",
+    "translations": {
+      "zh": {
+        "title": "目标打卡卡片",
+        "description": "动手做一套带有固定打卡栏的卡片，每完成一次指定行动就标记一格。",
+        "fingerprint": "799df21ebf36d20ac30e3b814f2e61612da6646dd5433b46d20e75cd981b6421",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-eaf05320b23ec270",
@@ -58866,8 +59086,18 @@
     "redirectTarget": "https://sccl.bibliocommons.com/events/6934d94204caba2f00d3a3de",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "e84c73e12f23819ef05d4bc0866cbc4690652f1f26749486b6eb6cb92dfe7f43"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "e84c73e12f23819ef05d4bc0866cbc4690652f1f26749486b6eb6cb92dfe7f43",
+    "translations": {
+      "zh": {
+        "title": "和朋友一起缝补",
+        "description": "可以自带需要缝补的东西或正在做的作品，也可以用现场布料碎片练习。初学者可以学习基本手缝针法。无需报名。",
+        "fingerprint": "e84c73e12f23819ef05d4bc0866cbc4690652f1f26749486b6eb6cb92dfe7f43",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b0712aa5cf36500684c5aa1",
@@ -59000,8 +59230,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "9c83628e6c03a483ee4cfc41d131c972d3d8740ab20e09a1c67e471a4d0b705f"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "9c83628e6c03a483ee4cfc41d131c972d3d8740ab20e09a1c67e471a4d0b705f",
+    "translations": {
+      "zh": {
+        "title": "青少年《龙与地下城》组团说明会（第 0 场）",
+        "description": "加入青少年俱乐部需要承诺在整个 2027 年春季学期每月参加两次游戏。",
+        "fingerprint": "9c83628e6c03a483ee4cfc41d131c972d3d8740ab20e09a1c67e471a4d0b705f",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "nhl-2026020721",
@@ -59365,7 +59605,17 @@
     "redirectTarget": "https://paloalto.bibliocommons.com/events/6b203be4c3c08a00336bfe8a",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "Neurosphere：3–8 年级脑科学活动",
+        "description": "了解大脑工作的基础知识，参与测试脑力的趣味活动，并认识未来的职业机会。",
+        "fingerprint": "51c31f3f509300dbeeec6ec566baa388ba42687f04abe8a54bd2a188f436b10f",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b1f221589c5d52f835ff859",
@@ -59499,7 +59749,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "乘着情绪的浪花：互动故事时间",
+        "description": "本地童书作者、教育工作者和动作活动专家 Roni Nahon 将带来绘本《Gal and the Ocean’s Waves》的互动故事时间。孩子会跟随书中的海洋冒险，认识像海浪一样起伏的情绪，学习留意身体的感受来应对强烈情绪。",
+        "fingerprint": "c142ccaa92dd664a2fdefd4d699b209db7da4c11aaaef4f5b6684d8241fbbd76",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-b0cb264ba0c1b412",
@@ -59818,7 +60078,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "抖一抖、动一动，听故事",
+        "description": "通过儿歌、歌曲和故事培养阅读能力，让孩子发现读书的乐趣。",
+        "fingerprint": "d3533e0889254c066343ee161e4795d571e32fbf43d995eaf14643e11e20d962",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-03ff2abbce386551",
@@ -60249,7 +60519,17 @@
     "redirectTarget": "https://sccl.bibliocommons.com/events/6970253094297d3600a66ca5",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "周日桌游时间",
+        "description": "欢迎大家一起来玩桌游。",
+        "fingerprint": "896ca775c58b280dcd213cfcfdc0179e1948cb3fccac139c1afd1bcebe855355",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b0645055ce6ca0041ec4f41",
@@ -60525,8 +60805,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "c800585f2cb5ed0c234ac590bd3c9bd42eea0153521e48dcd9a286534e6a24f3"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "c800585f2cb5ed0c234ac590bd3c9bd42eea0153521e48dcd9a286534e6a24f3",
+    "translations": {
+      "zh": {
+        "title": "周日西语午场电影与零食",
+        "description": "墨西哥电影黄金时代系列于一月 10 日星期日继续，放映 1957 年爱情片《Tizoc》，由 María Félix 和 Pedro Infante 主演。",
+        "fingerprint": "c800585f2cb5ed0c234ac590bd3c9bd42eea0153521e48dcd9a286534e6a24f3",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6ae39b4a96ec3a003adde88d",
@@ -60660,8 +60950,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "63ced9dcccd6e81d65ad8e40ba81389ec256b662b36bb80100687eb8a65e12ac"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "63ced9dcccd6e81d65ad8e40ba81389ec256b662b36bb80100687eb8a65e12ac",
+    "translations": {
+      "zh": {
+        "title": "培养小读者：居家早期学习",
+        "description": "这场免费工作坊由 Santa Clara County Office of Education 和 Santa Clara County Library District 的阅读项目联合举办，为家长及照护者提供有趣实用的方法，帮助孩子培养早期学习能力。",
+        "fingerprint": "63ced9dcccd6e81d65ad8e40ba81389ec256b662b36bb80100687eb8a65e12ac",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-ca390d7f2cddcdcd",
@@ -60903,8 +61203,18 @@
     "redirectTarget": "https://sccl.bibliocommons.com/events/6b05d52f3377ce00332d53d5",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "3eb0e3053e0b589c18966e68eeb1108d00231aa2460224f5d799bc712ad899d0"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "3eb0e3053e0b589c18966e68eeb1108d00231aa2460224f5d799bc712ad899d0",
+    "translations": {
+      "zh": {
+        "title": "K–8 年级乐高积木俱乐部",
+        "description": "孩子们可以发挥想象力和工程设计能力，自由搭建自己的作品。活动期间随时可到场参加。",
+        "fingerprint": "3eb0e3053e0b589c18966e68eeb1108d00231aa2460224f5d799bc712ad899d0",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6aff53f122b92c0041ab0376",
@@ -61018,8 +61328,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "658e8281e0d58b458449dd1bfadd2a3800d7b2b124d35be5f965db4b4f65c15c"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "658e8281e0d58b458449dd1bfadd2a3800d7b2b124d35be5f965db4b4f65c15c",
+    "translations": {
+      "zh": {
+        "title": "用课外活动经历提升大学申请竞争力",
+        "description": "在线讲座由资深升学顾问 Duncan Yul Gweon de Caire 主讲，介绍大学看重申请者的哪些经历，以及如何提升自己的课外活动经历。Duncan 在加州长大，热衷于帮助学生发挥潜力。",
+        "fingerprint": "658e8281e0d58b458449dd1bfadd2a3800d7b2b124d35be5f965db4b4f65c15c",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b1c7f453b82b33b66204d29",
@@ -61152,8 +61472,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "4a8676537fe67d0da6827ac83f0be0e61945a364543557aa5bfc25d15d67ac1c"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "4a8676537fe67d0da6827ac83f0be0e61945a364543557aa5bfc25d15d67ac1c",
+    "translations": {
+      "zh": {
+        "title": "亲子欢乐夜：自制图书",
+        "description": "欢迎有 5–14 岁学龄儿童的家庭直接到场，一起参加美术、手工或 STEM 实践活动。冬春系列安排为一月 12 日兴趣月自制图书、二月 9 日情人节贺卡、三月 9 日 Silicon Valley Reads 冥想绘画、四月 6 日主题待定、五月 11 日亚裔美国人、夏威夷原住民和太平洋岛民传统月纸花环。",
+        "fingerprint": "4a8676537fe67d0da6827ac83f0be0e61945a364543557aa5bfc25d15d67ac1c",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-a2bd26f095f2a424",
@@ -63490,8 +63820,18 @@
     "redirectTarget": "https://paloalto.bibliocommons.com/events/6a3313053e640a440019dd7f",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "fe69e3b7d38fcee1deead79e51dcc37111e17a762e9de86deafbe61216f2e925"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "fe69e3b7d38fcee1deead79e51dcc37111e17a762e9de86deafbe61216f2e925",
+    "translations": {
+      "zh": {
+        "title": "亲子故事时间",
+        "description": "一起来唱歌、念童谣、听故事。",
+        "fingerprint": "fe69e3b7d38fcee1deead79e51dcc37111e17a762e9de86deafbe61216f2e925",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "thetech-223044ed7d1ff388",
@@ -71971,7 +72311,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "直升机探险",
+        "description": "通过动手体验航空活动，探索直升机的世界。",
+        "fingerprint": "2eb3bf580c91a402763f6eab2646359001349934604117e85ab63854377a84bd",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "editorial-sesame-street-live-san-jose-2027-02-21",
@@ -73419,7 +73769,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "大兔子 5K 与儿童趣味跑",
+        "description": "赛道上有邻里相伴，终点有家人等候，沿途一起为跑者加油。",
+        "fingerprint": "339af4ae49b4da03a02290da6c5ef777ebea155e5a0851906fc6f31fbf0703c5",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-028b6958a901bc50",
@@ -74492,7 +74852,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "给真飞机上色",
+        "description": "亲手给一架真正的飞机上色。",
+        "fingerprint": "d93c4e7763424f2935e8ef1d34b98cac7f0e2bcfe0ea441ee7555e543a4911bb",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "calendar-282297",
@@ -74601,7 +74971,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "爱尔兰小妖精降落日",
+        "description": "在航空主题的亲子活动中庆祝圣帕特里克节。上午有免费脸部彩绘、给飞机涂上绿色，以及在博物馆里寻找藏起来的爱尔兰小妖精。",
+        "fingerprint": "7b87ae4b5ebb8e3aea62c11a2d4213d6195c031a58d33733a68e820abf173920",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "barracuda-54833",
@@ -76540,7 +76920,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "圣何塞巨人队对阵兰乔库卡蒙加地震队",
+        "description": "圣何塞巨人队在 Excite Ballpark 主场迎战兰乔库卡蒙加地震队的正式比赛。",
+        "fingerprint": "317c00cd794c978184fc30ed41aebf26766a0b83f576d1b56bf0256811b64053",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "mlb-866886",
@@ -76625,7 +77015,17 @@
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "圣何塞巨人队对阵兰乔库卡蒙加地震队",
+        "description": "圣何塞巨人队在 Excite Ballpark 主场迎战兰乔库卡蒙加地震队的正式比赛。",
+        "fingerprint": "317c00cd794c978184fc30ed41aebf26766a0b83f576d1b56bf0256811b64053",
+        "translatedAt": "2026-12-15T00:27:46.118Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6acf00fbebad220045453b2b",
