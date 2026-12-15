@@ -36442,8 +36442,8 @@
     "dateValue": "2026-12-19T11:00",
     "endDateValue": "2026-12-19T13:00",
     "time": "",
-    "description": "Celebrate youth creativity with an art exhibition, recognition ceremony, Chinese culture picture books, cultural camp stories and youth performances. Free admission; RSVP required.",
-    "parentSummary": "Celebrate youth creativity with an art exhibition, recognition ceremony, Chinese culture picture books, cultural camp stories and youth performances. Free admission; RSVP required.",
+    "description": "Celebrate youth creativity with an art exhibition, recognition ceremony, Chinese culture picture books, cultural camp stories and youth performances.",
+    "parentSummary": "Celebrate youth creativity with an art exhibition, recognition ceremony, Chinese culture picture books, cultural camp stories and youth performances.",
     "sourceDescriptionRaw": "Celebrate youth creativity with an art exhibition, recognition ceremony, Chinese culture picture books, cultural camp stories and youth performances. Free admission; RSVP required.",
     "sourceDescriptionHash": "40612c546d635399338cfaa7cb29457fa99c97e25b886f8bee22e29ea0c8f295",
     "summaryStatus": "manual_verified",
@@ -36492,8 +36492,8 @@
     "translations": {
       "zh": {
         "title": "BigBang Artwork 2026 年终艺术文化庆典",
-        "description": "欣赏青少年艺术展、表彰仪式、中国文化绘本、文化营故事及青少年才艺演出。免费入场，须提前预约。",
-        "fingerprint": "fdd0352baabb7efc8523fad2cf947dc5ee00e91b069298b4935c42e9f55690cd",
+        "description": "欣赏青少年艺术展、表彰仪式、中国文化绘本、文化营故事及青少年才艺演出。",
+        "fingerprint": "e3e28ada106550faac2eda11cc4cfba4b55702f4c777ee530cc67e5449acf4b3",
         "translatedAt": "2026-12-15T00:40:00Z",
         "translationSource": "editorial-assistant-reviewed",
         "status": "approved"
@@ -39047,8 +39047,8 @@
     "dateValue": "2026-12-19T14:00",
     "endDateValue": "2026-12-19T15:00",
     "time": "",
-    "description": "Children decorate holiday cookies with supplies provided. Designed for ages 5 and up; children under 8 need an adult. Free limited-capacity tickets are distributed 15 minutes before the event.",
-    "parentSummary": "Children decorate holiday cookies with supplies provided. Designed for ages 5 and up; children under 8 need an adult. Free limited-capacity tickets are distributed 15 minutes before the event.",
+    "description": "Children can decorate holiday cookies with the supplies provided.",
+    "parentSummary": "Children can decorate holiday cookies with the supplies provided.",
     "sourceDescriptionRaw": "Children decorate holiday cookies with supplies provided. Designed for ages 5 and up; children under 8 need an adult. Free limited-capacity tickets are distributed 15 minutes before the event.",
     "sourceDescriptionHash": "6359a9a5307f9c50895fe4fc5ddf2d1b8018a858fd2d45fc87bad9d4b6c2c0e4",
     "summaryStatus": "manual_verified",
@@ -39097,8 +39097,8 @@
     "translations": {
       "zh": {
         "title": "圣诞饼干装饰",
-        "description": "孩子可以使用现场提供的材料装饰节日饼干。适合 5 岁以上儿童，8 岁以下需成人陪同。免费名额有限，活动开始前 15 分钟现场发票。",
-        "fingerprint": "23043a074bd1ca3d78f4b87baddf0eef0a1d51a8174c866d8b909f2dbcaae637",
+        "description": "孩子可以使用现场提供的材料装饰节日饼干。",
+        "fingerprint": "64e308c3aae648a628602709cd2ebfa34b1b167cf1683ab766f193d952eee777",
         "translatedAt": "2026-12-15T00:40:00Z",
         "translationSource": "editorial-assistant-reviewed",
         "status": "approved"
