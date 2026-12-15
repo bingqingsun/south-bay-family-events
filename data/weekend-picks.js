@@ -4,10 +4,22 @@ window.SBFF_WEEKEND_PICKS = {
   "weekendEnd": "2026-12-20",
   "status": "published",
   "publishedAt": "2026-12-14T16:47:39.215Z",
-  "updatedAt": "2026-12-14T16:47:39.215Z",
-  "intro": "14 curated South Bay family activities for Dec 18–Dec 20, selected from verified organizer listings.",
-  "introZh": "精选 12月18日周五–12月20日周日 14 个南湾亲子活动，活动信息来自主办方官方渠道。",
+  "updatedAt": "2026-12-15T01:03:40.540Z",
+  "intro": "19 curated South Bay family activities for Dec 18–Dec 20, selected from verified organizer listings.",
+  "introZh": "精选 12月18日周五–12月20日周日 19 个南湾亲子活动，活动信息来自主办方官方渠道。",
   "picks": [
+    {
+      "eventRef": {
+        "id": "editorial-santana-row-elf-hunt-2026",
+        "title": "Elf on the Shelf Scavenger Hunt",
+        "url": "https://santanarow.com/event/elf-on-the-shelf-scavenger-hunt/",
+        "dateValue": "2026-12-18"
+      },
+      "label": "Family Activity Pick",
+      "labelZh": "亲子体验精选",
+      "whyWePicked": "Pick up a scavenger-hunt passport at Sugarfina or print it from the event page. Find hidden elves in participating shops, collect stamps and return the completed passport for a free children's gift and a prize drawing.",
+      "whyWePickedZh": "在 Sugarfina 领取或从活动页面打印寻宝护照，在参与活动的店铺寻找隐藏的精灵并收集印章，集齐后可领取免费儿童礼物并参加抽奖。"
+    },
     {
       "eventRef": {
         "id": "editorial-polar-play-days-2026",
@@ -31,6 +43,18 @@ window.SBFF_WEEKEND_PICKS = {
       "labelZh": "户外探索精选",
       "whyWePicked": "Bundle up and discover who’s spending the winter in the baylands right outside our doors.",
       "whyWePickedZh": "穿暖一些，到湾区湿地参加户外徒步，观察有哪些鸟类在这里过冬。"
+    },
+    {
+      "eventRef": {
+        "id": "editorial-ainsley-hollywood-holiday-2026",
+        "title": "Hollywood Holiday at the Ainsley House",
+        "url": "https://www.campbellmuseums.com/event-details/holidays-at-the-ainsley-house-2026-12-17-11-00",
+        "dateValue": "2026-12-18T11:00"
+      },
+      "label": "Museum & Exhibition Pick",
+      "labelZh": "博物馆展览精选",
+      "whyWePicked": "Explore decorated rooms in the historic Ainsley House at your own pace. Displays are inspired by Rudolph the Red-Nosed Reindeer, Elf, The Polar Express and other holiday movies.",
+      "whyWePickedZh": "自由参观装饰一新的 Ainsley House 历史古宅，欣赏以《红鼻子驯鹿鲁道夫》《精灵总动员》《极地特快》等节日电影为灵感的主题布置。"
     },
     {
       "eventRef": {
@@ -58,6 +82,18 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
+        "id": "editorial-bjwrr-holiday-train-2026",
+        "title": "Holiday Night Train & Carousel",
+        "url": "https://www.bjwrr.org/holiday-train",
+        "dateValue": "2026-12-18T18:00"
+      },
+      "label": "Community Favorite",
+      "labelZh": "社区亲子精选",
+      "whyWePicked": "Ride the decorated holiday train through illuminated trees and enjoy the carousel and hot chocolate at the Snack Shack. Tickets sold on site; weather permitting. The Fantasy of Lights display is not visible from the train this year.",
+      "whyWePickedZh": "乘坐装饰着节日彩灯的小火车穿过灯光树丛，体验旋转木马，并可在小吃亭购买热巧克力。现场购票，视天气开放；今年从列车上看不到 Fantasy of Lights 灯展。"
+    },
+    {
+      "eventRef": {
         "id": "cupertino-cdaf7a775091ec9a",
         "title": "Join-A-Ranger: Night Hike and Flashlight Tour",
         "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Join-A-Ranger-Night-Hike-and-Flashlight-Tour",
@@ -70,111 +106,136 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "series-c52271eabbc94706",
-        "title": "Bay Area Games Day",
-        "url": "https://sccl.bibliocommons.com/events/6961562d8b29ea2800c880a9",
-        "dateValue": "2026-12-19T10:00"
-      },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "We play mostly more recent hobbyist games, but also classic strategy games such as Catan or Pandemic, and family and party games.",
-      "whyWePickedZh": "现场以较新的爱好类桌游为主，也会玩《卡坦岛》《瘟疫危机》等经典策略游戏，以及家庭和派对游戏。"
-    },
-    {
-      "eventRef": {
-        "id": "rss-6afca29622b92c0041aa731f",
-        "title": "Music & Movement Special Guest-Marylee Sunseri",
-        "url": "https://sccl.bibliocommons.com/events/6afca29622b92c0041aa731f",
-        "dateValue": "2026-12-19T10:30"
-      },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "Children and their families are invited to dance sing and learn together!",
-      "whyWePickedZh": "邀请孩子及其家人一起跳舞、唱歌和学习！"
-    },
-    {
-      "eventRef": {
-        "id": "cupertino-b0ac73a2bd976f84",
-        "title": "Environmental Education Center Open House",
-        "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Environmental-Education-Center-Open-House",
-        "dateValue": "2026-12-19T11:00:00"
-      },
-      "label": "Hands-on Learning Pick",
-      "labelZh": "探索学习精选",
-      "whyWePicked": "Visit the Environmental Education Center for family nature discovery, including animal ambassadors, local-wildlife exploration, conversations with preserve staff and park rangers, and hands-on…",
-      "whyWePickedZh": "全家可以到环境教育中心探索自然：认识动物大使、观察本地野生动物、与自然保护区工作人员和公园护林员交流，并参加动手体验活动。"
-    },
-    {
-      "eventRef": {
-        "id": "series-d052ee8f9baf9053",
-        "title": "The San Jose Nutcracker – New Ballet & Symphony San Jose",
-        "url": "https://www.sanjose.org/theaters/events/san-jose-nutcracker",
-        "dateValue": "2026-12-19T14:00"
+        "id": "editorial-svct-white-christmas-20261219",
+        "title": "White Christmas – South Valley Civic Theatre",
+        "url": "https://www.ticketor.com/svct/Tickets/white-christmas-371533",
+        "dateValue": "2026-12-18T20:00"
       },
       "label": "Family Show Pick",
       "labelZh": "亲子演出精选",
-      "whyWePicked": "Swirling snowflakes, waltzing flowers and The Sugarplum Fairy will make this holiday ballet a new favorite for the entire family.",
-      "whyWePickedZh": "旋转的雪花、跳华尔兹的花朵和糖梅仙子一同登台。这是 New Ballet 与 Symphony San Jose 为全家带来的节日芭蕾。"
+      "whyWePicked": "Irving Berlin's holiday musical follows a song-and-dance duo and a pair of sisters banding together to save a Vermont inn. Enjoy a stage production filled with classic holiday songs.",
+      "whyWePickedZh": "欧文·柏林的经典节日音乐剧，讲述歌舞搭档与姐妹携手拯救佛蒙特州一家旅馆的故事，伴随经典节日歌曲和现场歌舞。"
     },
     {
       "eventRef": {
-        "id": "series-c433703f1b40e742",
-        "title": "Holiday Feast at Gilroy Gardens",
-        "url": "https://www.gilroygardens.org/holiday/#holiday-feast",
-        "dateValue": "2026-12-19T17:00"
+        "id": "editorial-sjprns-holiday-candy-cottages-20261219",
+        "title": "Holiday Candy Cottages",
+        "url": "https://www.active.com/san-jose-ca/classes/holiday-candy-cottages-2026-111241565",
+        "dateValue": "2026-12-19"
       },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "Gather for an all-you-can-eat holiday dinner with roasted turkey, honey-baked ham, mashed potatoes, stuffing and dessert during North Pole Nights.",
-      "whyWePickedZh": "在北极之夜期间与家人享用节日自助晚餐，包括烤火鸡、蜜汁烤火腿、土豆泥、馅料和甜点。"
+      "label": "Creative Arts Pick",
+      "labelZh": "艺术体验精选",
+      "whyWePicked": "Decorate a preassembled graham-cracker barn with farm-animal-shaped candies and other treats, take festive photos and enjoy hot cocoa. Ages 3 and up. One accompanying adult per registered child is free.",
+      "whyWePickedZh": "用农场动物形状的糖果及其他甜点装饰预先搭建好的饼干谷仓，拍摄节日照片、品尝热可可。适合 3 岁以上；每位已报名儿童可免费携带一位陪同成人。"
     },
     {
       "eventRef": {
-        "id": "series-8cf0cb2b2bf1662f",
-        "title": "Tai Chi with Nelson Ng",
-        "url": "https://paloalto.bibliocommons.com/events/6948560c1e64afd01e503296",
-        "dateValue": "2026-12-20T10:00"
+        "id": "editorial-ev-baylands-explorations-20261219",
+        "title": "Baylands Explorations",
+        "url": "https://www.environmentalvolunteers.org/event/baylands-explorations-dec-19th/",
+        "dateValue": "2026-12-19T10:00"
+      },
+      "label": "Outdoor Adventure Pick",
+      "labelZh": "户外探索精选",
+      "whyWePicked": "Join a guided walk to learn how the plants and animals of Palo Alto Baylands survive salty conditions. Ages 6 and up; children under 14 need an adult. Free with limited space; advance registration is recommended.",
+      "whyWePickedZh": "跟随自然导师探索 Palo Alto Baylands 湿地，了解动植物如何在盐碱环境中生存。6 岁以上，14 岁以下需成人陪同。免费，名额有限，建议提前报名。"
+    },
+    {
+      "eventRef": {
+        "id": "editorial-hidden-villa-farm-tour-20261219",
+        "title": "Weekend Farm Tour",
+        "url": "https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/",
+        "dateValue": "2026-12-19T10:00"
+      },
+      "label": "Outdoor Adventure Pick",
+      "labelZh": "户外探索精选",
+      "whyWePicked": "Meet cows, pigs, chickens, goats and sheep with a guide and learn how farm animals are cared for. Explore the organic garden when included on the tour. Advance registration required.",
+      "whyWePickedZh": "跟随导览近距离认识奶牛、猪、鸡、山羊和绵羊，了解如何照顾农场动物；行程可能包括有机菜园参观。须提前报名。"
+    },
+    {
+      "eventRef": {
+        "id": "venue-85d327053362bc72",
+        "title": "Science Saturday at the EcoCenter",
+        "url": "https://www.environmentalvolunteers.org/event/science_saturday_dec-19th-2026/",
+        "dateValue": "2026-12-19T10:00:00"
       },
       "label": "Hands-on Learning Pick",
       "labelZh": "探索学习精选",
-      "whyWePicked": "In this weekly class, participants will learn the basic principles and the philosophy behind Tai Chi, gaining flexibility and a better sense of balance through slow, gentle movement.",
-      "whyWePickedZh": "每周学习太极的基本原理与动作，通过缓慢的运动增强柔韧性与平衡感。Nelson 从 1989 年开始学习陈式太极，师从 Master Gene Chen。"
+      "whyWePicked": "Explore bird migration and other animals that move through hands-on tabletop activities, interactive touchscreens and the live MarshCam. Drop in any time during the event.",
+      "whyWePickedZh": "通过桌面动手实验、互动触摸屏和湿地实时摄像头了解候鸟及其他动物的迁徙。活动期间可随时到场。"
     },
     {
       "eventRef": {
-        "id": "series-5751489816c1c0d1",
-        "title": "Glider Discovery",
-        "url": "https://www.hiller.org/event/glider-discovery/2026-12-20/",
-        "dateValue": "2026-12-20T11:00:00"
+        "id": "editorial-bigbang-artwork-year-end-20261219",
+        "title": "BigBang Artwork 2026 Year-End Celebration",
+        "url": "https://bigbangartwork.org/2026-year-end-celebration/",
+        "dateValue": "2026-12-19T11:00"
       },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "Discover the world of flight in a special outdoor family event!",
-      "whyWePickedZh": "参加户外家庭活动，探索飞行世界。"
+      "label": "Creative Arts Pick",
+      "labelZh": "艺术体验精选",
+      "whyWePicked": "Celebrate youth creativity with an art exhibition, recognition ceremony, Chinese culture picture books, cultural camp stories and youth performances.",
+      "whyWePickedZh": "欣赏青少年艺术展、表彰仪式、中国文化绘本、文化营故事及青少年才艺演出。"
     },
     {
       "eventRef": {
-        "id": "rss-6b04a30b6d7b4d002c68600c",
-        "title": "Holiday Program Celebration",
-        "url": "https://sjpl.bibliocommons.com/events/6b04a30b6d7b4d002c68600c",
-        "dateValue": "2026-12-20T12:00"
+        "id": "editorial-bayer-snow-queen-20261219",
+        "title": "Snow Queen",
+        "url": "https://tickets.mvcpa.com/eventperformances.asp?evt=805",
+        "dateValue": "2026-12-19T13:00"
       },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "All ages are welcome, and we will have a variety of fun, free activities and games with snacks.\\nHoliday Photo OpportunityArts CraftsColoring PagesCookies Hot ChocolateSmall Prize Giveaway\\nFirst…",
-      "whyWePickedZh": "欢迎各年龄参加，提供免费的游戏和活动、零食、节日合影、美术手工、涂色纸、饼干、热巧克力和小奖品。先到先得，送完为止。这是图书馆冬季节庆和圣诞系列的一部分。"
+      "label": "Family Show Pick",
+      "labelZh": "亲子演出精选",
+      "whyWePicked": "Follow Gerda on her journey to rescue Kai from the Snow Queen in a family ballet inspired by Hans Christian Andersen's fairy tale. Appropriate for all ages.",
+      "whyWePickedZh": "欣赏改编自安徒生童话的亲子芭蕾舞剧，跟随 Gerda 踏上冒险旅途，从冰雪女王手中救出好友 Kai。适合所有年龄。"
     },
     {
       "eventRef": {
-        "id": "google-visitor-8e2038e8c7f10f70",
-        "title": "Winter Terrarium with Pixie Pop-Ups",
-        "url": "https://rsvp.withgoogle.com/events/winter-terrarium-with-pixie-pop-ups?psv=1",
-        "dateValue": "2026-12-20T12:00"
+        "id": "editorial-history-park-heritage-holiday-20261219",
+        "title": "History Park Heritage Holiday",
+        "url": "https://historysanjose.org/programs-events/",
+        "dateValue": "2026-12-19T14:00"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Get creative and build your own unique terrarium in this free all ages workshop with Pixie Pop-Ups.",
-      "whyWePickedZh": "在这场适合所有年龄的免费工作坊中发挥创意，制作独特的冬季生态瓶。"
+      "whyWePicked": "Celebrate San José's diverse holiday traditions with crafts, treats, cultural performances and Santa visits. The Chinese American Historical Museum shares Chinese winter-solstice traditions and children's crafts during the festival.",
+      "whyWePickedZh": "通过手工制作、节日点心、文化表演和圣诞老人见面活动，了解 San José 的多元节日传统。华裔美国人历史博物馆将在节庆期间分享中国冬至文化，并举办儿童手工活动。"
+    },
+    {
+      "eventRef": {
+        "id": "editorial-aclibrary-holiday-cookie-20261219",
+        "title": "Holiday Cookie Decorating",
+        "url": "https://aclibrary.bibliocommons.com/v2/events/6af667cb899b610033135348",
+        "dateValue": "2026-12-19T14:00"
+      },
+      "label": "Creative Arts Pick",
+      "labelZh": "艺术体验精选",
+      "whyWePicked": "Children can decorate holiday cookies with the supplies provided.",
+      "whyWePickedZh": "孩子可以使用现场提供的材料装饰节日饼干。"
+    },
+    {
+      "eventRef": {
+        "id": "editorial-fairgrounds-christmas-celebration-20261220",
+        "title": "Christmas Celebration & Toy Giveaway",
+        "url": "https://www.thefairgrounds.org/events/christmas-celebration-toy-giveaway/",
+        "dateValue": "2026-12-20T13:00"
+      },
+      "label": "Community Favorite",
+      "labelZh": "社区亲子精选",
+      "whyWePicked": "Meet Santa and Mrs. Claus, enjoy hot chocolate and pan dulce, decorate cookies and get glitter tattoos. Admission and parking are free; toy recipients must register for a gift.",
+      "whyWePickedZh": "与圣诞老人和圣诞奶奶见面，品尝热巧克力与墨西哥甜面包，装饰饼干并体验闪粉彩绘。免费入场及停车；领取玩具须事先登记。"
+    },
+    {
+      "eventRef": {
+        "id": "editorial-cupertino-band-holiday-concert-20261220",
+        "title": "Cupertino Symphonic Band Holiday Concert",
+        "url": "https://www.eventbrite.com/e/holiday-concert-free-admission-tickets-2004991494533",
+        "dateValue": "2026-12-20T15:00"
+      },
+      "label": "Family Show Pick",
+      "labelZh": "亲子演出精选",
+      "whyWePicked": "Enjoy Christmas and Hanukkah music at a free, all-ages concert. No advance registration is needed. Optional canned-food donations benefit West Valley Community Services.",
+      "whyWePickedZh": "欣赏免费 Christmas 与光明节主题管乐音乐会，适合全年龄，无需提前报名。可自愿捐赠罐头食品，支持 West Valley Community Services。"
     }
   ]
 };
+
