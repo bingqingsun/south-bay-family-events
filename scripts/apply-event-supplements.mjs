@@ -11,6 +11,10 @@ const sourcesUrl = new URL('../data/sources.json', import.meta.url);
 // Manual supplements are intentionally reapplied after every canonical refresh so verified one-off events persist.
 
 const CATEGORY_META = Object.freeze({
+  outdoor: { icon: '🌿', color: '#d8eee0', tag: '户外自然' },
+  arts: { icon: '🎨', color: '#ffd9bd', tag: '艺术与创作' },
+  museums: { icon: '🏛️', color: '#ece5d8', tag: '博物馆与展览' },
+  play: { icon: '🎈', color: '#ffe9a8', tag: '故事与玩乐' },
   shows: { icon: '🎭', color: '#f0def2', tag: '演出与表演' },
   learning: { icon: '🔭', color: '#dce7fa', tag: '学习与 STEM' },
   community: { icon: '🤝', color: '#dceeea', tag: '社区与家庭' }
@@ -226,6 +230,23 @@ export function mergeEventSupplements(events, supplements, { now = pacificNowVal
     : [];
   for (const item of supplements || []) {
     if (!item?.id || !item?.title || !item?.dateValue || !item?.url) continue;
+    // A verified parent festival can subsume a separately listed affiliate
+    // activity. Match exact official URL, title AND occurrence day, not a
+    // fuzzy title or venue; retain saved-event IDs but publish one card.
+    const aliases = Array.isArray(item.replaceAliases) ? item.replaceAliases : [];
+    const aliasLegacyIds = [];
+    if (item.replaceExisting === true && isStillActive(canonicalSupplement(item), now)) {
+      for (let index = output.length - 1; index >= 0; index -= 1) {
+        const existing = output[index];
+        if (aliases.some(alias => alias.url && alias.title && alias.dateValue
+          && existing.url === alias.url
+          && normalizeTitle(existing.title) === normalizeTitle(alias.title)
+          && dateKey(existing.dateValue) === dateKey(alias.dateValue))) {
+          aliasLegacyIds.push(existing.id, ...(existing.legacyIds || []));
+          output.splice(index, 1);
+        }
+      }
+    }
     const targetTitle = normalizeTitle(item.title);
     const targetTitleWords = titleWordSignature(item.title);
     const targetDate = dateKey(item.dateValue);
@@ -263,6 +284,7 @@ export function mergeEventSupplements(events, supplements, { now = pacificNowVal
       const existing = output[existingIndex];
       if (item.replaceExisting === true) {
         output[existingIndex] = mergeVerifiedReplacement(existing, item);
+        if (aliasLegacyIds.length) output[existingIndex].legacyIds = [...new Set([...(output[existingIndex].legacyIds || []), ...aliasLegacyIds].filter(Boolean))];
       } else {
         const legacyIds = new Set([...(existing.legacyIds || []), item.id]);
         existing.legacyIds = [...legacyIds];
@@ -280,6 +302,7 @@ export function mergeEventSupplements(events, supplements, { now = pacificNowVal
       continue;
     }
     const supplement = canonicalSupplement(item);
+    if (aliasLegacyIds.length) supplement.legacyIds = [...new Set(aliasLegacyIds.filter(Boolean))];
     if (isStillActive(supplement, now)) output.push(supplement);
   }
   const active = output.filter((event) => isStillActive(event, now));

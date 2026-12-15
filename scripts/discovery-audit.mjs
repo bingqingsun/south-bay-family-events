@@ -10,7 +10,10 @@ export const PRIORITY_SOURCES = [
   'Filoli Historic House & Garden', 'Montalvo Arts Center', 'San José Made',
   'Hiller Aviation Museum', 'CuriOdyssey', 'San Jose Theaters',
   'Santa Clara County Parks', 'City of San José', 'City of Sunnyvale',
-  'City of Mountain View', 'City of Santa Clara', 'Santa Clara Community Calendar'
+  'City of Mountain View', 'City of Santa Clara', 'Santa Clara Community Calendar',
+  'Environmental Volunteers', 'Hidden Villa', 'Bayer Ballet', 'Mountain View Center for the Performing Arts',
+  'Billy Jones Wildcat Railroad', 'Campbell Museums', 'South Valley Civic Theatre', 'Santa Clara County Fairgrounds',
+  'Santana Row', 'BigBang Artwork', 'Cupertino Symphonic Band', 'Alameda County Library', 'History San José'
 ];
 
 export function buildDiscoveryAudit({ events, sources, health, translationManifest = null, today }) {
@@ -32,12 +35,12 @@ export function buildDiscoveryAudit({ events, sources, health, translationManife
     const window60 = records.filter(e => inRange(e, 60)).length;
     const window90 = records.filter(e => inRange(e, 90)).length;
     if (!source?.feedUrl || !source.method) {
-      alerts.push({ kind: 'search-only', source: name, detail: 'No direct official feed; discovery depends on optional search or manual supplements.' });
+      alerts.push({ kind: 'search-only', source: name, detail: 'No direct official feed; review the official calendar (optional search or manual supplements).' });
     } else if (state?.status !== 'ok') {
       alerts.push({ kind: 'source-health', source: name, detail: state?.error || `Status: ${state?.status || 'not run'}` });
     }
     if (window60 === 0) alerts.push({ kind: 'coverage-review', source: name, detail: 'No published events in the next 60 days; check the official calendar.' });
-    return { source: name, method: source?.method || 'search-only', feedUrl: source?.feedUrl || '', status: state?.status || 'not run', next60Days: window60, next90Days: window90 };
+    return { source: name, method: source?.method || 'search-only', feedUrl: source?.feedUrl || source?.landingUrl || '', status: state?.status || 'not run', next60Days: window60, next90Days: window90 };
   });
 
   const onSale = events.flatMap(event => {

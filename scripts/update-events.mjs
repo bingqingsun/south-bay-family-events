@@ -943,12 +943,40 @@ async function readOfficialVenueCalendar(source) {
   });
   const html = await response.text();
   if (!response.ok) throw new Error('Venue official calendar was not reachable: ' + response.status);
-  const schemas = [...html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)]
+  const parseSchemas = page => [...page.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)]
     .flatMap(match => {
       try { return eventNodes(JSON.parse(decodeXml(match[1]))); } catch { return []; }
     }).filter(item => /(^|\/)Event$/i.test(Array.isArray(item?.['@type']) ? String(item['@type'][0]) : String(item?.['@type'] || '')));
+  let schemas = parseSchemas(html);
+  // Some official calendars render list cards without Event JSON-LD. Follow
+  // only first-party detail URLs matching a reviewed path and require dated
+  // Event data on those pages. A failed extraction remains a health warning.
+  if (source.detailPathPattern) {
+    const detailPattern = new RegExp(source.detailPathPattern, 'i');
+    const links = [...new Set([...html.matchAll(/\bhref=["']([^"']+)["']/gi)].flatMap(match => {
+      try {
+        const url = new URL(decodeXml(match[1]), source.feedUrl);
+        return isOfficialUrl(url.href, source.domain) && detailPattern.test(url.pathname)
+          ? [url.origin + url.pathname] : [];
+      } catch { return []; }
+    }))].slice(0, 45);
+    const details = await Promise.allSettled(links.map(async url => {
+      const response = await fetch(url, {
+        headers: { 'user-agent': 'SouthBayFamilyEventsBot/1.0' },
+        signal: AbortSignal.timeout(15000)
+      });
+      if (!response.ok || (response.url && !isOfficialUrl(response.url, source.domain)))
+        throw new Error('Official detail unavailable');
+      return parseSchemas(await response.text()).map(item => ({
+        ...item, url: item.url || url
+      }));
+    }));
+    schemas = [...schemas, ...details.flatMap(result => result.status === 'fulfilled' ? result.value : [])];
+  }
   if (!schemas.length && /\bno events currently scheduled\b|\bnothing planned right now\b/i.test(plainText(html))) return [];
   if (!schemas.length) throw new Error('Venue calendar has neither official Event data nor a confirmed empty state');
+  const seen = new Set();
+  const familyPattern = source.familyPattern ? new RegExp(source.familyPattern, 'i') : null;
   return schemas.flatMap((item, index) => {
     const title = plainText(item.name || '');
     const description = sourceDescriptionText(item.description || '');
@@ -958,14 +986,23 @@ async function readOfficialVenueCalendar(source) {
       try { return new URL(String(item.url || item['@id'] || ''), source.feedUrl).href; } catch { return ''; }
     })();
     if (!title || !hasUsableSourceContent(description) || !isUpcoming(dateValue, endDateValue)
-      || !url || !isOfficialUrl(url, source.domain) || isExplicitlyAdultOnly(title + ' ' + description)) return [];
+      || !url || !isOfficialUrl(url, source.domain) || isExplicitlyAdultOnly(title + ' ' + description)
+      || (familyPattern && !familyPattern.test(title + ' ' + description))
+      || /EventCancelled|EventPostponed/i.test(String(item.eventStatus || ''))
+      || /SoldOut/i.test(JSON.stringify(item.offers || {}))
+      || /\b(?:weather closure|office closure|volunteering q&a|bingo|nightclub)\b/i.test(title)) return [];
+    const key = url + '|' + dateValue;
+    if (seen.has(key)) return [];
+    seen.add(key);
     const location = Array.isArray(item.location) ? item.location[0] : item.location || {};
     const address = location.address || {};
     const city = canonicalCity(address.addressLocality || source.city || '');
     return [directEvent({
       id: 'venue-' + createHash('sha256').update(url + '|' + dateValue).digest('hex').slice(0, 16),
       title, dateValue, endDateValue, description,
-      image: Array.isArray(item.image) ? item.image[0] : item.image || '',
+      image: typeof (Array.isArray(item.image) ? item.image[0] : item.image) === 'object'
+        ? (Array.isArray(item.image) ? item.image[0] : item.image)?.url || ''
+        : (Array.isArray(item.image) ? item.image[0] : item.image || ''),
       place: plainText(location.name || source.name),
       address: shortAddress(address.streetAddress || source.address || '', city),
       city, source: source.name, url, ageText: title + ' ' + description
@@ -1217,7 +1254,7 @@ async function readSantanaRow(source) {
       const description = sourceDescriptionText(metaDescription || card.description);
       const window = officialDateWindowFromText(`${card.dateText} ${detailText}`, {
         referenceDateValue: card.dateValue,
-        maxSpanDays: 14
+        maxSpanDays: Math.max(14, Math.min(31, Number(source.maxSpanDays) || 14))
       });
       return {
         ...card,
