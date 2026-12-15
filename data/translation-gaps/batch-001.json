@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "generatedAt": "2026-12-15T00:33:24.686Z",
+  "generatedForDate": "2026-12-14",
+  "batch": 1,
+  "totalBatches": 1,
+  "entries": [
+    {
+      "id": "series-b63bfc3c86c048a1",
+      "dateValue": "2026-12-21T15:30",
+      "endDateValue": "2026-12-21T16:30",
+      "title": "Game Zone",
+      "description": "Do you want to demonstrate your skills, or just want to learn the basics?",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a67cb469943bdf31ea202ff",
+      "status": "missing",
+      "sourceFingerprint": "b1a6fc907c7b811be72b8b1234da0ce30eecdb2fe003683394df1ccb47b84f98",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b1c7f453b82b33b66204d29",
+      "dateValue": "2027-01-12T18:30",
+      "endDateValue": "2027-01-12T20:00:00",
+      "title": "Family Fun Night: Book Making",
+      "description": "Families with school-aged children (ages 5 - 14) get to create art, crafts, or participate in hands-on STEM activities.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b1c7f453b82b33b66204d29",
+      "status": "stale",
+      "sourceFingerprint": "2339797c2f5a70b3de02cf74a705571da19d475e7ab1eab2f68fb570f17286ad",
+      "priorTitleZh": "亲子欢乐夜：自制图书",
+      "priorDescriptionZh": "欢迎有 5–14 岁学龄儿童的家庭直接到场，一起参加美术、手工或 STEM 实践活动。冬春系列安排为一月 12 日兴趣月自制图书、二月 9 日情人节贺卡、三月 9 日 Silicon Valley Reads 冥想绘画、四月 6 日主题待定、五月 11 日亚裔美国人、夏威夷原住民和太平洋岛民传统月纸花环。"
+    },
+    {
+      "id": "series-513d4cfc97466353",
+      "dateValue": "2027-01-16T10:30",
+      "endDateValue": "2027-01-16T11:00:00",
+      "title": "Family Storytime",
+      "description": "Come sing, rhyme, and read stories with us!",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6a3313053e640a440019dd7f",
+      "status": "stale",
+      "sourceFingerprint": "3aafb6be032aeaf2dc0cf4a1737861622924af3325d535d341dac41f8ea831d8",
+      "priorTitleZh": "亲子故事时间",
+      "priorDescriptionZh": "一起来唱歌、念童谣、听故事。"
+    }
+  ]
+}
