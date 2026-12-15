@@ -29,6 +29,15 @@
       "status": "approved",
       "translationSource": "editorial-assistant-reviewed",
       "reviewedAt": "2026-12-14T17:00:00Z"
+    },
+    {
+      "id": "cupertino-ac575f1195fbfdb8",
+      "title": "Baer 铁匠铺现场演示",
+      "description": "到 McClellan Ranch Preserve 的历史铁匠铺看铁匠生火开炉、现场打铁，了解铁匠手艺和 Cupertino 的早期历史。",
+      "sourceFingerprint": "e176b4ebfa5789207ca79899e57c8898e4306b8212e46de82f62914c664e924b",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-15T00:28:20Z"
     }
   ]
 }

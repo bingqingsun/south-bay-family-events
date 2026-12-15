@@ -2770,5 +2770,53 @@
       { "id": "editorial-cmt-shrek-2027-02-28-1300", "dateValue": "2027-02-28T13:00" }
     ],
     "verifiedAt": "2026-12-14T17:00:00Z"
+  },
+  {
+    "id": "cupertino-ac575f1195fbfdb8",
+    "title": "Baer Blacksmith Shop Demonstrations",
+    "dateValue": "2026-12-26T11:00:00",
+    "endDateValue": "2027-04-17T15:00:00",
+    "description": "Visit the historic Baer Blacksmith Shop at McClellan Ranch Preserve to watch a blacksmith demonstrate the forge and learn about the craft and early Cupertino history.",
+    "sourceDescriptionRaw": "Cupertino's official event page lists ongoing blacksmith demonstrations at McClellan Ranch Preserve. A blacksmith fires the forge and demonstrates the craft while visitors learn about early Cupertino history. The event is tagged Kids & family and free to attend.",
+    "image": "https://www.cupertino.gov/files/assets/city/v/1/parks-and-recreation/images/mcclellan-ranch-preserve/historic-buildings/blacksmith-shop-1.jpg?dimension=pageimage&w=480",
+    "place": "McClellan Ranch Preserve",
+    "address": "22221 McClellan Road, Cupertino, CA 95014",
+    "city": "Cupertino",
+    "source": "City of Cupertino",
+    "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Baer-Blacksmith-Shop-Demonstrations",
+    "ageLabel": "Kids & family",
+    "ageSource": "City of Cupertino official event page",
+    "costStatus": "free",
+    "costLabel": "免费",
+    "costSource": "City of Cupertino official event page",
+    "costEvidence": "The official event snapshot lists the cost as free.",
+    "registrationStatus": "unknown",
+    "type": "learning",
+    "format": "program",
+    "sessions": [
+      {
+        "dateValue": "2026-12-26T11:00:00",
+        "endDateValue": "2026-12-26T15:00:00"
+      },
+      {
+        "dateValue": "2027-01-30T11:00:00",
+        "endDateValue": "2027-01-30T15:00:00"
+      },
+      {
+        "dateValue": "2027-02-27T11:00:00",
+        "endDateValue": "2027-02-27T15:00:00"
+      },
+      {
+        "dateValue": "2027-03-27T11:00:00",
+        "endDateValue": "2027-03-27T15:00:00"
+      },
+      {
+        "dateValue": "2027-04-17T11:00:00",
+        "endDateValue": "2027-04-17T15:00:00"
+      }
+    ],
+    "replaceExisting": true,
+    "replaceDateTime": true,
+    "verifiedAt": "2026-12-15T00:28:20Z"
   }
 ]
