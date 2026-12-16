@@ -6510,8 +6510,18 @@
     "redirectTarget": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115375000046",
     "linkEvidence": "GET succeeded and event identity matched.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "b6c44643f8dbe3fa129c61a8046d2932b2ae1b2e721842f0fa8656259f24205b"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "b6c44643f8dbe3fa129c61a8046d2932b2ae1b2e721842f0fa8656259f24205b",
+    "translations": {
+      "zh": {
+        "title": "《蜘蛛侠：崭新崭新的一天》",
+        "description": "在 CineLux Plaza 放映，影片分级为 PG13。",
+        "fingerprint": "b6c44643f8dbe3fa129c61a8046d2932b2ae1b2e721842f0fa8656259f24205b",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "midpen-9b63dff300806f96",
@@ -7979,8 +7989,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "fe347596f90a52a252f199ae9b5e9b7f4178e9169638101e5a973e4d0f404a37"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "fe347596f90a52a252f199ae9b5e9b7f4178e9169638101e5a973e4d0f404a37",
+    "translations": {
+      "zh": {
+        "title": "家庭电影俱乐部：《极地特快》",
+        "description": "现场将提供爆米花，也会为希望在电影放映期间安静活动的观众准备涂色纸。",
+        "fingerprint": "fe347596f90a52a252f199ae9b5e9b7f4178e9169638101e5a973e4d0f404a37",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6a55401ddee4ff5300c938aa",
@@ -52273,7 +52293,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "通过志愿服务抵扣罚款",
+        "description": "参加志愿服务，以每小时 20 的标准抵扣罚款，同时获得社区服务时数，帮助图书馆保持整洁、友好的环境。志愿者可能需要协助清洁馆藏资料、书架、家具和电脑，以及整理清洁儿童玩具。要求：必须能够参加完整的 60 分钟活动；未满 15 岁者必须与家长或监护人一起参加志愿服务；无需经验或特殊技能；图书馆将提供用品。名额有限。",
+        "fingerprint": "d6e260a4b9559f51d859988bbf620e874eb3366676acec7f8ef9b59638e8b20e",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b18bc6bf73c4c0284f5f88c",
@@ -52406,7 +52436,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "国际象棋俱乐部",
+        "description": "担任志愿者的高中国际象棋俱乐部成员将与孩子们对弈，并提供棋局点评和建议。现场提供棋子和棋盘。免费。",
+        "fingerprint": "0dd5d5f66c168ed68bfa96785205cbaabacb16a81a84b0777a00ab70f853f18b",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6a405c29c52cdc3600ed5ad8",
@@ -52538,7 +52578,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "宝莱坞舞蹈",
+        "description": "这项适合全家参加的活动向所有年龄段开放。跟随节奏舞动，学习新的舞蹈动作，感受充满活力的宝莱坞舞蹈世界。",
+        "fingerprint": "111712adc85594998a16b00de6e244e0d283067d8f89be53594084a23aba9264",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "barracuda-54803",
@@ -52626,7 +52676,7 @@
         "title": "San Jose Barracuda vs Eagles 冰球比赛",
         "description": "San Jose Barracuda 在 Tech CU Arena 主场迎战 Eagles。特别活动包括 Jurassic World、Frenzy 的生日庆祝，以及向前 2,000 名球迷赠送 Frenzy 毛绒玩偶。",
         "fingerprint": "46f1cbf520789c315450e366f51b7c35dd161fbd1f57209e93dd1ab555f05a19",
-        "translatedAt": "2026-12-16T17:26:06.566Z",
+        "translatedAt": "2026-12-16T20:16:30.542Z",
         "translationSource": "reviewed-batch",
         "status": "approved"
       }
@@ -59740,8 +59790,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "2339797c2f5a70b3de02cf74a705571da19d475e7ab1eab2f68fb570f17286ad"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "2339797c2f5a70b3de02cf74a705571da19d475e7ab1eab2f68fb570f17286ad",
+    "translations": {
+      "zh": {
+        "title": "亲子欢乐夜：自制图书",
+        "description": "有 5–14 岁学龄儿童的家庭可以创作艺术作品、制作手工或参加动手 STEM 活动。",
+        "fingerprint": "2339797c2f5a70b3de02cf74a705571da19d475e7ab1eab2f68fb570f17286ad",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-a2bd26f095f2a424",
@@ -61770,8 +61830,18 @@
     "redirectTarget": "https://paloalto.bibliocommons.com/events/6a3313053e640a440019dd7f",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "3aafb6be032aeaf2dc0cf4a1737861622924af3325d535d341dac41f8ea831d8"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "3aafb6be032aeaf2dc0cf4a1737861622924af3325d535d341dac41f8ea831d8",
+    "translations": {
+      "zh": {
+        "title": "亲子故事时间",
+        "description": "一起来唱歌、念童谣、读故事！",
+        "fingerprint": "3aafb6be032aeaf2dc0cf4a1737861622924af3325d535d341dac41f8ea831d8",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "thetech-223044ed7d1ff388",
@@ -62182,8 +62252,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "d4346c8e9aa6bfd9ff2dea6931f4540f77f64ec58f1410db0d8021b7c4039f9e"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "d4346c8e9aa6bfd9ff2dea6931f4540f77f64ec58f1410db0d8021b7c4039f9e",
+    "translations": {
+      "zh": {
+        "title": "Joss Lee 青少年故事工作坊：风暴、塞壬与独眼巨人——《奥德赛》与英雄之旅",
+        "description": "2027 年一月 16 日（周六），201 室。跟随特洛伊战争英雄奥德修斯的故事，看他如何在地中海漂泊 10 年，试图找到回家的路。",
+        "fingerprint": "d4346c8e9aa6bfd9ff2dea6931f4540f77f64ec58f1410db0d8021b7c4039f9e",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-de03ef300325d4c0",
@@ -62699,8 +62779,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "540901e95cfa78a6ca66c8c4456eae9beaaf0f8174e11c37a2de71dc7d455fd8"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "540901e95cfa78a6ca66c8c4456eae9beaaf0f8174e11c37a2de71dc7d455fd8",
+    "translations": {
+      "zh": {
+        "title": "成人及青少年艺术下午：3D 拼贴",
+        "description": "欢迎 13 岁及以上的读者在每月第 3 个周日参加不同的手工或艺术创作项目。",
+        "fingerprint": "540901e95cfa78a6ca66c8c4456eae9beaaf0f8174e11c37a2de71dc7d455fd8",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-5b2bcc9d188e0bb4",
@@ -63349,8 +63439,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "603d8c03cf7b2e1d73374e7ff777af5628f6b1fe578baf4ad232321f1096f46f"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "603d8c03cf7b2e1d73374e7ff777af5628f6b1fe578baf4ad232321f1096f46f",
+    "translations": {
+      "zh": {
+        "title": "Book Bugs 读书俱乐部：面向 2、3 年级学生",
+        "description": "你喜欢读书，并和其他孩子一起讨论读过的书吗？",
+        "fingerprint": "603d8c03cf7b2e1d73374e7ff777af5628f6b1fe578baf4ad232321f1096f46f",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6afc84ef4896360041d208ee",
@@ -63594,8 +63694,18 @@
     "redirectTarget": "https://paloalto.bibliocommons.com/events/6aee37c330b4d5b2f42c0da6",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "9c8b3e515e5daeda96e264412e5382638e25657363848d0a12aa092b611bbfc4"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "9c8b3e515e5daeda96e264412e5382638e25657363848d0a12aa092b611bbfc4",
+    "translations": {
+      "zh": {
+        "title": "青少年徽章制作快闪活动",
+        "description": "利用旧漫画制作独特的图案，或从头设计自己的作品。",
+        "fingerprint": "9c8b3e515e5daeda96e264412e5382638e25657363848d0a12aa092b611bbfc4",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "rss-6b1c7a2516b9173d3a5ab08d",
@@ -63668,8 +63778,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "dbcc0f08a395ca338f118dd3258f5301cb9986b0b3527433ad0fe14451e90b33"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "dbcc0f08a395ca338f118dd3258f5301cb9986b0b3527433ad0fe14451e90b33",
+    "translations": {
+      "zh": {
+        "title": "儿童艺术俱乐部：染色绘画",
+        "description": "冬春系列：\n一月 20 日：受 Richard Diebenkorn 启发的染色绘画\n二月 17 日：受 Grafton Tyler Brown 启发的层叠风景\n三月 17 日：受 Lyubov Popova 启发的表现性几何绘画\n四月 14 日：受 Don Freeman、Beth Krommes 和 Claudia McGehee 启发的刮画\n五月 19 日：受 Ruth Asawa 启发的金属丝雕塑。\n欢迎 5–14 岁儿童及陪同成人直接到场参加。",
+        "fingerprint": "dbcc0f08a395ca338f118dd3258f5301cb9986b0b3527433ad0fe14451e90b33",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-6dd5628d2589ccb8",
@@ -64967,8 +65087,18 @@
     "redirectTarget": "https://sccl.bibliocommons.com/events/6b1339987716d90049f25a33",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "736aecb1a64aeb5a712803253a594d0c059801cfe53b0ab2d33cf54c61bea365"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "736aecb1a64aeb5a712803253a594d0c059801cfe53b0ab2d33cf54c61bea365",
+    "translations": {
+      "zh": {
+        "title": "青少年《龙与地下城》俱乐部",
+        "description": "加入俱乐部须已参加一月 9 日（周六）的第 0 场活动，并承诺在 2027 年整个春季学期持续参与游戏。",
+        "fingerprint": "736aecb1a64aeb5a712803253a594d0c059801cfe53b0ab2d33cf54c61bea365",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "barracuda-54813",
@@ -66069,8 +66199,18 @@
     "redirectTarget": "https://sccl.bibliocommons.com/events/6b0f504d12cb57004509d03a",
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "d15e573edebdcddd3f842f49b9af74422e99147c0f0a6b7b0df32c7b7f10a21a"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "d15e573edebdcddd3f842f49b9af74422e99147c0f0a6b7b0df32c7b7f10a21a",
+    "translations": {
+      "zh": {
+        "title": "彩泥游戏时间（2–5 岁）",
+        "description": "玩彩泥可以帮助幼儿锻炼手部和手指肌肉，同时享受轻松且富有想象力的游戏。",
+        "fingerprint": "d15e573edebdcddd3f842f49b9af74422e99147c0f0a6b7b0df32c7b7f10a21a",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-60afaf0a968f82da",
@@ -74132,8 +74272,18 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "stale",
-    "translationSourceFingerprint": "83b73c0339f8e766808c25db84d6997cc348902d17baf70c460d1e6045363d15"
+    "translationStatus": "current",
+    "translationSourceFingerprint": "83b73c0339f8e766808c25db84d6997cc348902d17baf70c460d1e6045363d15",
+    "translations": {
+      "zh": {
+        "title": "周六 STEAM 实验室：扩散艺术！",
+        "description": "孩子们将使用墨水、水和咖啡滤纸创作色彩缤纷的扩散艺术，同时探索液体如何流动和混合的科学原理。",
+        "fingerprint": "83b73c0339f8e766808c25db84d6997cc348902d17baf70c460d1e6045363d15",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "nhl-2026021247",
@@ -76281,7 +76431,17 @@
     "linkEvidence": "GET returned 403; user-browser availability is not inferred.",
     "linkResolution": "canonical",
     "sessions": [],
-    "translationStatus": "missing"
+    "translationStatus": "current",
+    "translations": {
+      "zh": {
+        "title": "春日畅玩：周六 STEAM 实验室",
+        "description": "孩子们将混合玉米淀粉、硼砂、食用色素、胶水和水，制作自己的弹力球！",
+        "fingerprint": "56130059b8a2e68583b08a4f338d00a322450cce483b32acb108ccc16ae8fddc",
+        "translatedAt": "2026-12-16T20:16:00.495Z",
+        "translationSource": "chatgpt-reviewed",
+        "status": "approved"
+      }
+    }
   },
   {
     "id": "series-029a97da73c054f7",
