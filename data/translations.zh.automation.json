@@ -4622,6 +4622,17 @@
       "override": true
     },
     {
+      "id": "rss-6a405c29c52cdc3600ed5ad8",
+      "sourceFingerprint": "111712adc85594998a16b00de6e244e0d283067d8f89be53594084a23aba9264",
+      "title": "宝莱坞舞蹈",
+      "description": "这项适合全家参加的活动向所有年龄段开放。跟随节奏舞动，学习新的舞蹈动作，感受充满活力的宝莱坞舞蹈世界。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a405c29c52cdc3600ed5ad8"
+    },
+    {
       "id": "rss-6a405cd36db61d280098800c",
       "sourceFingerprint": "156cbea1de3ff909125b66755d7e89050265fc639f6fcd39bc60727e13a185c4",
       "title": "一起学钩针",
@@ -7824,12 +7835,12 @@
     },
     {
       "id": "rss-6ac5b316c6cddb004595e445",
-      "sourceFingerprint": "1ce9655f67ea58b4ab81663e86184fcf69cd9b4b04bfc4ba486376641fc9a9fd",
-      "title": "春日畅玩：周六 STEAM 实验室",
+      "sourceFingerprint": "83b73c0339f8e766808c25db84d6997cc348902d17baf70c460d1e6045363d15",
+      "title": "周六 STEAM 实验室：扩散艺术！",
       "description": "孩子们将使用墨水、水和咖啡滤纸创作色彩缤纷的扩散艺术，同时探索液体如何流动和混合的科学原理。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-16T06:15:50.922Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
       "sourceUrl": "https://paloalto.bibliocommons.com/events/6ac5b316c6cddb004595e445"
     },
@@ -10452,6 +10463,17 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b0df9dcdd9a8c0062772238"
     },
     {
+      "id": "rss-6b0e1a1cf73c4c0284f3ca0a",
+      "sourceFingerprint": "d6e260a4b9559f51d859988bbf620e874eb3366676acec7f8ef9b59638e8b20e",
+      "title": "通过志愿服务抵扣罚款",
+      "description": "参加志愿服务，以每小时 20 的标准抵扣罚款，同时获得社区服务时数，帮助图书馆保持整洁、友好的环境。志愿者可能需要协助清洁馆藏资料、书架、家具和电脑，以及整理清洁儿童玩具。要求：必须能够参加完整的 60 分钟活动；未满 15 岁者必须与家长或监护人一起参加志愿服务；无需经验或特殊技能；图书馆将提供用品。名额有限。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0e1a1cf73c4c0284f3ca0a"
+    },
+    {
       "id": "rss-6b0e2c38815fe002b5c5f477",
       "sourceFingerprint": "2f5ae4670e587ce101b6f82d4cf3c6294f696847d6f0e0d6e4846ec0fe6a88cf",
       "title": "Berryessa 分馆图书馆之友图书义卖",
@@ -10574,12 +10596,12 @@
     },
     {
       "id": "rss-6b0f102514ad16002cb78e04",
-      "sourceFingerprint": "431b4d1c905b965c6df9697addf63afb8b2ce50f482a1fa4f70af049c9b12b9b",
-      "title": "亲子电影俱乐部：《极地特快》",
-      "description": "现场提供爆米花。如果想在放映时安静地做其他活动，也有涂色纸。免费。",
+      "sourceFingerprint": "fe347596f90a52a252f199ae9b5e9b7f4178e9169638101e5a973e4d0f404a37",
+      "title": "家庭电影俱乐部：《极地特快》",
+      "description": "现场将提供爆米花，也会为希望在电影放映期间安静活动的观众准备涂色纸。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-12T22:17:33.924Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f102514ad16002cb78e04"
     },
@@ -10849,12 +10871,12 @@
     },
     {
       "id": "rss-6b146b0f14ad16002cb8b9a9",
-      "sourceFingerprint": "6e91a90516905b97039030d86e7a4246d6ff65fe8e56c9d2cd2b6b2ea97d9b8f",
+      "sourceFingerprint": "540901e95cfa78a6ca66c8c4456eae9beaaf0f8174e11c37a2de71dc7d455fd8",
       "title": "成人及青少年艺术下午：3D 拼贴",
-      "description": "如有演示，将在下午 3 点活动开始时进行；活动期间随时都有操作说明和工作人员解答问题。一月将使用种类繁多的材料创作 3 维拼贴作品。",
+      "description": "欢迎 13 岁及以上的读者在每月第 3 个周日参加不同的手工或艺术创作项目。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-15T06:15:46.767Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b146b0f14ad16002cb8b9a9"
     },
@@ -11002,6 +11024,17 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b18ba9d14ad16002cb97bb6"
     },
     {
+      "id": "rss-6b18bc6bf73c4c0284f5f88c",
+      "sourceFingerprint": "0dd5d5f66c168ed68bfa96785205cbaabacb16a81a84b0777a00ab70f853f18b",
+      "title": "国际象棋俱乐部",
+      "description": "担任志愿者的高中国际象棋俱乐部成员将与孩子们对弈，并提供棋局点评和建议。现场提供棋子和棋盘。免费。",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
+      "override": true,
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b18bc6bf73c4c0284f5f88c"
+    },
+    {
       "id": "rss-6b19a487c6bedf2beeee7eec",
       "sourceFingerprint": "dab3b45e6efbe4f4e4db52f449c91cb798d60bd5b60c1cc48206980a424e51db",
       "title": "Seven Trees Teens Reach 节日礼品包装",
@@ -11036,12 +11069,12 @@
     },
     {
       "id": "rss-6b19d2b2bc2a230033561810",
-      "sourceFingerprint": "7ae41a8d751b338a718d383a7f0e1fb5e89effa1bbaed7450c8aebb5b45d5a03",
+      "sourceFingerprint": "d4346c8e9aa6bfd9ff2dea6931f4540f77f64ec58f1410db0d8021b7c4039f9e",
       "title": "Joss Lee 青少年故事工作坊：风暴、塞壬与独眼巨人——《奥德赛》与英雄之旅",
       "description": "2027 年一月 16 日（周六），201 室。跟随特洛伊战争英雄奥德修斯的故事，看他如何在地中海漂泊 10 年，试图找到回家的路。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-15T06:15:46.767Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b19d2b2bc2a230033561810"
     },
@@ -11091,12 +11124,12 @@
     },
     {
       "id": "rss-6b1c7a2516b9173d3a5ab08d",
-      "sourceFingerprint": "0a01b1cb69beb5c6192951621693526257cb09f9c171cac69bef757521bba4f7",
+      "sourceFingerprint": "dbcc0f08a395ca338f118dd3258f5301cb9986b0b3527433ad0fe14451e90b33",
       "title": "儿童艺术俱乐部：染色绘画",
-      "description": "加入儿童艺术俱乐部，度过充满创意和乐趣的下午。\n冬春系列：\n一月 20 日：受 Richard Diebenkorn 启发的染色绘画\n二月 17 日：受 Grafton Tyler Brown 启发的层叠风景\n三月 17 日：受 Lyubov Popova 启发的表现性几何绘画\n四月 14 日：受 Don Freeman、Beth Krommes 和 Claudia McGehee 启发的刮画\n五月 19 日：受 Ruth Asawa 启发的金属丝雕塑。\n欢迎 5–14 岁儿童及陪同成人直接到场参加。",
+      "description": "冬春系列：\n一月 20 日：受 Richard Diebenkorn 启发的染色绘画\n二月 17 日：受 Grafton Tyler Brown 启发的层叠风景\n三月 17 日：受 Lyubov Popova 启发的表现性几何绘画\n四月 14 日：受 Don Freeman、Beth Krommes 和 Claudia McGehee 启发的刮画\n五月 19 日：受 Ruth Asawa 启发的金属丝雕塑。\n欢迎 5–14 岁儿童及陪同成人直接到场参加。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-15T06:15:46.767Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b1c7a2516b9173d3a5ab08d"
     },
@@ -11113,12 +11146,12 @@
     },
     {
       "id": "rss-6b1c7f453b82b33b66204d29",
-      "sourceFingerprint": "4a8676537fe67d0da6827ac83f0be0e61945a364543557aa5bfc25d15d67ac1c",
+      "sourceFingerprint": "2339797c2f5a70b3de02cf74a705571da19d475e7ab1eab2f68fb570f17286ad",
       "title": "亲子欢乐夜：自制图书",
-      "description": "欢迎直接到场，度过一个充满探索和乐趣的夜晚。有 5–14 岁学龄儿童的家庭可以创作艺术作品、制作手工或参加动手 STEM 活动。\n冬春系列：\n一月 12 日：兴趣爱好月自制图书\n二月 9 日：制作情人节卡片\n三月 9 日：Silicon Valley Reads 冥想绘画\n四月 6 日：待定\n五月 11 日：亚裔、夏威夷原住民及太平洋岛民（AANHPI）传统月纸花环制作。",
+      "description": "有 5–14 岁学龄儿童的家庭可以创作艺术作品、制作手工或参加动手 STEM 活动。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-15T06:15:46.767Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b1c7f453b82b33b66204d29"
     },
@@ -11212,12 +11245,12 @@
     },
     {
       "id": "rss-6b2096e8357d162f6abbcc8e",
-      "sourceFingerprint": "1840fe72396daf4dd36880cf02a5ccf8c49ecb0d7224f60b761c2bc4f142be92",
+      "sourceFingerprint": "603d8c03cf7b2e1d73374e7ff777af5628f6b1fe578baf4ad232321f1096f46f",
       "title": "Book Bugs 读书俱乐部：面向 2、3 年级学生",
-      "description": "读书会期间，我们将讨论书籍，并享受有趣的手工或活动。请到 Los Altos 图书馆儿童服务台或 Woodland 图书馆借阅一本活动用书。",
+      "description": "你喜欢读书，并和其他孩子一起讨论读过的书吗？",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-15T06:15:46.767Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b2096e8357d162f6abbcc8e"
     },
@@ -11264,6 +11297,17 @@
       "reviewedAt": "2026-12-16T06:15:50.922Z",
       "override": true,
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b21e2f3d1d542002cce298b"
+    },
+    {
+      "id": "rss-6b22184d89c5d52f83609618",
+      "sourceFingerprint": "56130059b8a2e68583b08a4f338d00a322450cce483b32acb108ccc16ae8fddc",
+      "title": "春日畅玩：周六 STEAM 实验室",
+      "description": "孩子们将混合玉米淀粉、硼砂、食用色素、胶水和水，制作自己的弹力球！",
+      "status": "approved",
+      "translationSource": "chatgpt-reviewed",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
+      "override": true,
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b22184d89c5d52f83609618"
     },
     {
       "id": "santana-1e262fd207a0b97d",
@@ -11531,12 +11575,12 @@
     },
     {
       "id": "series-32a14599d6424927",
-      "sourceFingerprint": "fe99d843dbc9f67caf75f6a53c335d5c5cc5ce7fbd7d0d11e136952056f59fb9",
+      "sourceFingerprint": "9c8b3e515e5daeda96e264412e5382638e25657363848d0a12aa092b611bbfc4",
       "title": "青少年徽章制作快闪活动",
-      "description": "放学后来青少年专区制作徽章吧！",
+      "description": "利用旧漫画制作独特的图案，或从头设计自己的作品。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-15T06:15:46.767Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
       "sourceUrl": "https://paloalto.bibliocommons.com/events/6aee37c330b4d5b2f42c0da6"
     },
@@ -11575,12 +11619,12 @@
     },
     {
       "id": "series-44855dcb96393a58",
-      "sourceFingerprint": "7a4217e8eb1e0cc02703ba372935182bed6b6f3438cc403a443fb9826b7f4bcd",
+      "sourceFingerprint": "736aecb1a64aeb5a712803253a594d0c059801cfe53b0ab2d33cf54c61bea365",
       "title": "青少年《龙与地下城》俱乐部",
-      "description": "如希望在有空缺名额或其他《龙与地下城》活动时收到通知，请联系青少年馆员 Hannah Clement，邮箱为 hannah.clement@lib.sccgov.org。青少年《龙与地下城》俱乐部今天将举行聚会。",
+      "description": "加入俱乐部须已参加一月 9 日（周六）的第 0 场活动，并承诺在 2027 年整个春季学期持续参与游戏。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-16T06:15:50.922Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b1339987716d90049f25a33"
     },
@@ -11641,12 +11685,12 @@
     },
     {
       "id": "series-513d4cfc97466353",
-      "sourceFingerprint": "fe69e3b7d38fcee1deead79e51dcc37111e17a762e9de86deafbe61216f2e925",
+      "sourceFingerprint": "3aafb6be032aeaf2dc0cf4a1737861622924af3325d535d341dac41f8ea831d8",
       "title": "亲子故事时间",
       "description": "一起来唱歌、念童谣、读故事！",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-15T06:15:46.767Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
       "sourceUrl": "https://paloalto.bibliocommons.com/events/6a3313053e640a440019dd7f"
     },
@@ -11685,14 +11729,14 @@
     },
     {
       "id": "series-60845ad2da8df525",
-      "sourceFingerprint": "d27744c227c40181def3e26d9247c7c8020d3cab22e9f8d1ef52a9c706cb8671",
-      "title": "《蜘蛛侠：崭新的一天》",
-      "description": "在 CineLux Morgan Hill 放映，影片分级为 PG13。",
+      "sourceFingerprint": "b6c44643f8dbe3fa129c61a8046d2932b2ae1b2e721842f0fa8656259f24205b",
+      "title": "《蜘蛛侠：崭新崭新的一天》",
+      "description": "在 CineLux Plaza 放映，影片分级为 PG13。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-15T00:27:46.118Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
-      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-tennant-station/tickets/278166000371"
+      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-plaza-cafe-lounge/tickets/115375000046"
     },
     {
       "id": "series-60afaf0a968f82da",
@@ -12213,12 +12257,12 @@
     },
     {
       "id": "series-d088dd0843ee48fa",
-      "sourceFingerprint": "b6e030fcaf83c8cd7180618b5b24f769a2f0f4c86b07a6024ab11e577ee1092a",
+      "sourceFingerprint": "d15e573edebdcddd3f842f49b9af74422e99147c0f0a6b7b0df32c7b7f10a21a",
       "title": "彩泥游戏时间（2–5 岁）",
-      "description": "一起捏、压、滚、切、盖印、塑形，探索彩泥的更多玩法！",
+      "description": "玩彩泥可以帮助幼儿锻炼手部和手指肌肉，同时享受轻松且富有想象力的游戏。",
       "status": "approved",
       "translationSource": "chatgpt-reviewed",
-      "reviewedAt": "2026-12-16T06:15:50.922Z",
+      "reviewedAt": "2026-12-16T20:16:00.495Z",
       "override": true,
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b0f504d12cb57004509d03a"
     },
