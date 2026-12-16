@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "auditedForDate": "2026-12-15",
+  "auditedForDate": "2026-12-16",
   "horizonDays": 90,
   "coverage": [
     {
@@ -8,16 +8,16 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?audiences=5b28181c4727c7344c796675%2C5b28181c4727c7344c796676%2C5b28181c4727c7344c796677%2C5b28181c4727c7344c796678%2C5b28181c4727c7344c796679%2C5b28181c4727c7344c79667a%2C5b2a5dcb2c1d736b168c62ac",
       "status": "ok",
-      "next60Days": 142,
-      "next90Days": 144
+      "next60Days": 141,
+      "next90Days": 143
     },
     {
       "source": "San José Public Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events",
       "status": "ok",
-      "next60Days": 165,
-      "next90Days": 165
+      "next60Days": 167,
+      "next90Days": 167
     },
     {
       "source": "Palo Alto City Library",
@@ -277,7 +277,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 42,
+  "translationGaps": 16,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -508,12 +508,12 @@
     {
       "kind": "ticket-review",
       "source": "San Jose Holiday Lights 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 35 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 36 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Lights",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 35 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 36 days ago."
     },
     {
       "kind": "ticket-review",
@@ -523,12 +523,12 @@
     {
       "kind": "ticket-review",
       "source": "A Christmas Carol 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.svshakespeare.org/carol). Last verified 18 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.svshakespeare.org/carol). Last verified 19 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "A Magical Cirque Christmas",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/magical-cirque-christmas). Last verified 27 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/magical-cirque-christmas). Last verified 28 days ago."
     },
     {
       "kind": "ticket-review",
@@ -543,42 +543,42 @@
     {
       "kind": "ticket-review",
       "source": "White Christmas – South Valley Civic Theatre",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.ticketor.com/svct/Tickets/white-christmas-371533). Last verified 0 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.ticketor.com/svct/Tickets/white-christmas-371533). Last verified 1 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Candy Cottages",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.active.com/san-jose-ca/classes/holiday-candy-cottages-2026-111241565). Last verified 0 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.active.com/san-jose-ca/classes/holiday-candy-cottages-2026-111241565). Last verified 1 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Weekend Farm Tour",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/). Last verified 0 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/). Last verified 1 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Snow Queen",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://tickets.mvcpa.com/eventperformances.asp?evt=805). Last verified 0 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://tickets.mvcpa.com/eventperformances.asp?evt=805). Last verified 1 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Feast at Gilroy Gardens",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/#holiday-feast). Last verified 14 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/#holiday-feast). Last verified 15 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "New Year's Eve Celebration at Gilroy Gardens",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 14 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 15 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Alice in Wonderland Jr.",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cmtsj.org/alice-in-wonderland/). Last verified 18 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cmtsj.org/alice-in-wonderland/). Last verified 19 days ago."
     },
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "42 current translations require review in data/translation-gaps/."
+      "detail": "16 current translations require review in data/translation-gaps/."
     }
   ]
 }
