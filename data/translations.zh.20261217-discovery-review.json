@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official organizer discovery review on December 17, 2026",
+  "entries": [
+    {
+      "id": "editorial-cdm-three-kings-day-2027-01-09",
+      "title": "Children's Discovery Museum 三王节庆典",
+      "description": "全家可欣赏现场流浪乐队与民俗舞蹈表演，和三王见面互动，参加艺术手作，并品尝传统三王节面包。",
+      "sourceFingerprint": "1c03d6ba3d48044856e064a818b40ed65755210bdedf2930105961e373423370",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-17T16:20:00Z"
+    },
+    {
+      "id": "editorial-hidden-villa-dig-in-2027",
+      "title": "Dig In! 青少年可持续农业探索课程",
+      "description": "青少年将在 Hidden Villa 参加六次动手实践的课后课程，探索可持续农业、土地管理和动物照护等职业方向。",
+      "sourceFingerprint": "015b3035377782010e365d5cf52d27b06d1d58b1d8a0f1199d549a5dfe278c04",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-17T16:20:00Z"
+    }
+  ]
+}

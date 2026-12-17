@@ -3411,5 +3411,89 @@
     ],
     "ageLabel": "Children and families",
     "ageSource": "https://www.chcp.org/event-6918749"
+  },
+  {
+    "id": "editorial-cdm-three-kings-day-2027-01-09",
+    "title": "El Día de los Tres Reyes Magos – Children's Discovery Museum",
+    "dateValue": "2027-01-09T10:00",
+    "endDateValue": "2027-01-09T15:00",
+    "description": "Celebrate Three Kings Day with live mariachi and folklórico performances, a Three Kings meet-and-greet, hands-on art and a Rosca de Reyes tasting.",
+    "sourceDescriptionRaw": "Children's Discovery Museum of San Jose lists its El Día de los Tres Reyes Magos special event on Saturday, January 9, 2027 from 10 a.m. to 3 p.m. Families are invited to live singing and dance performances, a Three Kings meet-and-greet, hands-on art activities and a Rosca de Reyes tasting. The museum's official pricing page lists current admission and its FAQ recommends advance tickets for busier days.",
+    "place": "Children's Discovery Museum of San Jose",
+    "address": "180 Woz Way, San Jose, CA 95110",
+    "city": "San Jose",
+    "source": "Children's Discovery Museum of San Jose",
+    "url": "https://www.cdm.org/event/el-dia-de-los-tres-reyes-magos/",
+    "ageLabel": "Kids and families; all museum visitors require a ticket, including free infant tickets",
+    "ageSource": "Children's Discovery Museum official event page and FAQ",
+    "costStatus": "paid",
+    "costLabel": "成人及 1–17 岁儿童 $22；60 岁以上 $20；1 岁以下及会员免费",
+    "costSource": "Children's Discovery Museum official Hours & Pricing page",
+    "costEvidence": "Current museum admission is $22 for adults and ages 1–17, $20 for seniors 60+, and free for infants under 1 and members; the event page does not list an additional event fee.",
+    "registrationStatus": "recommended",
+    "registrationSource": "Children's Discovery Museum official ticket page and FAQ",
+    "registrationEvidence": "Advance museum tickets are currently available and recommended for busier days, but they are not required; the museum does not publish a separate event on-sale time.",
+    "type": "community",
+    "format": "festival",
+    "verifiedAt": "2026-12-17T16:20:00Z"
+  },
+  {
+    "id": "editorial-hidden-villa-dig-in-2027",
+    "title": "Dig In! Teen Sustainability & Agriculture Program",
+    "dateValue": "2027-01-25T15:30",
+    "endDateValue": "2027-01-25T17:00",
+    "description": "Teens explore careers in sustainable agriculture, land management and animal care through six hands-on after-school sessions at Hidden Villa.",
+    "sourceDescriptionRaw": "Hidden Villa's official program page lists Dig In! as a six-session after-school program for ages 13–17, meeting Mondays from 3:30–5 p.m. on January 25, February 1, February 8, February 22, March 1 and March 8, 2027. The full course costs $180, service hours are available, and the registration page currently shows student spaces available.",
+    "place": "Hidden Villa",
+    "address": "26870 Moody Rd, Los Altos Hills, CA 94022",
+    "city": "Los Altos Hills",
+    "source": "Hidden Villa",
+    "url": "https://www.hiddenvilla.org/programs/catalog/573-dig-in/region-HV/",
+    "ageLabel": "Ages 13–17",
+    "ageSource": "Hidden Villa official program page",
+    "ageMin": 13,
+    "ageMax": 17,
+    "costStatus": "paid",
+    "costLabel": "$180 / 6 次课程",
+    "costSource": "Hidden Villa official program page",
+    "costEvidence": "The official page lists $180 including tax for the six-session program.",
+    "registrationStatus": "required",
+    "registrationSource": "Hidden Villa official program registration page",
+    "registrationEvidence": "The official registration page currently shows student spaces available and an active Register link; a separate on-sale date is not published.",
+    "type": "learning",
+    "format": "workshop",
+    "sessions": [
+      {
+        "id": "editorial-hidden-villa-dig-in-2027-01-25",
+        "dateValue": "2027-01-25T15:30",
+        "endDateValue": "2027-01-25T17:00"
+      },
+      {
+        "id": "editorial-hidden-villa-dig-in-2027-02-01",
+        "dateValue": "2027-02-01T15:30",
+        "endDateValue": "2027-02-01T17:00"
+      },
+      {
+        "id": "editorial-hidden-villa-dig-in-2027-02-08",
+        "dateValue": "2027-02-08T15:30",
+        "endDateValue": "2027-02-08T17:00"
+      },
+      {
+        "id": "editorial-hidden-villa-dig-in-2027-02-22",
+        "dateValue": "2027-02-22T15:30",
+        "endDateValue": "2027-02-22T17:00"
+      },
+      {
+        "id": "editorial-hidden-villa-dig-in-2027-03-01",
+        "dateValue": "2027-03-01T15:30",
+        "endDateValue": "2027-03-01T17:00"
+      },
+      {
+        "id": "editorial-hidden-villa-dig-in-2027-03-08",
+        "dateValue": "2027-03-08T15:30",
+        "endDateValue": "2027-03-08T17:00"
+      }
+    ],
+    "verifiedAt": "2026-12-17T16:20:00Z"
   }
 ]
