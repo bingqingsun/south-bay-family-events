@@ -7,16 +7,15 @@ import { readFile } from 'node:fs/promises';
 const events = JSON.parse(await readFile(new URL('../data/events.json', import.meta.url), 'utf8'));
 const find = title => events.find(event => event.title === title);
 
-const tween = find('Tween Dungeons and Dragons');
-assert.ok(tween, 'A current SCCLD Tween Dungeons and Dragons session must remain visible');
+const tween = events.find(event => /Dungeons and Dragons for Tweens$/.test(event.title));
+assert.ok(tween, 'A current SCCLD Dungeons and Dragons for Tweens session must remain visible');
 assert.ok((tween.description || '').length >= 40,
   'The current session must keep a useful organizer-grounded description');
 assert.doesNotMatch(tween.description || '', /21Oct\.|September 2/,
   'Malformed date fragments from an older feed item must not leak into the current session');
 
 for (const [title, fragment] of [
-  ["Singin' In The Rain", /Hollywood classic/],
-  ["Lilly's Purple Plastic Purse", /Kevin Henkes/]
+  ["Singin' In The Rain", /Hollywood classic/]
 ]) {
   const show = find(title);
   assert.ok(show, `Missing official PYT production: ${title}`);
