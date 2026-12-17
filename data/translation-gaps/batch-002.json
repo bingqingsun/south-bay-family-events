@@ -1,37 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-17T16:19:11.434Z",
+  "generatedAt": "2026-12-17T16:21:04.922Z",
   "generatedForDate": "2026-12-17",
   "batch": 2,
   "totalBatches": 2,
   "entries": [
-    {
-      "id": "rss-6acefb46a85a2c00337f6201",
-      "dateValue": "2027-01-16T15:30",
-      "endDateValue": "2027-01-16T17:00",
-      "title": "Open Sewing Studio",
-      "description": "nbsp;Open Sewing Studio is a space for both beginners looking to learn as well as experienced sewists looking for the time and space to work on their project.",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6acefb46a85a2c00337f6201",
-      "status": "missing",
-      "sourceFingerprint": "0ebe05db90d06836ba3929a1ef6eef1ba281cba53e260c4a3d799901d8195310",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b231bf53c44772f5f56b9ca",
-      "dateValue": "2027-01-17T14:30",
-      "endDateValue": "2027-01-17T15:30",
-      "title": "Secret Rainbows: Color Chemistry for Kids",
-      "description": "Using a real lab technique called paper chromatography, young scientists will experiment with color mixing and turn their colorful science experiments into chromatography butterflies or flowers to take home.\\nRecommended for ages 5+, all ages welcome with an adult.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b231bf53c44772f5f56b9ca",
-      "status": "missing",
-      "sourceFingerprint": "f5dff8b0b65d8640787656a05490d45205f82289ee9c7cd6ba60888803c9e23d",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6b146b0f14ad16002cb8b9a9",
       "dateValue": "2027-01-17T15:00",
@@ -202,9 +176,35 @@
       "priorDescriptionZh": "有 5–14 岁学龄儿童的家庭可一起做美术手工，或参加动手 STEM 活动。"
     },
     {
+      "id": "rss-6aceffd4ebad220045453a87",
+      "dateValue": "2027-02-13T15:00",
+      "endDateValue": "2027-02-13T17:00",
+      "title": "Community Threads: Lunar New Year Felt Goat",
+      "description": "We will be onlynbsp;hand sewing in this workshop.nbsp;nbsp;Open to teens and adults only.Workshop suitable for the advanced beginner, intermediate, or advanced sewist.",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6aceffd4ebad220045453a87",
+      "status": "stale",
+      "sourceFingerprint": "1af9bc5340e748ae0f1a33add48aa46dbb88bff21fb694771fd8ab69ad590eb7",
+      "priorTitleZh": "社区手工：新年羊毛毡小羊",
+      "priorDescriptionZh": "动手制作农历新年主题的羊毛毡小羊。"
+    },
+    {
+      "id": "rss-6b1c7a2516b9173d3a5ab08f",
+      "dateValue": "2027-02-17T15:30",
+      "endDateValue": "2027-02-17T17:00",
+      "title": "Kids Art Club: Layered Landscapes",
+      "description": "Join us for a fun afternoon of creativity with the Kids Art Club.\\nWinter/Spring series:\\nJan 20 - Stain Painting inspired by Richard Diebenkorn\\nFeb 17 - Layered Landscapes inspired by Grafton Tyler Brown\\nMar 17 - Expressive Geometric Drawingnbsp;inspired by Lyubov Popova\\nApr 14 - Scratch Art inspired by Don Freeman, Beth Krommes, and Claudia McGeheeMay 19 - Wire Sculptures inspired by Ruth Asawa\\nThis is a drop-in program for children ages 5 - 14 and their adults.\\n",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b1c7a2516b9173d3a5ab08f",
+      "status": "stale",
+      "sourceFingerprint": "0f75e6858ab6ccf0aa363fe1960b961b5bfb4253c6ec2ad26fb56b6029540ef3",
+      "priorTitleZh": "儿童艺术俱乐部：层叠风景",
+      "priorDescriptionZh": "冬春系列：一月 20 日，受 Richard Diebenkorn 启发的染色绘画。二月 17 日，受 Grafton Tyler Brown 启发的层叠风景。三月 17 日，受 Lyubov Popova 启发的表现性几何绘画。四月 14 日，受 Don Freeman、Beth Krommes 和 Claudia McGehee 启发的刮画。五月 19 日，受 Ruth Asawa 启发的金属丝雕塑。欢迎 5–14 岁儿童及陪同成人直接到场。"
+    },
+    {
       "id": "rss-6b231c93d077fa53124139bc",
       "dateValue": "2027-02-19T16:00",
-      "endDateValue": "2027-02-19T17:30:00",
+      "endDateValue": "2027-02-19T17:30",
       "title": "Teen Block Printing Workshop",
       "description": "Carve your own block or make use of a number of precarved and commercial stamps to make greeting cards, bookmarks or tote bags.",
       "source": "Santa Clara County Library District",
@@ -224,6 +224,19 @@
       "sourceUrl": "https://paloalto.bibliocommons.com/events/6b22edff23dab54f9924a208",
       "status": "missing",
       "sourceFingerprint": "d81b165c56fe34a1d3427c38975db96bb23718192e7575c109d9893aae9b76eb",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b233f81d1d542002cce659c",
+      "dateValue": "2027-03-18T18:30",
+      "endDateValue": "2027-03-18T20:00:00",
+      "title": "Karaoke Night",
+      "description": "We'll have a list of song suggestions by women artists, but you can sing any song you'd like!",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b233f81d1d542002cce659c",
+      "status": "missing",
+      "sourceFingerprint": "68ec5880393e059f23bc67590854661120b821dbdfdde463d7f016465db86a2b",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },

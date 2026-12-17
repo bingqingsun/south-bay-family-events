@@ -1,7 +1,7 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-17T16:19:11.434Z",
+  "generatedAt": "2026-12-17T16:21:04.922Z",
   "generatedForDate": "2026-12-17",
   "batch": 1,
   "totalBatches": 2,
@@ -33,19 +33,6 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b0f5ee2f73c4c0284f40ef1",
-      "dateValue": "2026-12-21",
-      "endDateValue": "2026-12-27T23:59:59",
-      "title": "Winter Grab and Go Craft for Adults and Teens: Watercolor Postcard",
-      "description": "Week 1: Watercolor Postcard This kit contains the supplies to make your own hand-painted watercolor postcard to send to a loved one and make their winter a little brighter.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0f5ee2f73c4c0284f40ef1",
-      "status": "stale",
-      "sourceFingerprint": "310aa0989f178b51ed03f005236799ec695b4d33832d3e7bb693799ecb3856fc",
-      "priorTitleZh": "成人及青少年冬季自取手工包：水彩明信片",
-      "priorDescriptionZh": "第 1 周：水彩明信片。材料包包含制作手绘水彩明信片所需的用品，可将明信片寄给亲友，为他们的冬日增添一点亮色。"
-    },
-    {
       "id": "rss-6b19b4ba23be962fea18badf",
       "dateValue": "2026-12-23T10:30",
       "endDateValue": "2026-12-23T11:30",
@@ -61,13 +48,13 @@
     {
       "id": "series-a4c6149d260f17f6",
       "dateValue": "2026-12-23T11:00",
-      "endDateValue": "2026-12-23T12:30",
+      "endDateValue": "2026-12-23T12:30:00",
       "title": "Playdates for Children and Their Caregivers",
-      "description": "Kids get to practice early social skills like sharing, taking turns, imitation of play, and joint attentionnbsp;while caregivers get a chance to connect.",
+      "description": "Kids get to practice early social skills like sharing, taking turns, imitation of play, and joint attention while caregivers get a chance to connect.",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a347d087550c8bf9f5e64a8",
       "status": "stale",
-      "sourceFingerprint": "716c9989506c4bdffea4dc4d66eec677820656879e3ec66a4fdee541008fa60c",
+      "sourceFingerprint": "0fe73372fc93e9b158b78ca25bac466f6fd13603d19811dcdeb9aec0cb6ff055",
       "priorTitleZh": "儿童与照护者玩伴聚会",
       "priorDescriptionZh": "孩子在互动游戏中学习分享、轮流和合作，照护者也可以与其他家庭建立联系。"
     },
@@ -525,6 +512,19 @@
       "sourceFingerprint": "7ae41a8d751b338a718d383a7f0e1fb5e89effa1bbaed7450c8aebb5b45d5a03",
       "priorTitleZh": "Joss Lee 青少年故事工作坊：风暴、塞壬与独眼巨人——《奥德赛》与英雄之旅",
       "priorDescriptionZh": "2027 年一月 16 日（周六），201 室。跟随特洛伊战争英雄奥德修斯的故事，看他如何在地中海漂泊 10 年，试图找到回家的路。"
+    },
+    {
+      "id": "rss-6b231bf53c44772f5f56b9ca",
+      "dateValue": "2027-01-17T14:30",
+      "endDateValue": "2027-01-17T15:30",
+      "title": "Secret Rainbows: Color Chemistry for Kids",
+      "description": "Using a real lab technique called paper chromatography, young scientists will experiment with color mixing and turn their colorful science experiments into chromatography butterflies or flowers to take home.\\nRecommended for ages 5+, all ages welcome with an adult.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b231bf53c44772f5f56b9ca",
+      "status": "missing",
+      "sourceFingerprint": "f5dff8b0b65d8640787656a05490d45205f82289ee9c7cd6ba60888803c9e23d",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
     }
   ]
 }
