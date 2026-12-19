@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "auditedForDate": "2026-12-18",
+  "auditedForDate": "2026-12-19",
   "horizonDays": 90,
   "coverage": [
     {
@@ -8,8 +8,8 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?audiences=5b28181c4727c7344c796675%2C5b28181c4727c7344c796676%2C5b28181c4727c7344c796677%2C5b28181c4727c7344c796678%2C5b28181c4727c7344c796679%2C5b28181c4727c7344c79667a%2C5b2a5dcb2c1d736b168c62ac",
       "status": "ok",
-      "next60Days": 133,
-      "next90Days": 136
+      "next60Days": 140,
+      "next90Days": 142
     },
     {
       "source": "San José Public Library",
@@ -63,7 +63,7 @@
       "source": "Happy Hollow Park & Zoo",
       "method": "happyhollow",
       "feedUrl": "https://happyhollow.org/events/",
-      "status": "ok",
+      "status": "failed",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -80,8 +80,8 @@
       "method": "filoli",
       "feedUrl": "https://filoli.org/whats-on/events/",
       "status": "ok",
-      "next60Days": 4,
-      "next90Days": 4
+      "next60Days": 3,
+      "next90Days": 3
     },
     {
       "source": "Montalvo Arts Center",
@@ -104,8 +104,8 @@
       "method": "tribe",
       "feedUrl": "https://www.hiller.org/wp-json/tribe/events/v1/events?per_page=50",
       "status": "ok",
-      "next60Days": 14,
-      "next90Days": 19
+      "next60Days": 13,
+      "next90Days": 18
     },
     {
       "source": "CuriOdyssey",
@@ -127,7 +127,7 @@
       "source": "Santa Clara County Parks",
       "method": "search-only",
       "feedUrl": "",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -135,7 +135,7 @@
       "source": "City of San José",
       "method": "search-only",
       "feedUrl": "",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -151,7 +151,7 @@
       "source": "City of Mountain View",
       "method": "search-only",
       "feedUrl": "",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -167,7 +167,7 @@
       "source": "Santa Clara Community Calendar",
       "method": "search-only",
       "feedUrl": "",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -176,14 +176,14 @@
       "method": "official-venue-calendar",
       "feedUrl": "https://www.environmentalvolunteers.org/events/",
       "status": "ok",
-      "next60Days": 6,
-      "next90Days": 6
+      "next60Days": 5,
+      "next90Days": 5
     },
     {
       "source": "Hidden Villa",
       "method": "search-only",
       "feedUrl": "https://www.hiddenvilla.org/programs/individuals-families/",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 2,
       "next90Days": 2
     },
@@ -191,7 +191,7 @@
       "source": "Bayer Ballet",
       "method": "search-only",
       "feedUrl": "https://www.bayerballet.com/onstage",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 1,
       "next90Days": 1
     },
@@ -199,7 +199,7 @@
       "source": "Mountain View Center for the Performing Arts",
       "method": "search-only",
       "feedUrl": "https://tickets.mvcpa.com/",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -207,7 +207,7 @@
       "source": "Billy Jones Wildcat Railroad",
       "method": "search-only",
       "feedUrl": "https://www.bjwrr.org/calendar",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 1,
       "next90Days": 1
     },
@@ -215,7 +215,7 @@
       "source": "Campbell Museums",
       "method": "search-only",
       "feedUrl": "https://www.campbellmuseums.com/events-main",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 1,
       "next90Days": 1
     },
@@ -223,9 +223,9 @@
       "source": "South Valley Civic Theatre",
       "method": "search-only",
       "feedUrl": "https://www.svct.org/",
-      "status": "ok",
-      "next60Days": 1,
-      "next90Days": 1
+      "status": "not run",
+      "next60Days": 0,
+      "next90Days": 0
     },
     {
       "source": "Santa Clara County Fairgrounds",
@@ -247,7 +247,7 @@
       "source": "BigBang Artwork",
       "method": "search-only",
       "feedUrl": "https://bigbangartwork.org/event-home-en/",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 1,
       "next90Days": 1
     },
@@ -255,7 +255,7 @@
       "source": "Cupertino Symphonic Band",
       "method": "search-only",
       "feedUrl": "https://www.cupertinosymphonicband.org/",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 1,
       "next90Days": 1
     },
@@ -263,7 +263,7 @@
       "source": "Alameda County Library",
       "method": "search-only",
       "feedUrl": "https://aclibrary.bibliocommons.com/v2/events",
-      "status": "ok",
+      "status": "not run",
       "next60Days": 1,
       "next90Days": 1
     },
@@ -277,7 +277,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 91,
+  "translationGaps": 128,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -304,24 +304,6 @@
       "url": "https://www.svshakespeare.org/carol"
     },
     {
-      "title": "North Pole Nights",
-      "dateValue": "2026-12-18T17:00:00+00:00",
-      "registrationStatus": "required",
-      "url": "https://www.gilroygardens.org/holiday/"
-    },
-    {
-      "title": "Join-A-Ranger: Night Hike and Flashlight Tour",
-      "dateValue": "2026-12-18T18:00:00",
-      "registrationStatus": "required",
-      "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Join-A-Ranger-Night-Hike-and-Flashlight-Tour"
-    },
-    {
-      "title": "White Christmas – South Valley Civic Theatre",
-      "dateValue": "2026-12-18T20:00",
-      "registrationStatus": "required",
-      "url": "https://www.ticketor.com/svct/Tickets/white-christmas-371533"
-    },
-    {
       "title": "Holiday Candy Cottages",
       "dateValue": "2026-12-19",
       "registrationStatus": "required",
@@ -340,6 +322,12 @@
       "url": "https://tickets.mvcpa.com/eventperformances.asp?evt=805"
     },
     {
+      "title": "North Pole Nights",
+      "dateValue": "2026-12-19T13:00:00+00:00",
+      "registrationStatus": "required",
+      "url": "https://www.gilroygardens.org/holiday/"
+    },
+    {
       "title": "Holiday Feast at Gilroy Gardens",
       "dateValue": "2026-12-19T17:00",
       "registrationStatus": "required",
@@ -350,6 +338,12 @@
       "dateValue": "2026-12-31T16:00",
       "registrationStatus": "required",
       "url": "https://www.gilroygardens.org/new-years-eve/"
+    },
+    {
+      "title": "Join-A-Ranger: Night Hike and Flashlight Tour",
+      "dateValue": "2027-01-15T18:00:00",
+      "registrationStatus": "required",
+      "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Join-A-Ranger-Night-Hike-and-Flashlight-Tour"
     },
     {
       "title": "Little Snowflakes: A Frozen Sensory Adventure",
@@ -395,6 +389,11 @@
     }
   ],
   "alerts": [
+    {
+      "kind": "source-health",
+      "source": "Happy Hollow Park & Zoo",
+      "detail": "The operation was aborted due to timeout"
+    },
     {
       "kind": "coverage-review",
       "source": "Happy Hollow Park & Zoo",
@@ -491,6 +490,11 @@
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
     },
     {
+      "kind": "coverage-review",
+      "source": "South Valley Civic Theatre",
+      "detail": "No published events in the next 60 days; check the official calendar."
+    },
+    {
       "kind": "search-only",
       "source": "BigBang Artwork",
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
@@ -508,12 +512,12 @@
     {
       "kind": "ticket-review",
       "source": "San Jose Holiday Lights 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 38 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 39 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Lights",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 38 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 39 days ago."
     },
     {
       "kind": "ticket-review",
@@ -523,7 +527,22 @@
     {
       "kind": "ticket-review",
       "source": "A Christmas Carol 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.svshakespeare.org/carol). Last verified 21 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.svshakespeare.org/carol). Last verified 22 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Holiday Candy Cottages",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.active.com/san-jose-ca/classes/holiday-candy-cottages-2026-111241565). Last verified 4 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Weekend Farm Tour",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/). Last verified 4 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Snow Queen",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://tickets.mvcpa.com/eventperformances.asp?evt=805). Last verified 4 days ago."
     },
     {
       "kind": "ticket-review",
@@ -532,63 +551,38 @@
     },
     {
       "kind": "ticket-review",
-      "source": "Join-A-Ranger: Night Hike and Flashlight Tour",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Join-A-Ranger-Night-Hike-and-Flashlight-Tour). Last verified -1 days ago."
-    },
-    {
-      "kind": "ticket-review",
-      "source": "White Christmas – South Valley Civic Theatre",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.ticketor.com/svct/Tickets/white-christmas-371533). Last verified 3 days ago."
-    },
-    {
-      "kind": "ticket-review",
-      "source": "Holiday Candy Cottages",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.active.com/san-jose-ca/classes/holiday-candy-cottages-2026-111241565). Last verified 3 days ago."
-    },
-    {
-      "kind": "ticket-review",
-      "source": "Weekend Farm Tour",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/). Last verified 3 days ago."
-    },
-    {
-      "kind": "ticket-review",
-      "source": "Snow Queen",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://tickets.mvcpa.com/eventperformances.asp?evt=805). Last verified 3 days ago."
-    },
-    {
-      "kind": "ticket-review",
       "source": "Holiday Feast at Gilroy Gardens",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/#holiday-feast). Last verified 17 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/holiday/#holiday-feast). Last verified 18 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "New Year's Eve Celebration at Gilroy Gardens",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 17 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 18 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Little Snowflakes: A Frozen Sensory Adventure",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 7 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 8 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Alice in Wonderland Jr.",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cmtsj.org/alice-in-wonderland/). Last verified 21 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cmtsj.org/alice-in-wonderland/). Last verified 22 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Little Love Bugs: A Valentine's Sensory Adventure",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 7 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 8 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Sesame Street Live: Elmo's Got the Moves",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves). Last verified 7 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves). Last verified 8 days ago."
     },
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "91 current translations require review in data/translation-gaps/."
+      "detail": "128 current translations require review in data/translation-gaps/."
     }
   ]
 }
