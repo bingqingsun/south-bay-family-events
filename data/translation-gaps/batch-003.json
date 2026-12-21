@@ -1,11 +1,63 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-20T12:36:51.837Z",
-  "generatedForDate": "2026-12-20",
+  "generatedAt": "2026-12-21T15:46:23.196Z",
+  "generatedForDate": "2026-12-21",
   "batch": 3,
-  "totalBatches": 4,
+  "totalBatches": 5,
   "entries": [
+    {
+      "id": "rss-6a33121d1e67cd9cb33aa523",
+      "dateValue": "2027-01-07T10:30",
+      "endDateValue": "2027-01-07T11:00",
+      "title": "Family Storytime",
+      "description": "Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a33121d1e67cd9cb33aa523",
+      "status": "missing",
+      "sourceFingerprint": "ddbc75db51bf33f42d384da9e9ca9e786851a2de1c31ec36c4fbe84a76cd205a",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b17221dbc2a23003355835d",
+      "dateValue": "2027-01-07T10:30",
+      "endDateValue": "2027-01-07T11:45",
+      "title": "Infant and Toddler Storytime",
+      "description": "Infant and Toddler Storytime invites children and their caregivers to wiggle, rhyme, and sing with diverse books, songs, and fingerplays that encourage language, play, and exploration. \\nThis program is geared for children 0 to 3 years of age and their parents/caregivers, but all children are welcome!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b17221dbc2a23003355835d",
+      "status": "missing",
+      "sourceFingerprint": "3a81cb98c28334243fe93a19011f83c83e7c360260c3dde77c4c9a5a9bf5acff",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b172205821b6e002c10a7f4",
+      "dateValue": "2027-01-07T11:00",
+      "endDateValue": "2027-01-07T12:00",
+      "title": "Baby Lapsit Storytime and Stay & Play",
+      "description": "nbsp;Baby Lapsit invites newborns, infants, babies, and their caregivers to learn together and strengthen their relationship with each other through stories, songs, bounces, tickles, rhymes, books, and play.After storytime concludes, we invite you to Stay Play.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b172205821b6e002c10a7f4",
+      "status": "missing",
+      "sourceFingerprint": "d5c59aa5a1cc7f54ee95996f5c67b659603150267c9afcce27690f96c5976cdb",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b1caa46c6bedf2beeeecaf5",
+      "dateValue": "2027-01-07T11:00",
+      "endDateValue": "2027-01-07T11:30",
+      "title": "Family Storytime",
+      "description": "Family storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1caa46c6bedf2beeeecaf5",
+      "status": "missing",
+      "sourceFingerprint": "49cc36678b39cf5a9fd606dd906d6188e347a692c4e5f595e230a60f559b8ea7",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6ad91b81fee2d21deb24e00d",
       "dateValue": "2027-01-07T11:00",
@@ -254,7 +306,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6aff71f80f200f185985edb8",
+      "id": "series-e49f3f9dad36ee65",
       "dateValue": "2027-01-08T16:00",
       "endDateValue": "2027-01-08T18:00",
       "title": "Basic Python for AI & ML Workshop for Teens",
@@ -473,58 +525,6 @@
       "sourceFingerprint": "171a272e4e8fc4246b4cee14b17034ff4e47467508bd4da58d8fa637888edb8c",
       "priorTitleZh": "目标打卡卡片",
       "priorDescriptionZh": "动手做一套带有固定打卡栏的卡片，每完成一次指定行动就标记一格。"
-    },
-    {
-      "id": "rss-6b184e5514ad16002cb95451",
-      "dateValue": "2027-01-09T10:30",
-      "endDateValue": "2027-01-09T23:45",
-      "title": "Music and Movement",
-      "description": "Music and Movement is a fun and interactive experience for the whole family that promotes the joys of learning for all ages.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b184e5514ad16002cb95451",
-      "status": "missing",
-      "sourceFingerprint": "b7dec20eafc0be739360f9b967aeaeda39dc214f141fdd4622e3ca7bbb4b1fc5",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b22f4c2a2cc91003a56ebe9",
-      "dateValue": "2027-01-09T10:30",
-      "endDateValue": "2027-01-09T11:30",
-      "title": "PRISM Math Circle (Grades 3-5)",
-      "description": "An AIME qualifier who has earned AMC 10/12 Distinction (top 5%) and placed nationally in Math Kangaroo rankings, they love sharing the joy of problem solving and helping younger students build confidence in math.\\n",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b22f4c2a2cc91003a56ebe9",
-      "status": "missing",
-      "sourceFingerprint": "810a8a14f27418e5e3de179d13beee9a39aea21e2f560976bd29f01cd2806ca0",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6af3b8b0e5605400508c3c14",
-      "dateValue": "2027-01-09T10:30",
-      "endDateValue": "2027-01-09T11:30",
-      "title": "Reading to Furry Friends",
-      "description": "nbsp;Children are invited to practice reading to gentle, trained assistance dogs who love books!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6af3b8b0e5605400508c3c14",
-      "status": "missing",
-      "sourceFingerprint": "b632321128b6756a013d97cec9322145bd155be4f50ab29ed16aaa9f3e5f28b3",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-69fa35cac7d3cd5800572604",
-      "dateValue": "2027-01-09T11:00",
-      "endDateValue": "2027-01-09T11:30",
-      "title": "Puppets and Stories with Ms. Andrea",
-      "description": "Children will have fun listening to stories while they develop a love for books and reading.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/69fa35cac7d3cd5800572604",
-      "status": "missing",
-      "sourceFingerprint": "cba2d3e2d70e9301f3fc3fb86ac2a0bf99468740449bc9e9961d2bd74554be67",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
     }
   ]
 }

@@ -1,34 +1,21 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-20T12:36:51.837Z",
-  "generatedForDate": "2026-12-20",
+  "generatedAt": "2026-12-21T15:46:23.196Z",
+  "generatedForDate": "2026-12-21",
   "batch": 1,
-  "totalBatches": 4,
+  "totalBatches": 5,
   "entries": [
     {
-      "id": "paloalto-1eb1495c9e4de900",
-      "dateValue": "2026-12-20T14:00",
-      "endDateValue": "2026-12-20T17:30:00",
-      "title": "Main Stage: A Year with Frog and Toad",
-      "description": "Based on Arnold Lobel's well-loved books, this whimsical musical follows two great friends, the cheerful, popular Frog and the rather grumpy Toad, through four fun-filled seasons.",
-      "source": "City of Palo Alto",
-      "sourceUrl": "https://www.paloalto.gov/Events-Directory/Community-Services/Main-Stage-A-Year-with-Frog-and-Toad",
+      "id": "showare-375",
+      "dateValue": "2026-12-21",
+      "endDateValue": "2026-12-21T23:59:59",
+      "title": "Playhouse Series: The Gingerbread Man",
+      "description": "The Gingerbread Man | December 19-21, 2026 Based on the 1875 St. Nicholas folktale | Bonus Monday Performances!",
+      "source": "Palo Alto Children's Theatre",
+      "sourceUrl": "https://pact.showare.com/eventperformances.asp?evt=7",
       "status": "missing",
-      "sourceFingerprint": "66e7105331837a9a2d1444c57d0e42a43aedee4d21df77d6e1f5cae181c9fab1",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b1316137716d90049f24f16",
-      "dateValue": "2026-12-20T15:00",
-      "endDateValue": "2026-12-20T16:30",
-      "title": "Everyone Can Create: Beginning Stop Motion Animation",
-      "description": "Children will learn how stop-motion animation works and create their own Christmas and winter-themed props and characters for their movie.\\nDecember 13 – Creating the Christmas Story.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1316137716d90049f24f16",
-      "status": "missing",
-      "sourceFingerprint": "1efdd614e94f1c3750b11b4a9db1e84e83ef70c48214755b71f785d73a30b2ea",
+      "sourceFingerprint": "74c77045508f602ef0ac104f762f3a4aaa14df6e0bd4f4afde19b21cb498eef5",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -137,6 +124,71 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6a0f640b278f7c2f008eb4b3",
+      "dateValue": "2026-12-27T13:00",
+      "endDateValue": "2026-12-27T14:30",
+      "title": "(Virtual) Chess Club",
+      "description": "You are encouraged to sign up for a free account at lichess.org, so you can join our online club to play games with us!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a0f640b278f7c2f008eb4b3",
+      "status": "missing",
+      "sourceFingerprint": "a6675e021bcb5e468c114cc45a897a514b2fa1566c6837542c8aff5a4bd41a8c",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-4cb792ab5562e1af",
+      "dateValue": "2026-12-27T13:00",
+      "endDateValue": "2026-12-27T14:00",
+      "title": "Art Club",
+      "description": "Join us for an afternoon featuring a variety of fun arts and crafts activities for kids.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11f2ca821b6e002c0e1356",
+      "status": "missing",
+      "sourceFingerprint": "cdc5a39debdb084bca41845e6169453b47eeaccd49f966266508a3fad5150551",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6941d6d57ed7c62f00aaca66",
+      "dateValue": "2026-12-27T13:00",
+      "endDateValue": "2026-12-27T14:00",
+      "title": "Lego® Club",
+      "description": "Build and explore withnbsp;tons of Lego®nbsp;bricks.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6941d6d57ed7c62f00aaca66",
+      "status": "missing",
+      "sourceFingerprint": "934268134cf04aba2b6622458560441212774bb9b759a1ef5cd17e1c0c6a8a6e",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-4c5c9079e0e23dfe",
+      "dateValue": "2026-12-27T13:30",
+      "endDateValue": "2026-12-27T14:30",
+      "title": "STEM Fun: Builders Club",
+      "description": "It's a wonderful way to learn through play and create lasting memories together!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f0b846aa6bd003a31aafa",
+      "status": "missing",
+      "sourceFingerprint": "7d638602ae7c1484b252f7e75d5161563b6079378b8e793d5b077aee835045f6",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6944507e293fe254002a1f3a",
+      "dateValue": "2026-12-27T14:00",
+      "endDateValue": "2026-12-27T16:00",
+      "title": "Board Game Zone",
+      "description": "Join us every Sunday between 2:00 - 4:00 PMnbsp;at the Seven Trees Library to play fun board games!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6944507e293fe254002a1f3a",
+      "status": "missing",
+      "sourceFingerprint": "b56630578b425318696553d21e11e88b6213e18f46951adda8e7b11f8103c798",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "series-8653189855c4681b",
       "dateValue": "2026-12-30T17:00",
       "endDateValue": "2026-12-30T18:00",
@@ -163,7 +215,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a7faa2c9d8416003f698ac7",
+      "id": "series-0a4a3cc7b71b62b4",
       "dateValue": "2027-01-02T12:00",
       "endDateValue": "2027-01-02T13:30",
       "title": "Silicon Valley Reads: Community Yoga & Meditation",
@@ -189,7 +241,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b22fb73d077fa53124133b1",
+      "id": "series-931954400065db9d",
       "dateValue": "2027-01-02T15:00",
       "endDateValue": "2027-01-02T17:00",
       "title": "Excel and Word Basics",
@@ -228,7 +280,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-684dbac685662d08198690ed",
+      "id": "series-88962924d0ec1565",
       "dateValue": "2027-01-03T12:30",
       "endDateValue": "2027-01-03T13:30",
       "title": "Family Storytime",
@@ -263,6 +315,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b17288812cb5700450ce5b7",
       "status": "missing",
       "sourceFingerprint": "af12a2c58456bd7219e017a15597f091fc22028c43ab83c3291eadad8896b2b1",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6aa4453c65abe8002a787212",
+      "dateValue": "2027-01-03T13:00",
+      "endDateValue": "2027-01-03T14:00",
+      "title": "Game on at the Library",
+      "description": "Choose from our large selection of games, including exciting new favorites and classic games that are fun for all ages.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6aa4453c65abe8002a787212",
+      "status": "missing",
+      "sourceFingerprint": "320f231a5f81e956993343fe0cb01b7c32f83d0e778334a6c89fd901dbd018dd",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -302,19 +367,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b21e3017e8dd0230b8fffce",
       "status": "missing",
       "sourceFingerprint": "9f19a239136246c20c1fcecdb9b182c9070173848e5fe9733d42e6facecc966d",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ad91e1d29c3d600333189c0",
-      "dateValue": "2027-01-03T15:00",
-      "endDateValue": "2027-01-03T16:00",
-      "title": "LEGO® Club",
-      "description": "Explore your creativity and utilize your engineering skills to build towers, spaceships, forts, and more with LEGO® bricks.Children under 5 must be accompanied by their parents as small pieces can be choking hazards.LEGO® is a trademark of the LEGO Group.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad91e1d29c3d600333189c0",
-      "status": "missing",
-      "sourceFingerprint": "2c5df8acabbd3e1da5bf4ca2c4da7d4b3db5d538b8d7f96fae536dc32d5d6579",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -471,58 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad9263ede300e00451bf3f5",
       "status": "missing",
       "sourceFingerprint": "d58c1ca6ac8b3c93019cdad0f0034de1c810d1d34d5b3dfb7b3ec8fb30ce5089",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b1f18ac6c2ff6003a14d0fa",
-      "dateValue": "2027-01-05T10:45",
-      "endDateValue": "2027-01-05T12:00",
-      "title": "Baby Lapsit Storytime",
-      "description": "Come join us every Tuesday for Baby Lapsit Storytime.nbsp;Baby Lapsit invites newborns, infants, babies, and their caregivers to learn together by strengthening their relationship with each other through stories, songs, bounces, tickles, rhymes, books, and play!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1f18ac6c2ff6003a14d0fa",
-      "status": "missing",
-      "sourceFingerprint": "92a8331d5a4e2d30443c2427fbc34bc329a802deae3acb89c3c0c9c4f1d9d892",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ad91baa29c3d600333188ff",
-      "dateValue": "2027-01-05T11:00",
-      "endDateValue": "2027-01-05T12:00",
-      "title": "Family Storytime",
-      "description": "Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad91baa29c3d600333188ff",
-      "status": "missing",
-      "sourceFingerprint": "ddbc75db51bf33f42d384da9e9ca9e786851a2de1c31ec36c4fbe84a76cd205a",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ae388265ea4c386b3ebde79",
-      "dateValue": "2027-01-05T11:00",
-      "endDateValue": "2027-01-05T12:00",
-      "title": "Family Storytime + Stay & Play",
-      "description": "\\nAfter Storytime concludes, families are invited to Stay Play!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae388265ea4c386b3ebde79",
-      "status": "missing",
-      "sourceFingerprint": "e1e28fb1c1d9c3c19a16d013fd5364d2f96726fb7026dc7efac82d0d8dac66db",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b1f18e3c3c08a00336bcf6e",
-      "dateValue": "2027-01-05T11:00",
-      "endDateValue": "2027-01-05T12:00",
-      "title": "Family Storytime and Stay & Play",
-      "description": "Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1f18e3c3c08a00336bcf6e",
-      "status": "missing",
-      "sourceFingerprint": "c7478f8231ddceaf8845ae9507b21fd6a89b5ea7f7714c09e81a3b3d0b555620",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

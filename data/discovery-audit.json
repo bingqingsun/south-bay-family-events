@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "auditedForDate": "2026-12-20",
+  "auditedForDate": "2026-12-21",
   "horizonDays": 90,
   "coverage": [
     {
@@ -8,24 +8,24 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?audiences=5b28181c4727c7344c796675%2C5b28181c4727c7344c796676%2C5b28181c4727c7344c796677%2C5b28181c4727c7344c796678%2C5b28181c4727c7344c796679%2C5b28181c4727c7344c79667a%2C5b2a5dcb2c1d736b168c62ac",
       "status": "ok",
-      "next60Days": 130,
-      "next90Days": 132
+      "next60Days": 127,
+      "next90Days": 127
     },
     {
       "source": "San José Public Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events",
       "status": "ok",
-      "next60Days": 181,
-      "next90Days": 181
+      "next60Days": 182,
+      "next90Days": 182
     },
     {
       "source": "Palo Alto City Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/paloalto/rss/events",
       "status": "ok",
-      "next60Days": 31,
-      "next90Days": 38
+      "next60Days": 30,
+      "next90Days": 37
     },
     {
       "source": "City of Cupertino",
@@ -40,16 +40,16 @@
       "method": "paloalto",
       "feedUrl": "https://www.paloalto.gov/Events-Directory",
       "status": "ok",
-      "next60Days": 1,
-      "next90Days": 1
+      "next60Days": 0,
+      "next90Days": 0
     },
     {
       "source": "Palo Alto Children's Theatre",
       "method": "showare",
       "feedUrl": "https://pact.showare.com/include/widgets/events/performancelist.asp?action=perf&page=1&listPageSize=100&showPackages=1",
       "status": "ok",
-      "next60Days": 1,
-      "next90Days": 1
+      "next60Days": 2,
+      "next90Days": 2
     },
     {
       "source": "The Tech Interactive",
@@ -88,8 +88,8 @@
       "method": "montalvo",
       "feedUrl": "https://montalvoarts.org/experience/events-calendar/",
       "status": "ok",
-      "next60Days": 1,
-      "next90Days": 1
+      "next60Days": 0,
+      "next90Days": 0
     },
     {
       "source": "San José Made",
@@ -120,8 +120,8 @@
       "method": "timely",
       "feedUrl": "https://events.timely.fun/jc0x91t0/stream?tags=677512582",
       "status": "ok",
-      "next60Days": 2,
-      "next90Days": 2
+      "next60Days": 1,
+      "next90Days": 1
     },
     {
       "source": "Santa Clara County Parks",
@@ -175,7 +175,7 @@
       "source": "Environmental Volunteers",
       "method": "official-venue-calendar",
       "feedUrl": "https://www.environmentalvolunteers.org/events/",
-      "status": "ok",
+      "status": "failed",
       "next60Days": 3,
       "next90Days": 3
     },
@@ -216,8 +216,8 @@
       "method": "search-only",
       "feedUrl": "https://www.campbellmuseums.com/events-main",
       "status": "not run",
-      "next60Days": 1,
-      "next90Days": 1
+      "next60Days": 0,
+      "next90Days": 0
     },
     {
       "source": "South Valley Civic Theatre",
@@ -232,8 +232,8 @@
       "method": "official-venue-calendar",
       "feedUrl": "https://www.thefairgrounds.org/events-list/",
       "status": "ok",
-      "next60Days": 3,
-      "next90Days": 3
+      "next60Days": 2,
+      "next90Days": 2
     },
     {
       "source": "Santana Row",
@@ -256,8 +256,8 @@
       "method": "search-only",
       "feedUrl": "https://www.cupertinosymphonicband.org/",
       "status": "not run",
-      "next60Days": 1,
-      "next90Days": 1
+      "next60Days": 0,
+      "next90Days": 0
     },
     {
       "source": "Alameda County Library",
@@ -277,7 +277,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 160,
+  "translationGaps": 189,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -292,20 +292,8 @@
       "url": "https://filoli.org/whats-on/events/holiday-lights/"
     },
     {
-      "title": "The Great Dickens Christmas Fair",
-      "dateValue": "2026-11-21T10:00",
-      "registrationStatus": "required",
-      "url": "https://dickensfair.com/media-info/"
-    },
-    {
-      "title": "A Christmas Carol 2026",
-      "dateValue": "2026-12-04T19:30",
-      "registrationStatus": "required",
-      "url": "https://www.svshakespeare.org/carol"
-    },
-    {
       "title": "North Pole Nights",
-      "dateValue": "2026-12-20T13:00:00+00:00",
+      "dateValue": "2026-12-21T13:00:00+00:00",
       "registrationStatus": "required",
       "url": "https://www.gilroygardens.org/holiday/"
     },
@@ -367,7 +355,17 @@
   "alerts": [
     {
       "kind": "coverage-review",
+      "source": "City of Palo Alto",
+      "detail": "No published events in the next 60 days; check the official calendar."
+    },
+    {
+      "kind": "coverage-review",
       "source": "Happy Hollow Park & Zoo",
+      "detail": "No published events in the next 60 days; check the official calendar."
+    },
+    {
+      "kind": "coverage-review",
+      "source": "Montalvo Arts Center",
       "detail": "No published events in the next 60 days; check the official calendar."
     },
     {
@@ -426,6 +424,11 @@
       "detail": "No published events in the next 60 days; check the official calendar."
     },
     {
+      "kind": "source-health",
+      "source": "Environmental Volunteers",
+      "detail": "Venue calendar has neither official Event data nor a confirmed empty state"
+    },
+    {
       "kind": "search-only",
       "source": "Hidden Villa",
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
@@ -461,6 +464,11 @@
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
     },
     {
+      "kind": "coverage-review",
+      "source": "Campbell Museums",
+      "detail": "No published events in the next 60 days; check the official calendar."
+    },
+    {
       "kind": "search-only",
       "source": "South Valley Civic Theatre",
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
@@ -486,6 +494,11 @@
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
     },
     {
+      "kind": "coverage-review",
+      "source": "Cupertino Symphonic Band",
+      "detail": "No published events in the next 60 days; check the official calendar."
+    },
+    {
       "kind": "search-only",
       "source": "Alameda County Library",
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
@@ -503,22 +516,12 @@
     {
       "kind": "ticket-review",
       "source": "San Jose Holiday Lights 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 40 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 41 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Lights",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 40 days ago."
-    },
-    {
-      "kind": "ticket-review",
-      "source": "The Great Dickens Christmas Fair",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://dickensfair.com/media-info/). Last verified -1 days ago."
-    },
-    {
-      "kind": "ticket-review",
-      "source": "A Christmas Carol 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.svshakespeare.org/carol). Last verified 23 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 41 days ago."
     },
     {
       "kind": "ticket-review",
@@ -528,32 +531,32 @@
     {
       "kind": "ticket-review",
       "source": "New Year's Eve Celebration at Gilroy Gardens",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 19 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 20 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Little Snowflakes: A Frozen Sensory Adventure",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 10 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Alice in Wonderland Jr.",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cmtsj.org/alice-in-wonderland/). Last verified 23 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cmtsj.org/alice-in-wonderland/). Last verified 24 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Little Love Bugs: A Valentine's Sensory Adventure",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 10 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Sesame Street Live: Elmo's Got the Moves",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves). Last verified 10 days ago."
     },
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "160 current translations require review in data/translation-gaps/."
+      "detail": "189 current translations require review in data/translation-gaps/."
     }
   ]
 }
