@@ -1,11 +1,50 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-21T17:05:07.852Z",
+  "generatedAt": "2026-12-21T17:07:09.347Z",
   "generatedForDate": "2026-12-21",
   "batch": 4,
   "totalBatches": 5,
   "entries": [
+    {
+      "id": "series-b4f093f7fb9ad693",
+      "dateValue": "2027-01-09T10:00",
+      "endDateValue": "2027-01-09T13:00",
+      "title": "Big Book Sale (Gran venta de libros) of the Friends of the Gilroy Library",
+      "description": "We sell hardback and paperback books, blu rays, DVDs, audiobook and music CDs in many languages.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b232ae9821b6e002c12fc23",
+      "status": "missing",
+      "sourceFingerprint": "7174f57152e20d66cde6ef5440bb744a04f404327dbbfb2a3454d625e8aa0057",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-69cd48c08089f23c6765fcc5",
+      "dateValue": "2027-01-09T10:00",
+      "endDateValue": "2027-01-09T12:00",
+      "title": "Job Interview Coaching for Adults & Teens",
+      "description": "Meet one-on-one with Daniel, an experienced job interview coach to help you prepare by giving feedback on your resume and conducting a mock interview.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/69cd48c08089f23c6765fcc5",
+      "status": "missing",
+      "sourceFingerprint": "37360511d972260bec40d3316dd17b2df1a67102510b995cc51a193974453d4e",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b19d856bc2a23003356192d",
+      "dateValue": "2027-01-09T10:30",
+      "endDateValue": "2027-01-09T11:30",
+      "title": "DIY Goal Punch Cards",
+      "description": "\\n You'll create a set of physical cards with a set number of spots to mark off each time a specific action is completed.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b19d856bc2a23003356192d",
+      "status": "stale",
+      "sourceFingerprint": "171a272e4e8fc4246b4cee14b17034ff4e47467508bd4da58d8fa637888edb8c",
+      "priorTitleZh": "目标打卡卡片",
+      "priorDescriptionZh": "动手做一套带有固定打卡栏的卡片，每完成一次指定行动就标记一格。"
+    },
     {
       "id": "rss-6b184e5514ad16002cb95451",
       "dateValue": "2027-01-09T10:30",
@@ -486,45 +525,6 @@
       "sourceFingerprint": "b6e030fcaf83c8cd7180618b5b24f769a2f0f4c86b07a6024ab11e577ee1092a",
       "priorTitleZh": "彩泥游戏时间（2–5 岁）",
       "priorDescriptionZh": "玩彩泥可以帮助幼儿锻炼手部和手指肌肉，同时享受轻松且富有想象力的游戏。"
-    },
-    {
-      "id": "rss-6a760e36e30fe4845967b5ea",
-      "dateValue": "2027-01-25T15:00",
-      "endDateValue": "2027-01-25T15:30",
-      "title": "Bookcaterpillars Book Club for Grades K-1",
-      "description": "If you can attend, stop by the Children's Reference Desk to register and pick up your copy of the book.Registration and book pick up begins on the 1st of each month.We will read the book together during book club, but feel free to read it ahead of time if you'd like.Crafts and snacks will be provided.\\nMany thanks to the Friends of the Gilroy Library for making this program possible.\\n¡Bienvenidos al Club de Lectura Bookcaterpillars para niños de Kinder a 1.º grado!",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6a760e36e30fe4845967b5ea",
-      "status": "stale",
-      "sourceFingerprint": "97f5acc51bda5ae9230180e2a63d9405231c3e61e7340782534e488fc464ec98",
-      "priorTitleZh": "Bookcaterpillars 读书会（K–1 年级）",
-      "priorDescriptionZh": "读书会上会一起读这本书，也可以自己提前读。"
-    },
-    {
-      "id": "rss-6a7fb7c9d4b10d00300695c3",
-      "dateValue": "2027-01-25T16:00",
-      "endDateValue": "2027-01-25T17:00",
-      "title": "Bookworms Book Club for Grades 2-3",
-      "description": "If you can attend, stop by the Children's Reference Desk to register and pick up your copy of the book.Registration and book pick up begins on the 1st of each month.We will read the book together during book club, but feel free to read it ahead of time if you'd like.Crafts and snacks will be provided.\\nMany thanks to the Friends of the Gilroy Library for making this program possible.\\n¡Bienvenidos al Club de Lectura Bookcaterpillars para niños denbsp;los grados 2.º y 3.º!",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6a7fb7c9d4b10d00300695c3",
-      "status": "stale",
-      "sourceFingerprint": "c06d6bc28b5e4da9c9ea417d6c83b4db173f832da60d9a77286741c48e4801be",
-      "priorTitleZh": "Bookworms 读书会（2–3 年级）",
-      "priorDescriptionZh": "读书会上会一起读这本书，也可以自己提前读。"
-    },
-    {
-      "id": "rss-6b230f0b7e8dd0230b90338c",
-      "dateValue": "2027-01-25T16:30",
-      "endDateValue": "2027-01-25T18:30",
-      "title": "Gatorbotics: Gear Up! Designing with a Purpose Workshop",
-      "description": "Join us for a hands-on exploration of robotics and the design thinking process!",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b230f0b7e8dd0230b90338c",
-      "status": "missing",
-      "sourceFingerprint": "c4878d558fe651682e8432a6a8e3f79e28fd38268625bd772f741966fe1983d8",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
     }
   ]
 }

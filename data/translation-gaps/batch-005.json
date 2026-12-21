@@ -1,11 +1,50 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-21T17:05:07.852Z",
+  "generatedAt": "2026-12-21T17:07:09.347Z",
   "generatedForDate": "2026-12-21",
   "batch": 5,
   "totalBatches": 5,
   "entries": [
+    {
+      "id": "rss-6a760e36e30fe4845967b5ea",
+      "dateValue": "2027-01-25T15:00",
+      "endDateValue": "2027-01-25T15:30",
+      "title": "Bookcaterpillars Book Club for Grades K-1",
+      "description": "If you can attend, stop by the Children's Reference Desk to register and pick up your copy of the book.Registration and book pick up begins on the 1st of each month.We will read the book together during book club, but feel free to read it ahead of time if you'd like.Crafts and snacks will be provided.\\nMany thanks to the Friends of the Gilroy Library for making this program possible.\\n¡Bienvenidos al Club de Lectura Bookcaterpillars para niños de Kinder a 1.º grado!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6a760e36e30fe4845967b5ea",
+      "status": "stale",
+      "sourceFingerprint": "97f5acc51bda5ae9230180e2a63d9405231c3e61e7340782534e488fc464ec98",
+      "priorTitleZh": "Bookcaterpillars 读书会（K–1 年级）",
+      "priorDescriptionZh": "读书会上会一起读这本书，也可以自己提前读。"
+    },
+    {
+      "id": "rss-6a7fb7c9d4b10d00300695c3",
+      "dateValue": "2027-01-25T16:00",
+      "endDateValue": "2027-01-25T17:00",
+      "title": "Bookworms Book Club for Grades 2-3",
+      "description": "If you can attend, stop by the Children's Reference Desk to register and pick up your copy of the book.Registration and book pick up begins on the 1st of each month.We will read the book together during book club, but feel free to read it ahead of time if you'd like.Crafts and snacks will be provided.\\nMany thanks to the Friends of the Gilroy Library for making this program possible.\\n¡Bienvenidos al Club de Lectura Bookcaterpillars para niños denbsp;los grados 2.º y 3.º!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6a7fb7c9d4b10d00300695c3",
+      "status": "stale",
+      "sourceFingerprint": "c06d6bc28b5e4da9c9ea417d6c83b4db173f832da60d9a77286741c48e4801be",
+      "priorTitleZh": "Bookworms 读书会（2–3 年级）",
+      "priorDescriptionZh": "读书会上会一起读这本书，也可以自己提前读。"
+    },
+    {
+      "id": "rss-6b230f0b7e8dd0230b90338c",
+      "dateValue": "2027-01-25T16:30",
+      "endDateValue": "2027-01-25T18:30",
+      "title": "Gatorbotics: Gear Up! Designing with a Purpose Workshop",
+      "description": "Join us for a hands-on exploration of robotics and the design thinking process!",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b230f0b7e8dd0230b90338c",
+      "status": "missing",
+      "sourceFingerprint": "c4878d558fe651682e8432a6a8e3f79e28fd38268625bd772f741966fe1983d8",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6ae39b539dbc2b002c91f864",
       "dateValue": "2027-01-27T15:30",
@@ -215,48 +254,9 @@
       "priorDescriptionZh": "冬春系列：一月 20 日，受 Richard Diebenkorn 启发的染色绘画。二月 17 日，受 Grafton Tyler Brown 启发的层叠风景。三月 17 日，受 Lyubov Popova 启发的表现性几何绘画。四月 14 日，受 Don Freeman、Beth Krommes 和 Claudia McGehee 启发的刮画。五月 19 日，受 Ruth Asawa 启发的金属丝雕塑。欢迎 5–14 岁儿童及陪同成人直接到场。"
     },
     {
-      "id": "rss-6ac5c06b754bb0003ac33b5e",
-      "dateValue": "2027-02-27T15:30",
-      "endDateValue": "2027-02-27T16:30",
-      "title": "STEAM Lab Saturday: Robot Hand!",
-      "description": "Build a robot hand that moves!",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6ac5c06b754bb0003ac33b5e",
-      "status": "stale",
-      "sourceFingerprint": "fe480cd44d43148c0aafd3698e56b5539e3eab69dd9fd8197a6f8dfbe130f93f",
-      "priorTitleZh": "周六 STEAM：机器人手",
-      "priorDescriptionZh": "孩子们动手探索工程设计、机器人技术与创意制作。"
-    },
-    {
-      "id": "series-028b6958a901bc50",
-      "dateValue": "2027-03-06T10:30",
-      "endDateValue": "2027-03-06T11:00",
-      "title": "Family Storytime",
-      "description": "nbsp;Come sing, rhyme, and read stories with us!",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6a3313053e640a440019dd86",
-      "status": "stale",
-      "sourceFingerprint": "fe69e3b7d38fcee1deead79e51dcc37111e17a762e9de86deafbe61216f2e925",
-      "priorTitleZh": "家庭故事会",
-      "priorDescriptionZh": "一起唱歌、念童谣、读故事，庆祝情人节。"
-    },
-    {
-      "id": "series-1e2081ee0aa3e7ca",
-      "dateValue": "2027-03-06T13:00",
-      "endDateValue": "2027-03-06T14:00",
-      "title": "Mindfulness Meditation",
-      "description": "It is open to all levels of experience and no registration is required.\\nParticipants are encouraged to bring their own yoga mats and/or meditation cushions.nbsp;Chairs are availablenbsp;for those who do not bring them.\\nPhuong is a Buddhist nun experienced in leading mindfulness meditation.",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6ac95b00a85a2c00337e7599",
-      "status": "stale",
-      "sourceFingerprint": "5e326ae66754a73bb91e786c8624356b6789f2ad2022fcfccd50c162940d1291",
-      "priorTitleZh": "正念冥想",
-      "priorDescriptionZh": "每场有 30 分钟坐姿冥想、15 分钟释放冥想及 15 分钟小组分享与问答。欢迎有无经验的人参加，无需报名。"
-    },
-    {
       "id": "series-b411cf5504b6520a",
       "dateValue": "2027-03-10T15:00",
-      "endDateValue": "2027-03-10T16:00",
+      "endDateValue": "2027-03-10T16:00:00",
       "title": "Pokémon Club",
       "description": "Meet at the library to hang out and share your love of Pokémon by playing Pokémon Trading Card games.",
       "source": "Palo Alto City Library",
@@ -269,13 +269,13 @@
     {
       "id": "rss-6b233f81d1d542002cce659c",
       "dateValue": "2027-03-18T18:30",
-      "endDateValue": "2027-03-18T20:00",
+      "endDateValue": "2027-03-18T20:00:00",
       "title": "Karaoke Night: Women's History Month",
-      "description": "nbsp;Join us for a Women's History Month themednbsp;karaoke night.nbsp;We'll have a list of song suggestions by women artists, but you can sing any song you'd like!",
+      "description": "We'll have a list of song suggestions by women artists, but you can sing any song you'd like!",
       "source": "Palo Alto City Library",
       "sourceUrl": "https://paloalto.bibliocommons.com/events/6b233f81d1d542002cce659c",
       "status": "missing",
-      "sourceFingerprint": "c2cd1d36ffe27879d5ed9747317d9fe514b57dfacf01e487a49a02f0fb59db25",
+      "sourceFingerprint": "8b55c31053633129652461d6871826ab2b64056c0188195184502258d77071d5",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -291,19 +291,6 @@
       "sourceFingerprint": "2fa422117c61470440e0563a70517ef9e0526685aa8dd148656b12c3e0653a98",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ac5b316c6cddb004595e445",
-      "dateValue": "2027-03-27T15:30",
-      "endDateValue": "2027-03-27T16:30",
-      "title": "STEAM Lab Saturday: Diffusion Art!",
-      "description": "Kids will use ink, water, and coffee filters to create colorful diffusion art while exploringnbsp;the science of how liquids move and mix.nbsp;Registration required for children only.",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6ac5b316c6cddb004595e445",
-      "status": "stale",
-      "sourceFingerprint": "0dd493885851447344cea92c1b37797e3884b5460208b1c1ae732bb29a9cc7a0",
-      "priorTitleZh": "周六 STEAM 实验室：扩散艺术！",
-      "priorDescriptionZh": "孩子们将使用墨水、水和咖啡滤纸创作色彩缤纷的扩散艺术，同时探索液体如何流动和混合的科学原理。"
     },
     {
       "id": "rss-6b22e664d077fa5312412f8f",

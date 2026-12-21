@@ -1,7 +1,7 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-21T17:05:07.852Z",
+  "generatedAt": "2026-12-21T17:07:09.347Z",
   "generatedForDate": "2026-12-21",
   "batch": 1,
   "totalBatches": 5,
@@ -215,6 +215,32 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6aff99b4e4f7a1002c09243f",
+      "dateValue": "2026-12-31T11:00",
+      "endDateValue": "2026-12-31T12:30:00",
+      "title": "Noon Year's Eve Party",
+      "description": "Big Blue Blocks 10 - 11:30 AM Craft at 11:15 AM Countdown at 11:45 AM Balloons, music, and lots of fun!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6aff99b4e4f7a1002c09243f",
+      "status": "stale",
+      "sourceFingerprint": "193755b5c30a55eee8a5b5573cc344777b1835abd4515a3476aeb353f9682128",
+      "priorTitleZh": "中午跨年派对",
+      "priorDescriptionZh": "图书馆主区可停放少量婴儿推车，儿童活动室内请勿停放。活动全程会播放适合家庭的舞蹈音乐。"
+    },
+    {
+      "id": "rss-6b0dcd7a7716d90049f13745",
+      "dateValue": "2026-12-31T11:00",
+      "endDateValue": "2026-12-31T12:00:00",
+      "title": "Noon Year's Eve!",
+      "description": "Children and their families are invited to join Los Altos Library as we count down to the New Year at NOON!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0dcd7a7716d90049f13745",
+      "status": "stale",
+      "sourceFingerprint": "5bca654488ec419306032ae4949e0443806d772d1f1910864d2e1f8b7c4cc886",
+      "priorTitleZh": "中午跨年庆典",
+      "priorDescriptionZh": "欢迎孩子和家人到 Los Altos 图书馆，在中午一起为新年倒计时。"
+    },
+    {
       "id": "series-0a4a3cc7b71b62b4",
       "dateValue": "2027-01-02T12:00",
       "endDateValue": "2027-01-02T13:30",
@@ -239,6 +265,19 @@
       "sourceFingerprint": "62937b4a589d58c3cc751ebd24befab8d2c80170fed283c140c79f84eb20f5e8",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b1336fdd1d542002ccb79e3",
+      "dateValue": "2027-01-02T14:00",
+      "endDateValue": "2027-01-02T17:00:00",
+      "title": "Vision Boards for 2027 /  Tableros de sueños y metas",
+      "description": "Join us and create a personal collage of images and words that represent all that you hope to accomplish in 2027.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b1336fdd1d542002ccb79e3",
+      "status": "stale",
+      "sourceFingerprint": "84773ec59fbc03604b6006c9357d58beeaa91f623712422462a3ce150837f9fd",
+      "priorTitleZh": "2027 梦想与目标愿景板",
+      "priorDescriptionZh": "用图片和文字做一张个人愿景板，展现你在 2027 年想实现的目标。主题可以是理财、职业、健康，也可以结合不同目标。"
     },
     {
       "id": "series-931954400065db9d",
@@ -308,20 +347,20 @@
     {
       "id": "rss-6b17288812cb5700450ce5b7",
       "dateValue": "2027-01-03T13:00",
-      "endDateValue": "2027-01-03T14:00",
+      "endDateValue": "2027-01-03T14:00:00",
       "title": "Free Build with LEGO® Bricks",
-      "description": "Build and explore withnbsp;tons of LEGO®nbsp;bricks.",
+      "description": "Build and explore with tons of LEGO® bricks.",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b17288812cb5700450ce5b7",
       "status": "missing",
-      "sourceFingerprint": "af12a2c58456bd7219e017a15597f091fc22028c43ab83c3291eadad8896b2b1",
+      "sourceFingerprint": "53ed8ca1819feed68e311297761e9a3e3147291875f897edbfd3b95b49cbfefc",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
     {
       "id": "rss-6aa4453c65abe8002a787212",
       "dateValue": "2027-01-03T13:00",
-      "endDateValue": "2027-01-03T14:00",
+      "endDateValue": "2027-01-03T14:00:00",
       "title": "Game on at the Library",
       "description": "Choose from our large selection of games, including exciting new favorites and classic games that are fun for all ages.",
       "source": "San José Public Library",
@@ -484,45 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6adbeba8198b996a80a8c128",
       "status": "missing",
       "sourceFingerprint": "b356a955b785238ff94ced38d6c710952f337710ba6667ab97412b7381981a5e",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a3d7c4a86636e3d0050a03d",
-      "dateValue": "2027-01-04T16:00",
-      "endDateValue": "2027-01-04T17:00",
-      "title": "Make It Mondays",
-      "description": "Each week will feature a different activity that focuses on building creativity, social-emotional, and school readiness skills through art.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3d7c4a86636e3d0050a03d",
-      "status": "missing",
-      "sourceFingerprint": "d7ad7c0d4194402f19a02694665563f65759717e3af2f124a1f235fa66ea72de",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a5008e7cca66c2f00a25b0f",
-      "dateValue": "2027-01-04T16:00",
-      "endDateValue": "2027-01-04T17:00",
-      "title": "STEM Club: Snakes and Ladders",
-      "description": "Drop in and join us every Monday from 4pm-5pm for an evening of STEM related family fun!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a5008e7cca66c2f00a25b0f",
-      "status": "missing",
-      "sourceFingerprint": "c5892d45fed6332ca9e9cb2f883d12d467a8b8693ace45587824f4e43c81803d",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ad9263ede300e00451bf3f5",
-      "dateValue": "2027-01-04T17:00",
-      "endDateValue": "2027-01-04T18:00",
-      "title": "Cambrian Pokemon Club",
-      "description": "Join us to have fun playing Pokemon, trading cards, and learning strategies for improving your game!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad9263ede300e00451bf3f5",
-      "status": "missing",
-      "sourceFingerprint": "d58c1ca6ac8b3c93019cdad0f0034de1c810d1d34d5b3dfb7b3ec8fb30ce5089",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

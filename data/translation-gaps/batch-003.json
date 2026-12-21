@@ -1,11 +1,50 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-21T17:05:07.852Z",
+  "generatedAt": "2026-12-21T17:07:09.347Z",
   "generatedForDate": "2026-12-21",
   "batch": 3,
   "totalBatches": 5,
   "entries": [
+    {
+      "id": "rss-6b172245bc2a230033558391",
+      "dateValue": "2027-01-06T17:30",
+      "endDateValue": "2027-01-06T18:15",
+      "title": "Music and Movement",
+      "description": "nbsp;Music and Movement is a high energy Storytime - anbsp;fun and interactive experience for the whole family that promotes the joys of learning and movement.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b172245bc2a230033558391",
+      "status": "missing",
+      "sourceFingerprint": "2215a6bc4abcdd74eb18b0c26928f366dfc76d000d288c5283a2bb6eaa49f480",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b11b5959baf65084fd47e1e",
+      "dateValue": "2027-01-06T17:30",
+      "endDateValue": "2027-01-06T18:30",
+      "title": "Public Speaking Practice",
+      "description": "You may just observe, or participate by answering a prompt question for 1-2 minutes during the “Impromptu Speech” section of the meeting.nbsp;\\nRegistration is required to receive a Zoom link and password.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b5959baf65084fd47e1e",
+      "status": "missing",
+      "sourceFingerprint": "c0d5bef1617b1bd276a80662c21ebb01c5222490cc4950f633a85d0415405d17",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b219c39d1d542002cce0cfe",
+      "dateValue": "2027-01-07T10:15",
+      "endDateValue": "2027-01-07T10:45",
+      "title": "Family Storytime",
+      "description": "Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b219c39d1d542002cce0cfe",
+      "status": "missing",
+      "sourceFingerprint": "ddbc75db51bf33f42d384da9e9ca9e786851a2de1c31ec36c4fbe84a76cd205a",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6a33121d1e67cd9cb33aa523",
       "dateValue": "2027-01-07T10:30",
@@ -486,45 +525,6 @@
       "sourceFingerprint": "b2fe63e7f453be024ce9edc9f2bb24411d9356ceeb84cba2038100971cb467e3",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-b4f093f7fb9ad693",
-      "dateValue": "2027-01-09T10:00",
-      "endDateValue": "2027-01-09T13:00",
-      "title": "Big Book Sale (Gran venta de libros) of the Friends of the Gilroy Library",
-      "description": "We sell hardback and paperback books, blu rays, DVDs, audiobook and music CDs in many languages.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b232ae9821b6e002c12fc23",
-      "status": "missing",
-      "sourceFingerprint": "7174f57152e20d66cde6ef5440bb744a04f404327dbbfb2a3454d625e8aa0057",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-69cd48c08089f23c6765fcc5",
-      "dateValue": "2027-01-09T10:00",
-      "endDateValue": "2027-01-09T12:00",
-      "title": "Job Interview Coaching for Adults & Teens",
-      "description": "Meet one-on-one with Daniel, an experienced job interview coach to help you prepare by giving feedback on your resume and conducting a mock interview.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/69cd48c08089f23c6765fcc5",
-      "status": "missing",
-      "sourceFingerprint": "37360511d972260bec40d3316dd17b2df1a67102510b995cc51a193974453d4e",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b19d856bc2a23003356192d",
-      "dateValue": "2027-01-09T10:30",
-      "endDateValue": "2027-01-09T11:30",
-      "title": "DIY Goal Punch Cards",
-      "description": "\\n You'll create a set of physical cards with a set number of spots to mark off each time a specific action is completed.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b19d856bc2a23003356192d",
-      "status": "stale",
-      "sourceFingerprint": "171a272e4e8fc4246b4cee14b17034ff4e47467508bd4da58d8fa637888edb8c",
-      "priorTitleZh": "目标打卡卡片",
-      "priorDescriptionZh": "动手做一套带有固定打卡栏的卡片，每完成一次指定行动就标记一格。"
     }
   ]
 }

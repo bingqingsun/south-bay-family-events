@@ -1,11 +1,50 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-21T17:05:07.852Z",
+  "generatedAt": "2026-12-21T17:07:09.347Z",
   "generatedForDate": "2026-12-21",
   "batch": 2,
   "totalBatches": 5,
   "entries": [
+    {
+      "id": "rss-6a3d7c4a86636e3d0050a03d",
+      "dateValue": "2027-01-04T16:00",
+      "endDateValue": "2027-01-04T17:00",
+      "title": "Make It Mondays",
+      "description": "Each week will feature a different activity that focuses on building creativity, social-emotional, and school readiness skills through art.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3d7c4a86636e3d0050a03d",
+      "status": "missing",
+      "sourceFingerprint": "d7ad7c0d4194402f19a02694665563f65759717e3af2f124a1f235fa66ea72de",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6a5008e7cca66c2f00a25b0f",
+      "dateValue": "2027-01-04T16:00",
+      "endDateValue": "2027-01-04T17:00",
+      "title": "STEM Club: Snakes and Ladders",
+      "description": "Drop in and join us every Monday from 4pm-5pm for an evening of STEM related family fun!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a5008e7cca66c2f00a25b0f",
+      "status": "missing",
+      "sourceFingerprint": "c5892d45fed6332ca9e9cb2f883d12d467a8b8693ace45587824f4e43c81803d",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6ad9263ede300e00451bf3f5",
+      "dateValue": "2027-01-04T17:00",
+      "endDateValue": "2027-01-04T18:00",
+      "title": "Cambrian Pokemon Club",
+      "description": "Join us to have fun playing Pokemon, trading cards, and learning strategies for improving your game!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad9263ede300e00451bf3f5",
+      "status": "missing",
+      "sourceFingerprint": "d58c1ca6ac8b3c93019cdad0f0034de1c810d1d34d5b3dfb7b3ec8fb30ce5089",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6b1f18ac6c2ff6003a14d0fa",
       "dateValue": "2027-01-05T10:45",
@@ -484,45 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b219c426c2ff6003a1544d8",
       "status": "missing",
       "sourceFingerprint": "bb672e42d5a06d91154d014b7e6a6749e55613aca9c5381aa08f223b8c443ea5",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b172245bc2a230033558391",
-      "dateValue": "2027-01-06T17:30",
-      "endDateValue": "2027-01-06T18:15",
-      "title": "Music and Movement",
-      "description": "nbsp;Music and Movement is a high energy Storytime - anbsp;fun and interactive experience for the whole family that promotes the joys of learning and movement.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b172245bc2a230033558391",
-      "status": "missing",
-      "sourceFingerprint": "2215a6bc4abcdd74eb18b0c26928f366dfc76d000d288c5283a2bb6eaa49f480",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b11b5959baf65084fd47e1e",
-      "dateValue": "2027-01-06T17:30",
-      "endDateValue": "2027-01-06T18:30",
-      "title": "Public Speaking Practice",
-      "description": "You may just observe, or participate by answering a prompt question for 1-2 minutes during the “Impromptu Speech” section of the meeting.nbsp;\\nRegistration is required to receive a Zoom link and password.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b5959baf65084fd47e1e",
-      "status": "missing",
-      "sourceFingerprint": "c0d5bef1617b1bd276a80662c21ebb01c5222490cc4950f633a85d0415405d17",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b219c39d1d542002cce0cfe",
-      "dateValue": "2027-01-07T10:15",
-      "endDateValue": "2027-01-07T10:45",
-      "title": "Family Storytime",
-      "description": "Storytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b219c39d1d542002cce0cfe",
-      "status": "missing",
-      "sourceFingerprint": "ddbc75db51bf33f42d384da9e9ca9e786851a2de1c31ec36c4fbe84a76cd205a",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }
