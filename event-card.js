@@ -87,5 +87,96 @@
     return `${first} – ${last}${showYear ? `, ${end.year}` : ''}`;
   }
 
-  window.SBFFEventCard = Object.freeze({ render, formatMultiDayRange });
+
+  // Convert only actual US Ticketmaster event/artist URLs. Canonical source
+  // data is untouched, so daily refresh, deduplication and link checks stay intact.
+  const affiliateBase = 'https://ticketmaster.evyy.net/c/7721109/264167/4272';
+  function ticketmasterDestination(value) {
+    try {
+      const url = new URL(value);
+      if (url.protocol !== 'https:' || url.username || url.password || url.port ||
+          !['www.ticketmaster.com', 'ticketmaster.com'].includes(url.hostname) ||
+          !new RegExp('/(?:event/[a-z0-9]+|artist/[0-9]+)/?$', 'i').test(url.pathname)) return '';
+      return url.href;
+    } catch { return ''; }
+  }
+  function affiliateUrl(value) {
+    const target = ticketmasterDestination(value);
+    return target ? affiliateBase + '?u=' + encodeURIComponent(target) + '&partnerpropertyid=8807268' : '';
+  }
+  const verifiedTickets = new Map((window.SBFF_TICKETMASTER_LINKS || []).map(record => [
+    record.eventId + '|' + record.date, record
+  ]));
+  function ticketUrl(event, session = event) {
+    const hasSessions = Array.isArray(event.sessions) && event.sessions.length > 0;
+    // Never use a different session's ticket as fallback.
+    const direct = ticketmasterDestination(session.url) || ticketmasterDestination(session.registrationSource);
+    if (direct) return direct;
+    if (!hasSessions) {
+      const single = ticketmasterDestination(event.url) || ticketmasterDestination(event.registrationSource);
+      if (single) return single;
+    }
+    const start = String(session.dateValue || '').slice(0, 16);
+    const record = verifiedTickets.get(event.id + '|' + start);
+    if (record && record.title === event.title && record.source === event.url) {
+      return ticketmasterDestination('https://www.ticketmaster.com/event/' + record.ticket);
+    }
+    return '';
+  }
+  function ensureDisclosure(node, locale) {
+    const content = node.querySelector('.card-content');
+    if (content.querySelector('.affiliate-disclosure')) return;
+    const note = document.createElement('p');
+    note.className = 'affiliate-disclosure';
+    note.style.cssText = 'font-size:0.8rem;line-height:1.4;margin:0.35rem 0 0;color:inherit';
+    note.textContent = locale === 'zh' ? '通过购票链接购买门票，SBFF 可能获得佣金。' :
+      'SBFF may earn a commission if you buy tickets through these links.';
+    content.append(note);
+  }
+  function setTicketAnchor(anchor, target, event, session, locale, analytics) {
+    anchor.href = affiliateUrl(target);
+    anchor.target = '_blank';
+    anchor.rel = 'noopener sponsored';
+    anchor.addEventListener('click', () => window.trackAnalyticsEvent?.('outbound_event_click', {
+      ...analytics, event_id: event.id, session_id: session.id || event.id,
+      link_resolution: 'affiliate', ticket_provider: 'ticketmaster'
+    }));
+  }
+  function configureTicketLink(node, { event, session = event, locale = 'en', analytics = {} }) {
+    const source = node.querySelector('.source-link');
+    const target = ticketUrl(event, session);
+    if (!target) {
+      if (event.sessions?.length && ticketmasterDestination(source.getAttribute('href'))) {
+        source.hidden = true;
+        source.removeAttribute('href');
+      }
+      return;
+    }
+    const directSource = ticketmasterDestination(source.getAttribute('href'));
+    const link = directSource ? source : document.createElement('a');
+    if (!directSource) {
+      link.className = 'source-link affiliate-ticket-link';
+      source.after(link);
+    }
+    link.hidden = false;
+    link.textContent = locale === 'zh' ? '购买门票（Ticketmaster） →' : 'Buy tickets (Ticketmaster) →';
+    setTicketAnchor(link, target, event, session, locale, analytics);
+    ensureDisclosure(node, locale);
+  }
+  function configureSessionTicket(node, row, link, { event, session, locale = 'en', analytics = {} }) {
+    const target = ticketUrl(event, session);
+    if (!target) {
+      if (ticketmasterDestination(link.getAttribute('href'))) link.removeAttribute('href');
+      return;
+    }
+    const ticketLink = ticketmasterDestination(link.getAttribute('href')) ? link : document.createElement('a');
+    if (ticketLink !== link) {
+      row.append(document.createTextNode(' · '), ticketLink);
+      ticketLink.textContent = locale === 'zh' ? '购票' : 'Tickets';
+    } else ticketLink.textContent += locale === 'zh' ? ' · 购票' : ' · Tickets';
+    setTicketAnchor(ticketLink, target, event, session, locale, analytics);
+    ensureDisclosure(node, locale);
+  }
+
+  window.SBFFEventCard = Object.freeze({ render, formatMultiDayRange, affiliateUrl, ticketUrl, configureTicketLink, configureSessionTicket });
 })();
