@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official organizer discovery review on December 21, 2026",
+  "entries": [
+    {
+      "id": "editorial-palo-alto-lunar-new-year-2027-01-30",
+      "title": "Palo Alto 农历新年庆典",
+      "description": "到 Mitchell Park Community Center 欣赏特别演出、参加动手手作，一起庆祝农历新年。",
+      "sourceFingerprint": "c4e8878b24e14fff97f8b1899ddc27e458c88df00bc18ed342b431c3ed884470",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-21T17:15:00Z"
+    },
+    {
+      "id": "editorial-pact-three-little-pigs-2027",
+      "title": "Stiles 与 Drewe 版《三只小猪》音乐剧",
+      "description": "Palo Alto 儿童剧院带来一部围绕家庭与家园展开的活泼亲子音乐剧，创作团队曾打造《Honk!》与百老汇版《欢乐满人间》。",
+      "sourceFingerprint": "2eb22f195234d971c31cd7f4eca2621ab58ed6362d269c36de67d34c58400b92",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-21T17:15:00Z"
+    },
+    {
+      "id": "editorial-pact-rumpelstiltskin-2027",
+      "title": "Playhouse 系列：《侏儒怪》",
+      "description": "这部约 55 分钟的活泼故事剧改编自经典童话，专为低龄儿童设计，孩子可以跟着表演活动、唱歌并参与互动。",
+      "sourceFingerprint": "ad7c4defb7ce34e3c8391ad48b5b0b696244e781648e0b2b56b2cb789db61be0",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-21T17:15:00Z"
+    }
+  ]
+}
