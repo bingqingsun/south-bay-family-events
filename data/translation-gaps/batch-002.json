@@ -1,24 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-21T17:07:09.347Z",
-  "generatedForDate": "2026-12-21",
+  "generatedAt": "2026-12-22T14:20:40.563Z",
+  "generatedForDate": "2026-12-22",
   "batch": 2,
-  "totalBatches": 5,
+  "totalBatches": 6,
   "entries": [
-    {
-      "id": "rss-6a3d7c4a86636e3d0050a03d",
-      "dateValue": "2027-01-04T16:00",
-      "endDateValue": "2027-01-04T17:00",
-      "title": "Make It Mondays",
-      "description": "Each week will feature a different activity that focuses on building creativity, social-emotional, and school readiness skills through art.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3d7c4a86636e3d0050a03d",
-      "status": "missing",
-      "sourceFingerprint": "d7ad7c0d4194402f19a02694665563f65759717e3af2f124a1f235fa66ea72de",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6a5008e7cca66c2f00a25b0f",
       "dateValue": "2027-01-04T16:00",
@@ -133,6 +120,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae922aade685359098d7493",
       "status": "missing",
       "sourceFingerprint": "6edccc18fd88ac8d476c13b486a2700267282cdea9d6d2331de16ced5dc76d54",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b298b577825e56fabbf0383",
+      "dateValue": "2027-01-05T11:30",
+      "endDateValue": "2027-01-05T12:30",
+      "title": "Bilingual Toddler Storytime / Tiempo de Cuentos & Stay and Play",
+      "description": "Bilingual Toddler Storytime is designed for toddlers to engage in early literacy activities such as stories, rhymes, fingerplays, and movement.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b298b577825e56fabbf0383",
+      "status": "missing",
+      "sourceFingerprint": "2f9944cf4cf14fa21566e1cbde09c95490b04af3233166d8d9c06b3979c1e10a",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },

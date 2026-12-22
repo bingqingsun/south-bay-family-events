@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "generatedAt": "2026-12-22T14:20:40.563Z",
+  "generatedForDate": "2026-12-22",
+  "batch": 6,
+  "totalBatches": 6,
+  "entries": [
+    {
+      "id": "mlb-866881",
+      "dateValue": "2027-04-16T19:00",
+      "endDateValue": "2027-04-16T23:00:00",
+      "title": "San Jose Giants vs Rancho Cucamonga Quakes",
+      "description": "Official San Jose Giants home game against Rancho Cucamonga Quakes at Excite Ballpark.",
+      "source": "San Jose Giants",
+      "sourceUrl": "https://www.milb.com/san-jose/schedule",
+      "status": "missing",
+      "sourceFingerprint": "317c00cd794c978184fc30ed41aebf26766a0b83f576d1b56bf0256811b64053",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "mlb-866879",
+      "dateValue": "2027-04-17T17:00",
+      "endDateValue": "2027-04-17T21:00:00",
+      "title": "San Jose Giants vs Rancho Cucamonga Quakes",
+      "description": "Official San Jose Giants home game against Rancho Cucamonga Quakes at Excite Ballpark.",
+      "source": "San Jose Giants",
+      "sourceUrl": "https://www.milb.com/san-jose/schedule",
+      "status": "missing",
+      "sourceFingerprint": "317c00cd794c978184fc30ed41aebf26766a0b83f576d1b56bf0256811b64053",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "mlb-866875",
+      "dateValue": "2027-04-18T13:00",
+      "endDateValue": "2027-04-18T17:00:00",
+      "title": "San Jose Giants vs Rancho Cucamonga Quakes",
+      "description": "Official San Jose Giants home game against Rancho Cucamonga Quakes at Excite Ballpark.",
+      "source": "San Jose Giants",
+      "sourceUrl": "https://www.milb.com/san-jose/schedule",
+      "status": "missing",
+      "sourceFingerprint": "317c00cd794c978184fc30ed41aebf26766a0b83f576d1b56bf0256811b64053",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    }
+  ]
+}
