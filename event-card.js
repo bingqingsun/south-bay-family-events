@@ -123,15 +123,86 @@
     }
     return '';
   }
-  function ensureDisclosure(node, locale) {
-    const content = node.querySelector('.card-content');
-    if (content.querySelector('.affiliate-disclosure')) return;
-    const note = document.createElement('p');
-    note.className = 'affiliate-disclosure';
-    note.style.cssText = 'font-size:0.8rem;line-height:1.4;margin:0.35rem 0 0;color:inherit';
-    note.textContent = locale === 'zh' ? '通过购票链接购买门票，SBFF 可能获得佣金。' :
-      'SBFF may earn a commission if you buy tickets through these links.';
-    content.append(note);
+  let disclosureSequence = 0;
+  function createDisclosure(locale) {
+    const zh = locale === 'zh';
+    const wrapper = document.createElement('span');
+    wrapper.className = 'affiliate-disclosure';
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'affiliate-disclosure-trigger';
+    button.innerHTML = (zh ? '佣金链接' : 'Paid link') + ' <span class="affiliate-info-icon" aria-hidden="true">ⓘ</span>';
+    const panel = document.createElement('span');
+    panel.id = 'affiliate-info-' + (++disclosureSequence);
+    panel.className = 'affiliate-disclosure-panel';
+    panel.textContent = zh ? '通过此链接购买门票，SBFF 可能获得佣金。' :
+      'SBFF may earn a commission if you buy tickets through this link.';
+    button.setAttribute('aria-controls', panel.id);
+    button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-describedby', panel.id);
+    wrapper.append(button, panel);
+
+    // Native popovers avoid clipping by the card's overflow and dismiss on
+    // outside clicks or Escape. Fall back to inline text on older browsers.
+    const native = typeof panel.showPopover === 'function';
+    if (native) {
+      panel.setAttribute('popover', 'auto');
+      button.setAttribute('popovertarget', panel.id);
+    } else panel.hidden = true;
+    let pinned = false;
+    let hideTimer;
+    const cancelHide = () => window.clearTimeout(hideTimer);
+    const open = () => native ? panel.matches(':popover-open') : !panel.hidden;
+    const sync = () => button.setAttribute('aria-expanded', String(open()));
+    function show() {
+      cancelHide();
+      if (open()) return;
+      if (native) {
+        panel.showPopover();
+        const anchor = button.getBoundingClientRect();
+        const bounds = panel.getBoundingClientRect();
+        const inset = 8;
+        panel.style.left = Math.max(inset, Math.min(anchor.right - bounds.width, window.innerWidth - bounds.width - inset)) + 'px';
+        panel.style.top = (anchor.top >= bounds.height + 12
+          ? anchor.top - bounds.height - 6
+          : Math.max(inset, Math.min(anchor.bottom + 6, window.innerHeight - bounds.height - inset))) + 'px';
+      } else panel.hidden = false;
+      sync();
+    }
+    function hide() {
+      cancelHide();
+      pinned = false;
+      if (open()) {
+        if (native) panel.hidePopover();
+        else panel.hidden = true;
+      }
+      sync();
+    }
+    button.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') show(); });
+    const scheduleHide = event => {
+      if (event.pointerType === 'mouse' && !pinned) {
+        cancelHide();
+        hideTimer = window.setTimeout(hide, 180);
+      }
+    };
+    button.addEventListener('pointerleave', scheduleHide);
+    panel.addEventListener('pointerenter', cancelHide);
+    panel.addEventListener('pointerleave', scheduleHide);
+    button.addEventListener('focus', () => { if (button.matches(':focus-visible')) show(); });
+    button.addEventListener('blur', () => { if (!pinned) hide(); });
+    button.addEventListener('click', event => {
+      event.preventDefault();
+      if (pinned && open()) hide();
+      else { pinned = true; show(); }
+    });
+    button.addEventListener('keydown', event => {
+      if (event.key === 'Escape') { hide(); event.stopPropagation(); }
+    });
+    if (native) panel.addEventListener('toggle', () => {
+      if (!open()) pinned = false;
+      sync();
+    });
+    return wrapper;
   }
   function setTicketAnchor(anchor, target, event, session, locale, analytics) {
     anchor.href = affiliateUrl(target);
@@ -161,7 +232,10 @@
     link.hidden = false;
     link.textContent = locale === 'zh' ? '购买门票（Ticketmaster） →' : 'Buy tickets (Ticketmaster) →';
     setTicketAnchor(link, target, event, session, locale, analytics);
-    ensureDisclosure(node, locale);
+    const purchaseRow = document.createElement('div');
+    purchaseRow.className = 'affiliate-ticket-row' + (directSource ? ' affiliate-primary' : '');
+    link.before(purchaseRow);
+    purchaseRow.append(link, createDisclosure(locale));
   }
   function configureSessionTicket(node, row, link, { event, session, locale = 'en', analytics = {} }) {
     const target = ticketUrl(event, session);
@@ -175,7 +249,7 @@
       ticketLink.textContent = locale === 'zh' ? '购票' : 'Tickets';
     } else ticketLink.textContent += locale === 'zh' ? ' · 购票' : ' · Tickets';
     setTicketAnchor(ticketLink, target, event, session, locale, analytics);
-    ensureDisclosure(node, locale);
+    ticketLink.after(createDisclosure(locale));
   }
 
   window.SBFFEventCard = Object.freeze({ render, formatMultiDayRange, affiliateUrl, ticketUrl, configureTicketLink, configureSessionTicket });
