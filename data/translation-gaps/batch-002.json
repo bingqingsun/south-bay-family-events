@@ -1,11 +1,50 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-22T14:20:40.563Z",
-  "generatedForDate": "2026-12-22",
+  "generatedAt": "2026-12-23T14:01:33.644Z",
+  "generatedForDate": "2026-12-23",
   "batch": 2,
   "totalBatches": 6,
   "entries": [
+    {
+      "id": "rss-6a63cbe80e562e28009c3a1f",
+      "dateValue": "2027-01-04T15:30",
+      "endDateValue": "2027-01-04T17:00",
+      "title": "Village Square Homework Club",
+      "description": "Join as at the Village Square Homework Club.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a63cbe80e562e28009c3a1f",
+      "status": "missing",
+      "sourceFingerprint": "8500149ec244c620e0e0b8ec921d8cfe30d23f4a5662665d76cd4999d8a2c572",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6adbeba8198b996a80a8c128",
+      "dateValue": "2027-01-04T16:00",
+      "endDateValue": "2027-01-04T17:00",
+      "title": "Chess Club for Kids",
+      "description": "Come learn to play chess, or just play a game.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6adbeba8198b996a80a8c128",
+      "status": "missing",
+      "sourceFingerprint": "b356a955b785238ff94ced38d6c710952f337710ba6667ab97412b7381981a5e",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6a3d7c4a86636e3d0050a03d",
+      "dateValue": "2027-01-04T16:00",
+      "endDateValue": "2027-01-04T17:00",
+      "title": "Make It Mondays",
+      "description": "Each week will feature a different activity that focuses on building creativity, social-emotional, and school readiness skills through art.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3d7c4a86636e3d0050a03d",
+      "status": "missing",
+      "sourceFingerprint": "d7ad7c0d4194402f19a02694665563f65759717e3af2f124a1f235fa66ea72de",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6a5008e7cca66c2f00a25b0f",
       "dateValue": "2027-01-04T16:00",
@@ -319,6 +358,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b2af002a1a84876c0dd4bec",
+      "dateValue": "2027-01-06T11:00",
+      "endDateValue": "2027-01-06T12:00",
+      "title": "Infant & Toddler Storytime",
+      "description": "Infant and Toddler Storytime invites children and their caregivers to wiggle, rhyme, and sing with diverse books, songs, and fingerplays that encourage language, play, and exploration.\\nThis program is geared for children 0 to 3 years of age and their parents/caregivers, but all children are welcome!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2af002a1a84876c0dd4bec",
+      "status": "missing",
+      "sourceFingerprint": "e339adfffaed3ddb10924c6d36ee019b5a51d5c486c618d000cbf479798af414",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6b05ca56b7da1300458f3306",
       "dateValue": "2027-01-06T11:00",
       "endDateValue": "2027-01-06T12:00",
@@ -449,6 +501,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b2af0127825e56fabbf25be",
+      "dateValue": "2027-01-06T16:00",
+      "endDateValue": "2027-01-06T17:00",
+      "title": "STEAM Club",
+      "description": "Join us every Wednesday afternoon for a new STEAM adventure, from robots to engineering to science to making.\\nJanuary 6 - Touchscreen GlovesJanuary 13 - Robot Petting ZooJanuary 20 - ProbabilityJanuary 27 - Kazoo Day\\nAppropriate for ages 8 to 12.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2af0127825e56fabbf25be",
+      "status": "missing",
+      "sourceFingerprint": "69613c4ed4958ef665d195daf32d29027891b09be049801e7b3930558f83648d",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6aab3cbaca248a002916677e",
       "dateValue": "2027-01-06T16:00",
       "endDateValue": "2027-01-06T16:45",
@@ -458,71 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6aab3cbaca248a002916677e",
       "status": "missing",
       "sourceFingerprint": "1a5c45c91cc602f944af8e3aa64fafec2746cceb386ec2a1f8f59590276c50fe",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a6265aae9de6536001dc490",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T17:30",
-      "title": "Teens Reach Meeting & Activity",
-      "description": "Get involved, earn volunteer hours, and be a leader in the library.\\nTo join Teens Reach you must be 13-18 years of age, have a strong interest in the library, enjoy working with people of all ages and cultures, be reliable and communicative,nbsp;and be willing to learn new skills.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a6265aae9de6536001dc490",
-      "status": "missing",
-      "sourceFingerprint": "7e36e4e8a58b6a01791ec421cba6d96ce86e5d1e6f6143fdf330c06110751060",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ad94513f4d1423e2ce4101f",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T17:00",
-      "title": "Wacky Wednesdays: New Year's Cake craft",
-      "description": "Each week we focus on a different themed artwork or craft.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad94513f4d1423e2ce4101f",
-      "status": "missing",
-      "sourceFingerprint": "09c99fd81a90845d87bbace332457f0f33a8f64ca54ca4045b40854d9acbe786",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a50273c0d65ac36003ea7a4",
-      "dateValue": "2027-01-06T16:30",
-      "endDateValue": "2027-01-06T17:30",
-      "title": "*Virtual* Math Olympiad Club",
-      "description": "Through guided instruction and practice using real competition math problems, participants will learn how to break down problems and solve them step-by-step.nbsp;\\nNote for parents andnbsp;caregivers: Please join thenbsp;meeting(s) with your child(ren) as needed to make sure they are able to use Zoom to participate in the program",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a50273c0d65ac36003ea7a4",
-      "status": "missing",
-      "sourceFingerprint": "9862d9222efd2e0f780f62e1d84e8d7ed88e42b4dba9385b38d81ea99124373c",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ad915ddde300e00451bee9d",
-      "dateValue": "2027-01-06T16:45",
-      "endDateValue": "2027-01-06T18:00",
-      "title": "Volunteer Away Your Fines",
-      "description": "Join your community to helpnbsp;your Cambrian Branch Library.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad915ddde300e00451bee9d",
-      "status": "missing",
-      "sourceFingerprint": "5165d6e1c85e40fd9045c96d579ab5f9a7c2a3d0d0bf1f06c91294a2d3dd5a51",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b219c426c2ff6003a1544d8",
-      "dateValue": "2027-01-06T17:30",
-      "endDateValue": "2027-01-06T18:45",
-      "title": "Mock AMC 8 Math Challenge",
-      "description": "Put your skills to the test before the real thing!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b219c426c2ff6003a1544d8",
-      "status": "missing",
-      "sourceFingerprint": "bb672e42d5a06d91154d014b7e6a6749e55613aca9c5381aa08f223b8c443ea5",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

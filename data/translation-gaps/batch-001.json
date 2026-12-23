@@ -1,8 +1,8 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-22T14:20:40.563Z",
-  "generatedForDate": "2026-12-22",
+  "generatedAt": "2026-12-23T14:01:33.644Z",
+  "generatedForDate": "2026-12-23",
   "batch": 1,
   "totalBatches": 6,
   "entries": [
@@ -21,8 +21,8 @@
     },
     {
       "id": "filoli-3e117064cd0decd6",
-      "dateValue": "2026-12-22",
-      "endDateValue": "2026-12-22T23:59:59",
+      "dateValue": "2026-12-23",
+      "endDateValue": "2026-12-23T23:59:59",
       "title": "Discovering Filoli Tour",
       "description": "Take a 90-minute guided tour of Filoli's House and Garden.",
       "source": "Filoli Historic House & Garden",
@@ -33,15 +33,15 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-68afa7b0022de53d00d27186",
-      "dateValue": "2026-12-22T16:00",
-      "endDateValue": "2026-12-22T17:00",
-      "title": "LEGO Tuesdays!",
-      "description": "Bring your imagination and build something fun!",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/68afa7b0022de53d00d27186",
+      "id": "rss-6b11b2d2ae0a8e0110bf9cc6",
+      "dateValue": "2026-12-23",
+      "endDateValue": "2026-12-23T23:59:59",
+      "title": "Write a Letter to Santa",
+      "description": "nbsp; Join us for a fun program of writing and sending a letter to Santa.nbsp; Children will learn how to write a letter and express their wishes.nbsp; For children 6+.\\nChildrennbsp;are invited tonbsp;write a letter to Santa through Dec 1-23 at Hillview.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b2d2ae0a8e0110bf9cc6",
       "status": "missing",
-      "sourceFingerprint": "4e8abafbde74407026ad10354f573464225e0c657d06d396d9ca3f7902f0e2b2",
+      "sourceFingerprint": "b0ab039e5a590a6223c45f54d29b72c39a2f6a0821abb190f6f10af203942922",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -68,6 +68,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a94597f36204e08fbb850a2",
       "status": "missing",
       "sourceFingerprint": "70e5df49dcd6b81d4cc0649e568d7772a8a515de4854d7365f54215b01879f3f",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-b7189517f26ea8a4",
+      "dateValue": "2026-12-25T13:15",
+      "endDateValue": "2026-12-25T16:35:00",
+      "title": "HEXED",
+      "description": "PG-rated movie screening at CineLux Morgan Hill.",
+      "source": "Official cinema listings",
+      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-tennant-station/tickets/278574000383",
+      "status": "missing",
+      "sourceFingerprint": "7639ff045dcdfef287036a8f5204ac18763cac2f69e10122a1c837a6efeda8d3",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -215,6 +228,32 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6a83713669166f088b92df81",
+      "dateValue": "2026-12-29T15:15",
+      "endDateValue": "2026-12-29T16:15",
+      "title": "Origami for Kids",
+      "description": "Folding for FunOrigami Zoo",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a83713669166f088b92df81",
+      "status": "missing",
+      "sourceFingerprint": "55dda1234851e34720b930abac8b92774f017b0c23fc2243df2dbae312cfda81",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6a36f828c7d3cd580061b59b",
+      "dateValue": "2026-12-29T16:30",
+      "endDateValue": "2026-12-29T17:30",
+      "title": "LEGO® Club",
+      "description": "Explore your creativity and utilize your engineering skills to build towers, spaceships, forts, and more withnbsp;LEGO® bricks.nbsp;\\nThis event is recommended for children 5 and older.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a36f828c7d3cd580061b59b",
+      "status": "missing",
+      "sourceFingerprint": "060604807b3152f46db1d3013868a6fce1b5592db5934e6ac0a6fa879e1d7216",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "series-8653189855c4681b",
       "dateValue": "2026-12-30T17:00",
       "endDateValue": "2026-12-30T18:00",
@@ -263,6 +302,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1729d1a2cc91003a54ba08",
       "status": "missing",
       "sourceFingerprint": "62937b4a589d58c3cc751ebd24befab8d2c80170fed283c140c79f84eb20f5e8",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b2aeffdf19038750ceef0a4",
+      "dateValue": "2027-01-02T14:00",
+      "endDateValue": "2027-01-02T16:00",
+      "title": "Tutoring Kidz",
+      "description": "Through engaging games, creative activities, and interactive lessons, they help students strengthen their English and math skills while building confidence and discovering the joy of learning.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2aeffdf19038750ceef0a4",
+      "status": "missing",
+      "sourceFingerprint": "7d2d091800e377095aee66b991972c4286039e73616be923547d2cfb1a12f478",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -371,7 +423,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b21e3017e8dd0230b8fffce",
+      "id": "series-962ac1dde3879ac2",
       "dateValue": "2027-01-03T15:00",
       "endDateValue": "2027-01-03T16:00",
       "title": "Everyone Can Create: iPad Sketching",
@@ -397,7 +449,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a722151e30fe4845966cac1",
+      "id": "series-8169c259e5be512b",
       "dateValue": "2027-01-03T15:15",
       "endDateValue": "2027-01-03T16:15",
       "title": "Family Storytime + Stay & Play",
@@ -410,7 +462,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b1313986c2ff6003a12bb52",
+      "id": "series-30cf842489b434e4",
       "dateValue": "2027-01-03T16:00",
       "endDateValue": "2027-01-03T17:00",
       "title": "Family Storytime + Stay & Play",
@@ -419,19 +471,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1313986c2ff6003a12bb52",
       "status": "missing",
       "sourceFingerprint": "5a0a73c8cd340ab3d7343c5f1228ed4fbbc84b4034bb8bb047f23bd9fd6c8115",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b175361a2cc91003a54c801",
-      "dateValue": "2027-01-04T11:00",
-      "endDateValue": "2027-01-04T12:00",
-      "title": "Music and Movement",
-      "description": "Music and Movement is a fun and interactive experience for the whole family that promotes the joys of learning for all ages.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b175361a2cc91003a54c801",
-      "status": "missing",
-      "sourceFingerprint": "b7dec20eafc0be739360f9b967aeaeda39dc214f141fdd4622e3ca7bbb4b1fc5",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -484,45 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b172a6cbc2a230033558615",
       "status": "missing",
       "sourceFingerprint": "8406b558184fe332efaa624101f1b83408939eb1b51550c0411bb549c0b7d01b",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a63cbe80e562e28009c3a1f",
-      "dateValue": "2027-01-04T15:30",
-      "endDateValue": "2027-01-04T17:00",
-      "title": "Village Square Homework Club",
-      "description": "Join as at the Village Square Homework Club.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a63cbe80e562e28009c3a1f",
-      "status": "missing",
-      "sourceFingerprint": "8500149ec244c620e0e0b8ec921d8cfe30d23f4a5662665d76cd4999d8a2c572",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6adbeba8198b996a80a8c128",
-      "dateValue": "2027-01-04T16:00",
-      "endDateValue": "2027-01-04T17:00",
-      "title": "Chess Club for Kids",
-      "description": "Come learn to play chess, or just play a game.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6adbeba8198b996a80a8c128",
-      "status": "missing",
-      "sourceFingerprint": "b356a955b785238ff94ced38d6c710952f337710ba6667ab97412b7381981a5e",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a3d7c4a86636e3d0050a03d",
-      "dateValue": "2027-01-04T16:00",
-      "endDateValue": "2027-01-04T17:00",
-      "title": "Make It Mondays",
-      "description": "Each week will feature a different activity that focuses on building creativity, social-emotional, and school readiness skills through art.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3d7c4a86636e3d0050a03d",
-      "status": "missing",
-      "sourceFingerprint": "d7ad7c0d4194402f19a02694665563f65759717e3af2f124a1f235fa66ea72de",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }
