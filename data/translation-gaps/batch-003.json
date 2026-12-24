@@ -1,11 +1,24 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-23T14:01:33.644Z",
-  "generatedForDate": "2026-12-23",
+  "generatedAt": "2026-12-24T14:05:00.586Z",
+  "generatedForDate": "2026-12-24",
   "batch": 3,
   "totalBatches": 6,
   "entries": [
+    {
+      "id": "rss-6aab3cbaca248a002916677e",
+      "dateValue": "2027-01-06T16:00",
+      "endDateValue": "2027-01-06T16:45",
+      "title": "STEM Wednesday: Paper Engineers: The Great Bridge Challenge!",
+      "description": "Using just sheets of paper, you'll design, fold, and test your very own bridge to see how much weight it can carry.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6aab3cbaca248a002916677e",
+      "status": "missing",
+      "sourceFingerprint": "1a5c45c91cc602f944af8e3aa64fafec2746cceb386ec2a1f8f59590276c50fe",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6a6265aae9de6536001dc490",
       "dateValue": "2027-01-06T16:00",
@@ -510,19 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6af3bcf4e14c170074fe934c",
       "status": "missing",
       "sourceFingerprint": "f004a54794722d8a4b8dfa9eb46416e54391d8206dc5477321de18ef03aca8d6",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6aa4454bf9ed2e00384fe323",
-      "dateValue": "2027-01-08T16:00",
-      "endDateValue": "2027-01-08T17:00",
-      "title": "LEGO® Engineering Club",
-      "description": "Participate in a weeklynbsp;engineering challenge or make whatever you want.\\nThis event is recommended for children 5 and older.nbsp;Small LEGO® pieces can be choking hazards for younger children.nbsp;\\nNo registration required.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6aa4454bf9ed2e00384fe323",
-      "status": "missing",
-      "sourceFingerprint": "47cb855cbd2b39b9dff7232a56e29e8da0d3f1ab82752f762d3b5c4a16e54b60",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

@@ -1,11 +1,37 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-23T14:01:33.644Z",
-  "generatedForDate": "2026-12-23",
+  "generatedAt": "2026-12-24T14:05:00.586Z",
+  "generatedForDate": "2026-12-24",
   "batch": 4,
   "totalBatches": 6,
   "entries": [
+    {
+      "id": "rss-6aa4454bf9ed2e00384fe323",
+      "dateValue": "2027-01-08T16:00",
+      "endDateValue": "2027-01-08T17:00",
+      "title": "LEGO® Engineering Club",
+      "description": "Participate in a weeklynbsp;engineering challenge or make whatever you want.\\nThis event is recommended for children 5 and older.nbsp;Small LEGO® pieces can be choking hazards for younger children.nbsp;\\nNo registration required.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6aa4454bf9ed2e00384fe323",
+      "status": "missing",
+      "sourceFingerprint": "47cb855cbd2b39b9dff7232a56e29e8da0d3f1ab82752f762d3b5c4a16e54b60",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6a989e34be148200298c0f72",
+      "dateValue": "2027-01-08T16:00",
+      "endDateValue": "2027-01-08T17:00",
+      "title": "Reading to Children",
+      "description": "Children will enjoy one-on-one or small group interactions with our reading Volunteer.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a989e34be148200298c0f72",
+      "status": "missing",
+      "sourceFingerprint": "074495727822bb2847f12e5fdcf4466885655c1c200c9ee7c346539731f5a2d2",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6a3d7ba06db61d280097f4bf",
       "dateValue": "2027-01-08T16:00",
@@ -140,12 +166,12 @@
       "id": "rss-6b19d856bc2a23003356192d",
       "dateValue": "2027-01-09T10:30",
       "endDateValue": "2027-01-09T11:30",
-      "title": "DIY Goal Punch Cards",
+      "title": "DIY Goal Punch Cards / Tarjetas con tus objetivos",
       "description": "\\n You'll create a set of physical cards with a set number of spots to mark off each time a specific action is completed.",
       "source": "Santa Clara County Library District",
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b19d856bc2a23003356192d",
       "status": "stale",
-      "sourceFingerprint": "171a272e4e8fc4246b4cee14b17034ff4e47467508bd4da58d8fa637888edb8c",
+      "sourceFingerprint": "5ea69845b2d4558757a5c7c9b9299fd7935914a74179e2614f344de023502a41",
       "priorTitleZh": "目标打卡卡片",
       "priorDescriptionZh": "动手做一套带有固定打卡栏的卡片，每完成一次指定行动就标记一格。"
     },
@@ -202,6 +228,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b2c214480620e7ffcb8c3bd",
+      "dateValue": "2027-01-09T10:30",
+      "endDateValue": "2027-01-09T11:30",
+      "title": "Storytime with AAC",
+      "description": "Enhance your child's communication with \"Storytime with AAC\"!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2c214480620e7ffcb8c3bd",
+      "status": "missing",
+      "sourceFingerprint": "9ea6e7f5fea168cc3a840ece7f7d72a3ab3b50f9d47ddf331b701e17f43763ed",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-69fa35cac7d3cd5800572604",
       "dateValue": "2027-01-09T11:00",
       "endDateValue": "2027-01-09T11:30",
@@ -250,6 +289,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b242c2da2cc91003a57232a",
       "status": "missing",
       "sourceFingerprint": "d8d3638e375f0908c943136db4eb5a509e26e3b03a08a4052a5d743963b7b2b3",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b2c31fb6086128914ccf12e",
+      "dateValue": "2027-01-09T13:00",
+      "endDateValue": "2027-01-09T14:00",
+      "title": "Once Upon a Craft",
+      "description": "Children will build their imagination and explore their creativity.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2c31fb6086128914ccf12e",
+      "status": "missing",
+      "sourceFingerprint": "58d2f72d1cc97306f84ee85d6fe933ad66526caff1f13809b5e4a12b69294d9b",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -358,6 +410,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b2c1f69c445a77f26390636",
+      "dateValue": "2027-01-09T15:00",
+      "endDateValue": "2027-01-09T16:00",
+      "title": "STEM for Kids: Catapults",
+      "description": "In this hands-on STEM program, kids will design, build, and test their own catapults while learning about simple machines, force, and motion.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2c1f69c445a77f26390636",
+      "status": "missing",
+      "sourceFingerprint": "a4ce8862d8b7244fe2ce7f42c879e43da7a51100caaeb77ff73efcb8c264b147",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "series-3525beb9f6f50640",
       "dateValue": "2027-01-09T15:30",
       "endDateValue": "2027-01-09T17:00",
@@ -458,71 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1326d7d1d542002ccb7502",
       "status": "missing",
       "sourceFingerprint": "c87ad41a46b14b42360d5de1b62ccea8a7b2187b44fea70c53aa43e1f135aa13",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a722160f213992f00c9732e",
-      "dateValue": "2027-01-10T14:00",
-      "endDateValue": "2027-01-10T15:00",
-      "title": "Reading to Children",
-      "description": "They are also welcome to practice reading to our volunteer.nbsp;Pre-registration is not required, and children may drop in to hear a story any time during the program.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a722160f213992f00c9732e",
-      "status": "missing",
-      "sourceFingerprint": "fd52176b0bf23f3c505a5ab59e9beaea595fca7b29450fd2ad5c01f3dc4777da",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b22fd88b8016153a0b1e05d",
-      "dateValue": "2027-01-10T14:00",
-      "endDateValue": "2027-01-10T15:30",
-      "title": "STEAM Sunday: Snow Art & Science",
-      "description": "After learning about a topic, the experimentation and note taking parts of the scientific process will be conducted through a craft.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b22fd88b8016153a0b1e05d",
-      "status": "missing",
-      "sourceFingerprint": "7daaaf03f56dd3a44455e2113298cb62d7c5651fa5e5601ed0d68ec20fbb8bc7",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b11b8709baf65084fd47ede",
-      "dateValue": "2027-01-10T14:00",
-      "endDateValue": "2027-01-10T16:00",
-      "title": "Urban Baskets",
-      "description": "Start a new year by learning a new skill!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b8709baf65084fd47ede",
-      "status": "missing",
-      "sourceFingerprint": "d37937f089a701e6e5a7545608381771905648a8f80c0585d152c5126ea53d98",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b244771821b6e002c1324ac",
-      "dateValue": "2027-01-11T17:00",
-      "endDateValue": "2027-01-11T18:30",
-      "title": "Dungeons & Dragons: Miniature Figurine Painting for Teens",
-      "description": "Paint your figurine by hand to bring own character to life, then take it home to use in your campaign or to decorate your space.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b244771821b6e002c1324ac",
-      "status": "missing",
-      "sourceFingerprint": "77c2fb57e8c6ea2e9065df84e5151c752437263be7e18d5a85574cefdc6784a9",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-1636da0ec8401df6",
-      "dateValue": "2027-01-12T16:00",
-      "endDateValue": "2027-01-12T17:00",
-      "title": "LEGO Tuesdays!",
-      "description": "Bring your imagination and build something fun!",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b29635eb35a4e5c984a8127",
-      "status": "missing",
-      "sourceFingerprint": "4e8abafbde74407026ad10354f573464225e0c657d06d396d9ca3f7902f0e2b2",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

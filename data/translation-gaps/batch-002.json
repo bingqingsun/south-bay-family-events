@@ -1,13 +1,13 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-23T14:01:33.644Z",
-  "generatedForDate": "2026-12-23",
+  "generatedAt": "2026-12-24T14:05:00.586Z",
+  "generatedForDate": "2026-12-24",
   "batch": 2,
   "totalBatches": 6,
   "entries": [
     {
-      "id": "rss-6a63cbe80e562e28009c3a1f",
+      "id": "series-ab93dd07a2022f6a",
       "dateValue": "2027-01-04T15:30",
       "endDateValue": "2027-01-04T17:00",
       "title": "Village Square Homework Club",
@@ -20,7 +20,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6adbeba8198b996a80a8c128",
+      "id": "series-3d37cec1ceafe857",
       "dateValue": "2027-01-04T16:00",
       "endDateValue": "2027-01-04T17:00",
       "title": "Chess Club for Kids",
@@ -33,7 +33,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a3d7c4a86636e3d0050a03d",
+      "id": "series-b484f74e4ce32404",
       "dateValue": "2027-01-04T16:00",
       "endDateValue": "2027-01-04T17:00",
       "title": "Make It Mondays",
@@ -59,7 +59,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6ad9263ede300e00451bf3f5",
+      "id": "series-41992ce9eb0c2584",
       "dateValue": "2027-01-04T17:00",
       "endDateValue": "2027-01-04T18:00",
       "title": "Cambrian Pokemon Club",
@@ -72,7 +72,20 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b1f18ac6c2ff6003a14d0fa",
+      "id": "series-b0a5389e0b62dacf",
+      "dateValue": "2027-01-04T18:30",
+      "endDateValue": "2027-01-04T19:00",
+      "title": "Pajama Storytime [Hora de Cuentos en Pijama]",
+      "description": "Learning while having fun.Every Monday at 6:30pm, in the Burrow\\n--\\nAcompañenos en nuestra Hora de Cuentos en Pijama en la biblioteca de Gilroy, donde leemos cuentos, cantamos canciones, y jugamos con la bibliotecario Cameron.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2c68f0a2cc91003a58a6a3",
+      "status": "missing",
+      "sourceFingerprint": "79ed9269c1d93c500a72bd4da7e490fc04bf8520b6900853aaac5b1c26ba7e72",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-418d5e65bb1065c3",
       "dateValue": "2027-01-05T10:45",
       "endDateValue": "2027-01-05T12:00",
       "title": "Baby Lapsit Storytime",
@@ -85,7 +98,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6ad91baa29c3d600333188ff",
+      "id": "series-4c05426f211c8bbd",
       "dateValue": "2027-01-05T11:00",
       "endDateValue": "2027-01-05T12:00",
       "title": "Family Storytime",
@@ -98,7 +111,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6ae388265ea4c386b3ebde79",
+      "id": "series-cf547fe68def7771",
       "dateValue": "2027-01-05T11:00",
       "endDateValue": "2027-01-05T12:00",
       "title": "Family Storytime + Stay & Play",
@@ -124,7 +137,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b0f03826aa6bd003a31a824",
+      "id": "series-52819ded4314172c",
       "dateValue": "2027-01-05T11:00",
       "endDateValue": "2027-01-05T12:00",
       "title": "Family Storytime with Stay and Play",
@@ -510,19 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2af0127825e56fabbf25be",
       "status": "missing",
       "sourceFingerprint": "69613c4ed4958ef665d195daf32d29027891b09be049801e7b3930558f83648d",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6aab3cbaca248a002916677e",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T16:45",
-      "title": "STEM Wednesday: Paper Engineers: The Great Bridge Challenge!",
-      "description": "Using just sheets of paper, you'll design, fold, and test your very own bridge to see how much weight it can carry.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6aab3cbaca248a002916677e",
-      "status": "missing",
-      "sourceFingerprint": "1a5c45c91cc602f944af8e3aa64fafec2746cceb386ec2a1f8f59590276c50fe",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }
