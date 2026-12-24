@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official organizer discovery review on December 24, 2026",
+  "entries": [
+    {
+      "id": "editorial-happy-hollow-noon-years-eve-2026-12-31",
+      "title": "Happy Hollow 午间跨年庆典",
+      "description": "看悠悠球表演、做手工、玩游戏，再和小龙丹尼一起在正午倒数，提前迎接新年。",
+      "sourceFingerprint": "918a9f8cad888220c720b6f637821743ffa9d90484fcb6511f384a3a462b41b9",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-24T16:20:00Z"
+    },
+    {
+      "id": "editorial-happy-hollow-zoo-spies-2027-02-15",
+      "title": "二月动物园侦探营",
+      "description": "这个为期五天的营队无需家长陪同。小侦探们沿着线索探索动物园，解开动物谜题。",
+      "sourceFingerprint": "1b30e0b37de7b4ccd76b9b61db3acf5b028840e998878b18a4d1a399264c2444",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-24T16:20:00Z"
+    },
+    {
+      "id": "editorial-sccp-backyard-birding-basics-2026-12-27",
+      "title": "后院观鸟入门",
+      "description": "跟着公园讲解员寻找本地鸟类，学习辨认方法。现场可借用双筒望远镜。",
+      "sourceFingerprint": "6c8b09669613a6df5670b151b87d5efdfbdaa756e479644e5dbdf5afa66efe88",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-24T16:20:00Z"
+    },
+    {
+      "id": "editorial-sccp-fungus-among-us-2027-01-10",
+      "title": "公园自然小课堂：认识真菌",
+      "description": "活动时段内可随时参加，了解真菌的生命周期，以及它们如何帮助森林保持健康。",
+      "sourceFingerprint": "d239d7fba9b1dc96e10e8213aa96928b3aaee5a7662587e06627b5f08c672323",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-24T16:20:00Z"
+    },
+    {
+      "id": "editorial-hidden-villa-winter-drop-in-2027-02-15",
+      "title": "Hidden Villa 冬季随到随参加活动",
+      "description": "到 Hidden Villa 参加冬季活动，可随时加入。农场将在临近活动时公布主题和集合地点。",
+      "sourceFingerprint": "327fb064362f747e2a7a142aa28ad0a286a9b9c7c46a62b4a17426522a28320b",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-24T16:20:00Z"
+    },
+    {
+      "id": "editorial-cupertino-symphonic-band-childrens-concert-2027-03-07",
+      "title": "Cupertino 交响管乐团儿童音乐会",
+      "description": "到 Quinlan 社区中心听 Cupertino 交响管乐团为孩子们演奏。",
+      "sourceFingerprint": "e04ae46e9967b0a87ace006784f3e37d02606ae5b7b3ef770ada8c09c20ba64d",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-24T16:20:00Z"
+    },
+    {
+      "id": "editorial-hidden-villa-behind-the-scenes-farmer-2027-01-17",
+      "title": "Hidden Villa 农场幕后导览",
+      "description": "跟着 Hidden Villa 的动物照护负责人走访谷仓与牧场，看看农场如何喂养和照顾动物。",
+      "sourceFingerprint": "43ca006d389856f5a7ea76c07b28be43b6c91e788f9a62c57323ad005640a857",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-24T16:20:00Z"
+    },
+    {
+      "id": "series-de4d43beeb86761c",
+      "title": "Palo Alto 儿童剧院校园演出：《神奇的收费亭》",
+      "description": "Juana Briones 小学的学生通过 Palo Alto 儿童剧院校园项目演出《神奇的收费亭》。",
+      "sourceFingerprint": "d77075e4140eb90321f98dca6eb0f0c975631c90f1df3d613fce0588fc693bf1",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-24T16:20:00Z"
+    }
+  ]
+}
