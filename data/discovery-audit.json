@@ -64,8 +64,8 @@
       "method": "happyhollow",
       "feedUrl": "https://happyhollow.org/events/",
       "status": "ok",
-      "next60Days": 0,
-      "next90Days": 0
+      "next60Days": 2,
+      "next90Days": 2
     },
     {
       "source": "Gilroy Gardens",
@@ -128,8 +128,8 @@
       "method": "search-only",
       "feedUrl": "",
       "status": "not run",
-      "next60Days": 0,
-      "next90Days": 0
+      "next60Days": 2,
+      "next90Days": 2
     },
     {
       "source": "City of San José",
@@ -184,8 +184,8 @@
       "method": "search-only",
       "feedUrl": "https://www.hiddenvilla.org/programs/individuals-families/",
       "status": "not run",
-      "next60Days": 1,
-      "next90Days": 1
+      "next60Days": 3,
+      "next90Days": 3
     },
     {
       "source": "Bayer Ballet",
@@ -257,7 +257,7 @@
       "feedUrl": "https://www.cupertinosymphonicband.org/",
       "status": "not run",
       "next60Days": 0,
-      "next90Days": 0
+      "next90Days": 1
     },
     {
       "source": "Alameda County Library",
@@ -277,7 +277,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 219,
+  "translationGaps": 230,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -316,6 +316,12 @@
       "url": "https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0"
     },
     {
+      "title": "Behind the Scenes with the Farmer",
+      "dateValue": "2027-01-17T15:00",
+      "registrationStatus": "required",
+      "url": "https://www.hiddenvilla.org/programs/catalog/565-behind-the-scenes-with-the-farmer/region-HV/"
+    },
+    {
       "title": "Wild Kratts Live! 2.0 – Activate Creature Power!",
       "dateValue": "2027-01-24T13:00",
       "registrationStatus": "required",
@@ -346,6 +352,12 @@
       "url": "https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0"
     },
     {
+      "title": "February Camp: Zoo Spies",
+      "dateValue": "2027-02-15T09:00",
+      "registrationStatus": "required",
+      "url": "https://happyhollow.org/learn/seasonal-camp/"
+    },
+    {
       "title": "Shrek The Musical – CMT San Jose",
       "dateValue": "2027-02-19T19:00",
       "registrationStatus": "required",
@@ -367,11 +379,6 @@
   "alerts": [
     {
       "kind": "coverage-review",
-      "source": "Happy Hollow Park & Zoo",
-      "detail": "No published events in the next 60 days; check the official calendar."
-    },
-    {
-      "kind": "coverage-review",
       "source": "Montalvo Arts Center",
       "detail": "No published events in the next 60 days; check the official calendar."
     },
@@ -384,11 +391,6 @@
       "kind": "search-only",
       "source": "Santa Clara County Parks",
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
-    },
-    {
-      "kind": "coverage-review",
-      "source": "Santa Clara County Parks",
-      "detail": "No published events in the next 60 days; check the official calendar."
     },
     {
       "kind": "search-only",
@@ -558,7 +560,7 @@
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "219 current translations require review in data/translation-gaps/."
+      "detail": "230 current translations require review in data/translation-gaps/."
     }
   ]
 }

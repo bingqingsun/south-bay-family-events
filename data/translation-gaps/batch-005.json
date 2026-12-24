@@ -1,11 +1,24 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-24T16:22:18.424Z",
+  "generatedAt": "2026-12-24T16:24:01.167Z",
   "generatedForDate": "2026-12-24",
   "batch": 5,
   "totalBatches": 6,
   "entries": [
+    {
+      "id": "rss-6b1326d7d1d542002ccb7502",
+      "dateValue": "2027-01-10T13:30",
+      "endDateValue": "2027-01-10T14:15",
+      "title": "Winter Magic Show: Magician Mike Della Penna",
+      "description": "Come warm yourself this season with a little fun and a whole lot of wonder!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1326d7d1d542002ccb7502",
+      "status": "missing",
+      "sourceFingerprint": "c87ad41a46b14b42360d5de1b62ccea8a7b2187b44fea70c53aa43e1f135aa13",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6a722160f213992f00c9732e",
       "dateValue": "2027-01-10T14:00",
@@ -512,19 +525,6 @@
       "sourceFingerprint": "bea457356c9c77c5f295a7e40acf354106df29bc14e50d3c5f3b3419109f19c5",
       "priorTitleZh": "儿童正念瑜伽与律动",
       "priorDescriptionZh": "孩子通过正念活动、伸展和呼吸，体验身心健康的乐趣。"
-    },
-    {
-      "id": "rss-6b25d34e6c2ff6003a161cb5",
-      "dateValue": "2027-01-30T10:30",
-      "endDateValue": "2027-01-30T11:30",
-      "title": "Sun Hing Lion Dance",
-      "description": "nbsp;A captivating and vibrant spectacle, the lion dance is a traditional Chinese performance that symbolizes strength, courage, and prosperity.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b25d34e6c2ff6003a161cb5",
-      "status": "missing",
-      "sourceFingerprint": "3b0e394fb7e76c9ffa19193c5c1326f7e03e38d387e40f46cf1eb1886a8257f8",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
     }
   ]
 }

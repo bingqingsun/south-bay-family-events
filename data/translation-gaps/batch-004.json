@@ -1,11 +1,24 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-24T16:22:18.424Z",
+  "generatedAt": "2026-12-24T16:24:01.167Z",
   "generatedForDate": "2026-12-24",
   "batch": 4,
   "totalBatches": 6,
   "entries": [
+    {
+      "id": "rss-6af3bcf4e14c170074fe934c",
+      "dateValue": "2027-01-08T16:00",
+      "endDateValue": "2027-01-08T17:00",
+      "title": "Friday Fun: Snowflake Paper Collage",
+      "description": "Whether you make one snowflake out of lots of pieces of paper, or a collage out of several snowflakes, we are so excited to see what you create!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6af3bcf4e14c170074fe934c",
+      "status": "missing",
+      "sourceFingerprint": "f004a54794722d8a4b8dfa9eb46416e54391d8206dc5477321de18ef03aca8d6",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6aa4454bf9ed2e00384fe323",
       "dateValue": "2027-01-08T16:00",
@@ -510,19 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6aea21b5901b02002cc72566",
       "status": "missing",
       "sourceFingerprint": "102edf4424bf69385c0c064193e80a6d1e2c997c9a1fa9f50e420f380f95dfa6",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b1326d7d1d542002ccb7502",
-      "dateValue": "2027-01-10T13:30",
-      "endDateValue": "2027-01-10T14:15",
-      "title": "Winter Magic Show: Magician Mike Della Penna",
-      "description": "Come warm yourself this season with a little fun and a whole lot of wonder!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1326d7d1d542002ccb7502",
-      "status": "missing",
-      "sourceFingerprint": "c87ad41a46b14b42360d5de1b62ccea8a7b2187b44fea70c53aa43e1f135aa13",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

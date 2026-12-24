@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:02:53.641Z",
+  "generatedAt": "2026-12-24T16:22:38.355Z",
   "configuredSources": 120,
   "directSources": 105,
   "fallbackSourcesRun": 0,
@@ -288,7 +288,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 160,
+      "failureStreak": 161,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -298,7 +298,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 160,
+      "failureStreak": 161,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -308,7 +308,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 160,
+      "failureStreak": 161,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -358,7 +358,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 70,
+      "failureStreak": 71,
       "error": "MLS official schedule was not valid: 404"
     },
     {
@@ -448,7 +448,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 93,
+      "failureStreak": 94,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
@@ -588,8 +588,8 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 24,
-      "error": "fetch failed"
+      "failureStreak": 25,
+      "error": "Google Visitor Experience calendar was not valid: 404"
     },
     {
       "key": "The Village at San Antonio Center|villageatsanantoniocenter.com|https://villageatsanantoniocenter.com/events/",
@@ -618,7 +618,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 82,
+      "failureStreak": 83,
       "error": "Wix official event list was not valid: 200"
     },
     {
@@ -1025,7 +1025,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 62,
+      "failureStreak": 63,
       "error": "Annual festival official page was not valid: 404"
     },
     {
@@ -1165,42 +1165,42 @@
   "alerts": [
     {
       "name": "Cinemark Century Oakridge 20",
-      "failureStreak": 160,
+      "failureStreak": 161,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark Century Great Mall 20",
-      "failureStreak": 160,
+      "failureStreak": 161,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark CineArts Santana Row",
-      "failureStreak": 160,
+      "failureStreak": 161,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "San Jose Earthquakes",
-      "failureStreak": 70,
+      "failureStreak": 71,
       "error": "MLS official schedule was not valid: 404"
     },
     {
       "name": "City of Los Altos Parks & Recreation",
-      "failureStreak": 93,
+      "failureStreak": 94,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
       "name": "Google Visitor Experience",
-      "failureStreak": 24,
-      "error": "fetch failed"
+      "failureStreak": 25,
+      "error": "Google Visitor Experience calendar was not valid: 404"
     },
     {
       "name": "365 Night Market",
-      "failureStreak": 82,
+      "failureStreak": 83,
       "error": "Wix official event list was not valid: 200"
     },
     {
       "name": "South Bay Clean Creeks Coalition",
-      "failureStreak": 62,
+      "failureStreak": 63,
       "error": "Annual festival official page was not valid: 404"
     }
   ],
@@ -1230,13 +1230,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1266,13 +1265,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1304,13 +1302,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1340,13 +1337,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1378,13 +1374,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1414,13 +1409,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1452,13 +1446,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1488,13 +1481,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1526,13 +1518,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1562,13 +1553,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1600,13 +1590,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1636,13 +1625,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1674,13 +1662,12 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 50,
+        "Hiller Aviation Museum": 52,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1709,48 +1696,47 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "Visit San Jose": 1
       }
     }
   },
   "paloAltoChildrensTheatreEnrichment": {
-    "checkedAt": "2026-12-24T14:02:53.641Z",
+    "checkedAt": "2026-12-24T16:22:38.355Z",
     "enriched": 2
   },
   "canonicalDetailEnrichment": {
     "frameworkVersion": "canonical-detail-enrichment-v1",
-    "checkedAt": "2026-12-24T14:02:53.641Z",
+    "checkedAt": "2026-12-24T16:22:38.355Z",
     "cached": 4,
-    "enriched": 434,
-    "fetch-blocked": 36,
+    "enriched": 466,
+    "fetch-blocked": 5,
     "identity-mismatch": 30,
     "fieldUpdates": {
-      "place": 235,
-      "description": 353,
-      "endDateValue": 324,
-      "address": 15,
+      "place": 262,
+      "description": 383,
+      "endDateValue": 355,
+      "address": 17,
       "ageSource": 1
     }
   },
   "officialImageEnrichment": {
     "frameworkVersion": "official-image-enrichment-v2",
-    "checkedAt": "2026-12-24T14:02:53.641Z",
-    "official": 426,
-    "unclassified": 76,
+    "checkedAt": "2026-12-24T16:22:38.355Z",
+    "official": 458,
+    "unclassified": 45,
     "missing": 2,
     "failure:no_verified_official_image_candidate": 2
   },
   "editorialCoverGeneration": {
     "frameworkVersion": "editorial-cover-v1",
-    "checkedAt": "2026-12-24T14:02:53.641Z",
+    "checkedAt": "2026-12-24T16:22:38.355Z",
     "generated": 2,
     "byReason": {
       "no_verified_official_image_candidate": 2
@@ -1769,7 +1755,7 @@
     "Midpeninsula Regional Open Space District": 2,
     "Official cinema listings": 1,
     "Filoli Historic House & Garden": 3,
-    "Hiller Aviation Museum": 18,
+    "Hiller Aviation Museum": 19,
     "City of Cupertino": 8,
     "Gilroy Gardens": 1,
     "Symphony San Jose": 4,
@@ -1795,16 +1781,16 @@
   },
   "officialImageMirror": {
     "frameworkVersion": "official-image-mirror-v1",
-    "checkedAt": "2026-12-24T14:04:50.361Z",
+    "checkedAt": "2026-12-24T16:23:53.402Z",
     "configuredSources": 1,
     "mirroredEvents": 2,
     "mirroredAssets": 2,
     "failures": []
   },
   "publishedImageCoverage": {
-    "checkedAt": "2026-12-24T14:04:51.392Z",
-    "officialOrSource": 507,
-    "illustration": 11,
+    "checkedAt": "2026-12-24T16:23:54.010Z",
+    "officialOrSource": 508,
+    "illustration": 17,
     "missing": 0,
     "unresolvedOfficial": [
       {
@@ -1813,9 +1799,19 @@
         "reason": "no_loadable_event_image"
       },
       {
+        "id": "editorial-sccp-backyard-birding-basics-2026-12-27",
+        "title": "Backyard Birding Basics",
+        "reason": "detail_http_403"
+      },
+      {
         "id": "editorial-cdm-noon-years-eve-2026",
         "title": "Noon Year's Eve – Children's Discovery Museum",
         "reason": "detail_http_403"
+      },
+      {
+        "id": "editorial-happy-hollow-noon-years-eve-2026-12-31",
+        "title": "Noon Year's Eve at Happy Hollow",
+        "reason": "no_loadable_event_image"
       },
       {
         "id": "calendar-10000828",
@@ -1828,8 +1824,18 @@
         "reason": "detail_http_403"
       },
       {
+        "id": "editorial-sccp-fungus-among-us-2027-01-10",
+        "title": "Fungus Among Us: Nature Pop-up",
+        "reason": "detail_http_403"
+      },
+      {
         "id": "editorial-sjprns-little-snowflakes-2027-01-16",
         "title": "Little Snowflakes: A Frozen Sensory Adventure",
+        "reason": "no_loadable_event_image"
+      },
+      {
+        "id": "editorial-hidden-villa-behind-the-scenes-farmer-2027-01-17",
+        "title": "Behind the Scenes with the Farmer",
         "reason": "no_loadable_event_image"
       },
       {
@@ -1858,11 +1864,21 @@
         "reason": "no_loadable_event_image"
       },
       {
+        "id": "editorial-happy-hollow-zoo-spies-2027-02-15",
+        "title": "February Camp: Zoo Spies",
+        "reason": "no_loadable_event_image"
+      },
+      {
+        "id": "editorial-hidden-villa-winter-drop-in-2027-02-15",
+        "title": "Winter Drop-In Program at Hidden Villa",
+        "reason": "no_loadable_event_image"
+      },
+      {
         "id": "editorial-pact-rumpelstiltskin-2027",
         "title": "Playhouse Series: Rumpelstiltskin",
         "reason": "no_loadable_event_image"
       }
     ],
-    "generated": 11
+    "generated": 17
   }
 }
