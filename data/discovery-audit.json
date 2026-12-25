@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "auditedForDate": "2026-12-24",
+  "auditedForDate": "2026-12-25",
   "horizonDays": 90,
   "coverage": [
     {
@@ -8,16 +8,16 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?audiences=5b28181c4727c7344c796675%2C5b28181c4727c7344c796676%2C5b28181c4727c7344c796677%2C5b28181c4727c7344c796678%2C5b28181c4727c7344c796679%2C5b28181c4727c7344c79667a%2C5b2a5dcb2c1d736b168c62ac",
       "status": "ok",
-      "next60Days": 126,
-      "next90Days": 126
+      "next60Days": 132,
+      "next90Days": 132
     },
     {
       "source": "San José Public Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events",
       "status": "ok",
-      "next60Days": 191,
-      "next90Days": 191
+      "next60Days": 192,
+      "next90Days": 192
     },
     {
       "source": "Palo Alto City Library",
@@ -127,7 +127,7 @@
       "source": "Santa Clara County Parks",
       "method": "search-only",
       "feedUrl": "",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 2,
       "next90Days": 2
     },
@@ -135,7 +135,7 @@
       "source": "City of San José",
       "method": "search-only",
       "feedUrl": "",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -151,7 +151,7 @@
       "source": "City of Mountain View",
       "method": "search-only",
       "feedUrl": "",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -167,7 +167,7 @@
       "source": "Santa Clara Community Calendar",
       "method": "search-only",
       "feedUrl": "",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -183,7 +183,7 @@
       "source": "Hidden Villa",
       "method": "search-only",
       "feedUrl": "https://www.hiddenvilla.org/programs/individuals-families/",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 3,
       "next90Days": 3
     },
@@ -191,7 +191,7 @@
       "source": "Bayer Ballet",
       "method": "search-only",
       "feedUrl": "https://www.bayerballet.com/onstage",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -199,7 +199,7 @@
       "source": "Mountain View Center for the Performing Arts",
       "method": "search-only",
       "feedUrl": "https://tickets.mvcpa.com/",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -207,7 +207,7 @@
       "source": "Billy Jones Wildcat Railroad",
       "method": "search-only",
       "feedUrl": "https://www.bjwrr.org/calendar",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 1,
       "next90Days": 1
     },
@@ -215,7 +215,7 @@
       "source": "Campbell Museums",
       "method": "search-only",
       "feedUrl": "https://www.campbellmuseums.com/events-main",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -223,7 +223,7 @@
       "source": "South Valley Civic Theatre",
       "method": "search-only",
       "feedUrl": "https://www.svct.org/",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -247,7 +247,7 @@
       "source": "BigBang Artwork",
       "method": "search-only",
       "feedUrl": "https://bigbangartwork.org/event-home-en/",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -255,7 +255,7 @@
       "source": "Cupertino Symphonic Band",
       "method": "search-only",
       "feedUrl": "https://www.cupertinosymphonicband.org/",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 1
     },
@@ -263,7 +263,7 @@
       "source": "Alameda County Library",
       "method": "search-only",
       "feedUrl": "https://aclibrary.bibliocommons.com/v2/events",
-      "status": "not run",
+      "status": "ok",
       "next60Days": 0,
       "next90Days": 0
     },
@@ -277,7 +277,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 230,
+  "translationGaps": 238,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -520,12 +520,12 @@
     {
       "kind": "ticket-review",
       "source": "San Jose Holiday Lights 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 44 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 45 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Lights",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 44 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 45 days ago."
     },
     {
       "kind": "ticket-review",
@@ -535,32 +535,37 @@
     {
       "kind": "ticket-review",
       "source": "New Year's Eve Celebration at Gilroy Gardens",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 23 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 24 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Little Snowflakes: A Frozen Sensory Adventure",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 13 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 14 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Wild Kratts Live! 2.0 – Activate Creature Power!",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.ticketmaster.com/wild-kratts-live-20-activate-creature-san-jose-california-01-24-2027/event/1C00651AAFF84EE0). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.ticketmaster.com/wild-kratts-live-20-activate-creature-san-jose-california-01-24-2027/event/1C00651AAFF84EE0). Last verified 10 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Dig In! Teen Sustainability & Agriculture Program",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.hiddenvilla.org/programs/catalog/573-dig-in/region-HV/). Last verified 7 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Little Love Bugs: A Valentine's Sensory Adventure",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 13 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 14 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Sesame Street Live: Elmo's Got the Moves",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves). Last verified 13 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves). Last verified 14 days ago."
     },
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "230 current translations require review in data/translation-gaps/."
+      "detail": "238 current translations require review in data/translation-gaps/."
     }
   ]
 }

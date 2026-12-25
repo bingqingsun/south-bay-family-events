@@ -1,11 +1,76 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-24T16:24:01.167Z",
-  "generatedForDate": "2026-12-24",
+  "generatedAt": "2026-12-25T14:01:59.216Z",
+  "generatedForDate": "2026-12-25",
   "batch": 2,
   "totalBatches": 6,
   "entries": [
+    {
+      "id": "series-8169c259e5be512b",
+      "dateValue": "2027-01-03T15:15",
+      "endDateValue": "2027-01-03T16:15",
+      "title": "Family Storytime + Stay & Play",
+      "description": "\\nAfter Storytime concludes, families are invited to Stay Play!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a722151e30fe4845966cac1",
+      "status": "missing",
+      "sourceFingerprint": "e1e28fb1c1d9c3c19a16d013fd5364d2f96726fb7026dc7efac82d0d8dac66db",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-30cf842489b434e4",
+      "dateValue": "2027-01-03T16:00",
+      "endDateValue": "2027-01-03T17:00",
+      "title": "Family Storytime + Stay & Play",
+      "description": "\\nStorytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1313986c2ff6003a12bb52",
+      "status": "missing",
+      "sourceFingerprint": "5a0a73c8cd340ab3d7343c5f1228ed4fbbc84b4034bb8bb047f23bd9fd6c8115",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-acd6cdae602a86c0",
+      "dateValue": "2027-01-04T13:00",
+      "endDateValue": "2027-01-04T14:00",
+      "title": "Break Boredom Busters",
+      "description": "Meet at the Library for a fun activity to break up the day.nbsp;Monday - Thursday atnbsp;1:00 we will have a “boredom buster” for kids to do.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b242b98a2cc91003a5722eb",
+      "status": "missing",
+      "sourceFingerprint": "e77d090f128c74dd63ede3e36b866e48c5b51342c31187c07fd879e5e33caaa4",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "calendar-10000828",
+      "dateValue": "2027-01-04T14:30:00",
+      "endDateValue": "2027-01-04T16:00:00",
+      "title": "Winter Bird Count Hike",
+      "description": "Bundle up and discover who’s spending the winter in the baylands right outside our doors.",
+      "source": "CuriOdyssey",
+      "sourceUrl": "https://curiodyssey.org/event/winter-bird-count-hike/2027-01-04/",
+      "status": "missing",
+      "sourceFingerprint": "423541a0e97e6b02b5e6d43053879dfdff8179b9b4e002b6debc52726242e4f9",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-6cab07209682ac9a",
+      "dateValue": "2027-01-04T15:00",
+      "endDateValue": "2027-01-04T16:00",
+      "title": "Reading to Children with Aysha",
+      "description": "Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad91b2b29c3d60033318857",
+      "status": "missing",
+      "sourceFingerprint": "5334b1a8325caa866b490ce694e3305ea17593c8aec0ed7c176303e095e7c16d",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6b172a6cbc2a230033558615",
       "dateValue": "2027-01-04T15:00",
@@ -85,19 +150,6 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "series-b0a5389e0b62dacf",
-      "dateValue": "2027-01-04T18:30",
-      "endDateValue": "2027-01-04T19:00",
-      "title": "Pajama Storytime [Hora de Cuentos en Pijama]",
-      "description": "Learning while having fun.Every Monday at 6:30pm, in the Burrow\\n--\\nAcompañenos en nuestra Hora de Cuentos en Pijama en la biblioteca de Gilroy, donde leemos cuentos, cantamos canciones, y jugamos con la bibliotecario Cameron.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2c68f0a2cc91003a58a6a3",
-      "status": "missing",
-      "sourceFingerprint": "79ed9269c1d93c500a72bd4da7e490fc04bf8520b6900853aaac5b1c26ba7e72",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
       "id": "series-418d5e65bb1065c3",
       "dateValue": "2027-01-05T10:45",
       "endDateValue": "2027-01-05T12:00",
@@ -137,7 +189,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b1f18e3c3c08a00336bcf6e",
+      "id": "series-07f9eb19903d4729",
       "dateValue": "2027-01-05T11:00",
       "endDateValue": "2027-01-05T12:00",
       "title": "Family Storytime and Stay & Play",
@@ -163,7 +215,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-677c54effea9b97171fe8f9f",
+      "id": "series-60daf8c372e984c5",
       "dateValue": "2027-01-05T11:00",
       "endDateValue": "2027-01-05T12:00",
       "title": "Infant & Toddler Storytime at Seven Trees",
@@ -189,17 +241,17 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b298b577825e56fabbf0383",
+      "id": "series-d2fa08c53720aec4",
       "dateValue": "2027-01-05T11:30",
       "endDateValue": "2027-01-05T12:30",
       "title": "Bilingual Toddler Storytime / Tiempo de Cuentos & Stay and Play",
       "description": "Bilingual Toddler Storytime is designed for toddlers to engage in early literacy activities such as stories, rhymes, fingerplays, and movement.",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b298b577825e56fabbf0383",
-      "status": "missing",
+      "status": "stale",
       "sourceFingerprint": "2f9944cf4cf14fa21566e1cbde09c95490b04af3233166d8d9c06b3979c1e10a",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
+      "priorTitleZh": "双语幼儿故事会与自由玩耍",
+      "priorDescriptionZh": "故事会后有 30 分钟自由玩耍时间，并提供适龄玩具。故事会为上午 11:30 至中午，自由玩耍为中午至 12:30。"
     },
     {
       "id": "rss-6b0e2f2a213f6602f1f5c093",
@@ -471,58 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b05cd2545248f0033af92e5",
       "status": "missing",
       "sourceFingerprint": "857c00eaa457aae28bc704c098d50ef6ff5acaa497b86966034b57c7134cc141",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b1caa6bb934482c609b1204",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T17:00",
-      "title": "Crochet Club",
-      "description": "A casual crochet club for all skill levels.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1caa6bb934482c609b1204",
-      "status": "missing",
-      "sourceFingerprint": "39b62a329970abaea4806b7ea49d5fa585c1e8f627270454d743c098e068523d",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b21e3096c2ff6003a155c93",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T17:30",
-      "title": "Family Movie Club: Inside Out 2",
-      "description": "Popcorn will be provided, and we will have coloring pages available for those who prefer a quiet activity during the movie.\\nFree.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b21e3096c2ff6003a155c93",
-      "status": "missing",
-      "sourceFingerprint": "7bfdac31efdda310e4ba50d9479f232e74da82f3e2b9e3bdd283a1236b347a6b",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b05d6132c95110045344f3d",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T17:00",
-      "title": "Reading Buddy in English & Spanish",
-      "description": "Children in kindergartennbsp;through 3rd grade are invited to read aloud in English ornbsp;Spanish to trained teen volunteers who will offer encouragement and help with pronunciation when needed.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b05d6132c95110045344f3d",
-      "status": "missing",
-      "sourceFingerprint": "d22439da6292c52df489ac29de9e1cf7881e7364da7b00fddaec49e2a14b6c03",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6adbea97a6e1da73bc898620",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T17:00",
-      "title": "Reading to Furry Friends",
-      "description": "Children are invited to practice reading to gentle, trained assistance dogs who love books.nbsp;\\nEliminate fines ornbsp;fees related to lost or damaged items by being read to.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6adbea97a6e1da73bc898620",
-      "status": "missing",
-      "sourceFingerprint": "10b6ae0d4161d75bedccda412901ccf98bc15471e8439ebefc09e3869edb1ad7",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

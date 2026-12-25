@@ -1,8 +1,8 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-24T16:24:01.167Z",
-  "generatedForDate": "2026-12-24",
+  "generatedAt": "2026-12-25T14:01:59.216Z",
+  "generatedForDate": "2026-12-25",
   "batch": 1,
   "totalBatches": 6,
   "entries": [
@@ -18,6 +18,19 @@
       "sourceFingerprint": "a4510b37c2dd2f754b61425a9c674fad71a7d6ade0040e87fa322eac37650911",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b0f5ee2f73c4c0284f40ef1",
+      "dateValue": "2026-12-21",
+      "endDateValue": "2026-12-27T23:59:59",
+      "title": "ALL GONE! Winter Grab and Go Craft for Adults and Teens: Watercolor Postcard",
+      "description": "\\nWeek 1: Watercolor Postcard\\nThis kit contains the supplies to make your own hand-painted watercolor postcard to send to a loved one and make their winter a little brighter.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0f5ee2f73c4c0284f40ef1",
+      "status": "stale",
+      "sourceFingerprint": "bb37196ed4540b4a02fe728e732b46159c73b428d030ea722fbea62ffec9f4fa",
+      "priorTitleZh": "成人及青少年冬季自取手工包：水彩明信片",
+      "priorDescriptionZh": "第 1 周：水彩明信片。材料包包含制作手绘水彩明信片所需的用品，可将明信片寄给亲友，为他们的冬日增添一点亮色。"
     },
     {
       "id": "series-b7189517f26ea8a4",
@@ -81,6 +94,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/69e687f0b6c4ac1fedcda51c",
       "status": "missing",
       "sourceFingerprint": "84441d51984369c4c40157a41fa8e708d1657078700b36786993656e0045758f",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b0243903d53232988764152",
+      "dateValue": "2026-12-26T10:30",
+      "endDateValue": "2026-12-26T11:30",
+      "title": "Winter Magic Show with Magician Mike Della Penna",
+      "description": "All ages are welcome to come laugh, smile, and participate in this very special seasonal magic show.\\nMagician Mike Della Penna is a favorite at preschools, libraries and family venues.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b0243903d53232988764152",
+      "status": "missing",
+      "sourceFingerprint": "77d59b3f3c29c317ef533c29f99516d30109cc2bbaee83a14d4ce9a9976e08fa",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -176,15 +202,15 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a7fafcfaafa6100295cbd5d",
+      "id": "series-05c79973aabf1654",
       "dateValue": "2026-12-28T18:30",
-      "endDateValue": "2026-12-28T19:30",
-      "title": "Pajama Storytime [Hora de Cuentos en Pijama]",
+      "endDateValue": "2026-12-28T19:00",
+      "title": "Pajama Storytime / Hora de cuentos en pijama",
       "description": "Learning while having fun.Every Monday at 6:30pm, in the Burrow\\n--\\nAcompañenos en nuestra Hora de Cuentos en Pijama en la biblioteca de Gilroy, donde leemos cuentos, cantamos canciones, y jugamos con la bibliotecario Cameron.",
       "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6a7fafcfaafa6100295cbd5d",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2d7309c3c08a00336e7375",
       "status": "missing",
-      "sourceFingerprint": "79ed9269c1d93c500a72bd4da7e490fc04bf8520b6900853aaac5b1c26ba7e72",
+      "sourceFingerprint": "f49408d3bdc3465d848aa9a7c9063c0ecb4a642808d9f961f4dd657aa2f0007d",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -252,6 +278,19 @@
       "sourceFingerprint": "716c9989506c4bdffea4dc4d66eec677820656879e3ec66a4fdee541008fa60c",
       "priorTitleZh": "儿童与照护者玩伴聚会",
       "priorDescriptionZh": "孩子在互动游戏中学习分享、轮流和合作，照护者也可以与其他家庭建立联系。"
+    },
+    {
+      "id": "series-ffb37d06455a2790",
+      "dateValue": "2026-12-30T14:00",
+      "endDateValue": "2026-12-30T15:45",
+      "title": "Family Movie & Snacks",
+      "description": "Join us to watch a family movie and enjoy snacks while supplies last.nbsp;It's a cozy winter time for the family!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2d8608a2cc91003a58d141",
+      "status": "missing",
+      "sourceFingerprint": "309059625d35aee0a3a2d9cdc0a920881ba073c731f21dd924d945e0cc5470fc",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
     },
     {
       "id": "series-8653189855c4681b",
@@ -341,6 +380,32 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b272f23357d162f6abd15f9",
       "status": "missing",
       "sourceFingerprint": "955f0ea3035cd22580c7d367156f404779f441d21ea8ec9cc1e850d6b14c3025",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-441b791d1de43fc2",
+      "dateValue": "2027-01-03",
+      "endDateValue": "2027-01-03T23:59:59",
+      "title": "Heart Wave: An Art Exhibit",
+      "description": "Enjoy the delightful paintingsnbsp;of Stella Jia.nbsp;Stella’s art is a conversation between two worlds.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2d816812cb570045111b38",
+      "status": "missing",
+      "sourceFingerprint": "5988d4de571d05f8ac7f40f0ee7003eafb8ab68597eed5ef279ad03e4cf94c20",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-2a050e739e389ed0",
+      "dateValue": "2027-01-03",
+      "endDateValue": "2027-01-03T23:59:59",
+      "title": "Rhythms of Color: An Art Exhibit",
+      "description": "Charlene Sawe's exhibit will be on display in Saratoga Library's Lobby duringnbsp;open hours in January and Februarynbsp;2027.\\nAbout the ExhibitThis exhibition brings together abstract and impressionistnbsp;paintings that explore the emotional language of color, movement, and form.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2d7fa6bc2a230033599430",
+      "status": "missing",
+      "sourceFingerprint": "9464c83532544a4f7fcfaaa866c941e03b6cffb4e0d55e958c7a66512825f03b",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -458,71 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6ab2a51386d845003117f27b",
       "status": "missing",
       "sourceFingerprint": "6da7c04209a86bfb6040626afc59a7d1b988a4cfc8fe09da221d8bef250d9b97",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-8169c259e5be512b",
-      "dateValue": "2027-01-03T15:15",
-      "endDateValue": "2027-01-03T16:15",
-      "title": "Family Storytime + Stay & Play",
-      "description": "\\nAfter Storytime concludes, families are invited to Stay Play!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a722151e30fe4845966cac1",
-      "status": "missing",
-      "sourceFingerprint": "e1e28fb1c1d9c3c19a16d013fd5364d2f96726fb7026dc7efac82d0d8dac66db",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-30cf842489b434e4",
-      "dateValue": "2027-01-03T16:00",
-      "endDateValue": "2027-01-03T17:00",
-      "title": "Family Storytime + Stay & Play",
-      "description": "\\nStorytime is designed to accommodate a mix of ages and invites the entire family to participate in early literacy activities such as stories, songs, rhymes, fingerplays, and movement activities.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1313986c2ff6003a12bb52",
-      "status": "missing",
-      "sourceFingerprint": "5a0a73c8cd340ab3d7343c5f1228ed4fbbc84b4034bb8bb047f23bd9fd6c8115",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-acd6cdae602a86c0",
-      "dateValue": "2027-01-04T13:00",
-      "endDateValue": "2027-01-04T14:00",
-      "title": "Break Boredom Busters",
-      "description": "Meet at the Library for a fun activity to break up the day.nbsp;Monday - Thursday atnbsp;1:00 we will have a “boredom buster” for kids to do.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b242b98a2cc91003a5722eb",
-      "status": "missing",
-      "sourceFingerprint": "e77d090f128c74dd63ede3e36b866e48c5b51342c31187c07fd879e5e33caaa4",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "calendar-10000828",
-      "dateValue": "2027-01-04T14:30:00",
-      "endDateValue": "2027-01-04T16:00:00",
-      "title": "Winter Bird Count Hike",
-      "description": "Bundle up and discover who’s spending the winter in the baylands right outside our doors.",
-      "source": "CuriOdyssey",
-      "sourceUrl": "https://curiodyssey.org/event/winter-bird-count-hike/2027-01-04/",
-      "status": "missing",
-      "sourceFingerprint": "423541a0e97e6b02b5e6d43053879dfdff8179b9b4e002b6debc52726242e4f9",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-6cab07209682ac9a",
-      "dateValue": "2027-01-04T15:00",
-      "endDateValue": "2027-01-04T16:00",
-      "title": "Reading to Children with Aysha",
-      "description": "Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad91b2b29c3d60033318857",
-      "status": "missing",
-      "sourceFingerprint": "5334b1a8325caa866b490ce694e3305ea17593c8aec0ed7c176303e095e7c16d",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }
