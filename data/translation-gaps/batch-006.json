@@ -1,24 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-25T14:01:59.216Z",
-  "generatedForDate": "2026-12-25",
+  "generatedAt": "2026-12-26T13:26:02.154Z",
+  "generatedForDate": "2026-12-26",
   "batch": 6,
-  "totalBatches": 6,
+  "totalBatches": 7,
   "entries": [
-    {
-      "id": "rss-6b2da82aa2cc91003a58d6c2",
-      "dateValue": "2027-01-20T18:00",
-      "endDateValue": "2027-01-20T20:00",
-      "title": "Beginner Acoustic and Sing Along Jam",
-      "description": "Play music together at our monthly Beginner Acoustic and Sing Alongnbsp;Jam session!",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2da82aa2cc91003a58d6c2",
-      "status": "missing",
-      "sourceFingerprint": "5fd72011cfd6600c1b53b07369eeb1add7205117b707b566b5b23f8c4cdf08bc",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6b25922b89c5d52f83614ba4",
       "dateValue": "2027-01-23T11:00",
@@ -345,9 +332,22 @@
       "priorDescriptionZh": "有 5–14 岁学龄儿童的家庭可一起做美术手工，或参加动手 STEM 活动。"
     },
     {
+      "id": "rss-6b2d7682bc2a230033599268",
+      "dateValue": "2027-02-13T14:00",
+      "endDateValue": "2027-02-13T15:00",
+      "title": "Valentine's Day Card Craft for Tweens & Teens",
+      "description": "Use a variety of craft supplies to design unique and personalized cards.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2d7682bc2a230033599268",
+      "status": "missing",
+      "sourceFingerprint": "04be597c0894284d16424f5db11d43f5e63f5b6229bee3ac325772554438d02e",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6b248ab44f94b82ff052d512",
       "dateValue": "2027-02-13T15:00",
-      "endDateValue": "2027-02-13T16:30:00",
+      "endDateValue": "2027-02-13T16:30",
       "title": "Author Talk: History and Mystery of Iranian Sacred Dance, Music, and Rituals",
       "description": "This program features a research-based author lecture by internationally acclaimed scholar and choreographer, Dr. Farima Berenji, presenting her book, Companions of the Sun.",
       "source": "Palo Alto City Library",
@@ -356,6 +356,19 @@
       "sourceFingerprint": "84e9a5ef43e8d239c45e79f6bd0636aba352053d1ce7c3eb07737a395edb50ab",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6aceffd4ebad220045453a87",
+      "dateValue": "2027-02-13T15:00",
+      "endDateValue": "2027-02-13T17:00",
+      "title": "Community Threads: Lunar New Year Felt Goat",
+      "description": "We will be onlynbsp;hand sewing in this workshop.nbsp;nbsp;Open to teens and adults only.Workshop suitable for the advanced beginner, intermediate, or advanced sewist.",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6aceffd4ebad220045453a87",
+      "status": "stale",
+      "sourceFingerprint": "1af9bc5340e748ae0f1a33add48aa46dbb88bff21fb694771fd8ab69ad590eb7",
+      "priorTitleZh": "社区手工：新年羊毛毡小羊",
+      "priorDescriptionZh": "动手制作农历新年主题的羊毛毡小羊。"
     },
     {
       "id": "calendar-282279",
@@ -373,7 +386,7 @@
     {
       "id": "rss-6b03394704009d00338a67ed",
       "dateValue": "2027-02-21T15:00",
-      "endDateValue": "2027-02-21T17:00:00",
+      "endDateValue": "2027-02-21T17:00",
       "title": "Documentary Screening-Zora Neale Hurston: Claiming a Space",
       "description": "She would make several trips to the American South and the Caribbean, documenting the lives of rural Black people and collecting their stories.",
       "source": "Palo Alto City Library",
@@ -382,6 +395,45 @@
       "sourceFingerprint": "9d65131ce01c6031c21051b7fd23169a93f2de8c6130e84621658296f4c399cb",
       "priorTitleZh": "纪录片放映：《Zora Neale Hurston: Claiming Space》",
       "priorDescriptionZh": "影片讲述她多次前往美国南部和加勒比地区，记录当地黑人乡村社区的生活并收集他们的故事。"
+    },
+    {
+      "id": "rss-6ac5c06b754bb0003ac33b5e",
+      "dateValue": "2027-02-27T15:30",
+      "endDateValue": "2027-02-27T16:30",
+      "title": "STEAM Lab Saturday: Robot Hand!",
+      "description": "Build a robot hand that moves!",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6ac5c06b754bb0003ac33b5e",
+      "status": "stale",
+      "sourceFingerprint": "fe480cd44d43148c0aafd3698e56b5539e3eab69dd9fd8197a6f8dfbe130f93f",
+      "priorTitleZh": "周六 STEAM：机器人手",
+      "priorDescriptionZh": "孩子们动手探索工程设计、机器人技术与创意制作。"
+    },
+    {
+      "id": "series-028b6958a901bc50",
+      "dateValue": "2027-03-06T10:30",
+      "endDateValue": "2027-03-06T11:00",
+      "title": "Family Storytime",
+      "description": "nbsp;Come sing, rhyme, and read stories with us!",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6a3313053e640a440019dd86",
+      "status": "stale",
+      "sourceFingerprint": "fe69e3b7d38fcee1deead79e51dcc37111e17a762e9de86deafbe61216f2e925",
+      "priorTitleZh": "家庭故事会",
+      "priorDescriptionZh": "一起唱歌、念童谣、读故事，庆祝情人节。"
+    },
+    {
+      "id": "series-1e2081ee0aa3e7ca",
+      "dateValue": "2027-03-06T13:00",
+      "endDateValue": "2027-03-06T14:00",
+      "title": "Mindfulness Meditation",
+      "description": "It is open to all levels of experience and no registration is required.\\nParticipants are encouraged to bring their own yoga mats and/or meditation cushions.nbsp;Chairs are availablenbsp;for those who do not bring them.\\nPhuong is a Buddhist nun experienced in leading mindfulness meditation.",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6ac95b00a85a2c00337e7599",
+      "status": "stale",
+      "sourceFingerprint": "5e326ae66754a73bb91e786c8624356b6789f2ad2022fcfccd50c162940d1291",
+      "priorTitleZh": "正念冥想",
+      "priorDescriptionZh": "每场有 30 分钟坐姿冥想、15 分钟释放冥想及 15 分钟小组分享与问答。欢迎有无经验的人参加，无需报名。"
     },
     {
       "id": "editorial-hiller-glider-discovery-2027-03-07",
@@ -465,32 +517,6 @@
       "id": "mlb-866881",
       "dateValue": "2027-04-16T19:00",
       "endDateValue": "2027-04-16T23:00:00",
-      "title": "San Jose Giants vs Rancho Cucamonga Quakes",
-      "description": "Official San Jose Giants home game against Rancho Cucamonga Quakes at Excite Ballpark.",
-      "source": "San Jose Giants",
-      "sourceUrl": "https://www.milb.com/san-jose/schedule",
-      "status": "missing",
-      "sourceFingerprint": "317c00cd794c978184fc30ed41aebf26766a0b83f576d1b56bf0256811b64053",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "mlb-866879",
-      "dateValue": "2027-04-17T17:00",
-      "endDateValue": "2027-04-17T21:00:00",
-      "title": "San Jose Giants vs Rancho Cucamonga Quakes",
-      "description": "Official San Jose Giants home game against Rancho Cucamonga Quakes at Excite Ballpark.",
-      "source": "San Jose Giants",
-      "sourceUrl": "https://www.milb.com/san-jose/schedule",
-      "status": "missing",
-      "sourceFingerprint": "317c00cd794c978184fc30ed41aebf26766a0b83f576d1b56bf0256811b64053",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "mlb-866875",
-      "dateValue": "2027-04-18T13:00",
-      "endDateValue": "2027-04-18T17:00:00",
       "title": "San Jose Giants vs Rancho Cucamonga Quakes",
       "description": "Official San Jose Giants home game against Rancho Cucamonga Quakes at Excite Ballpark.",
       "source": "San Jose Giants",

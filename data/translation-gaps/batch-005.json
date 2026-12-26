@@ -1,10 +1,10 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-25T14:01:59.216Z",
-  "generatedForDate": "2026-12-25",
+  "generatedAt": "2026-12-26T13:26:02.154Z",
+  "generatedForDate": "2026-12-26",
   "batch": 5,
-  "totalBatches": 6,
+  "totalBatches": 7,
   "entries": [
     {
       "id": "rss-6b11b7ad0b1c3600d4c459e7",
@@ -33,7 +33,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b232a65bc2a23003357c498",
+      "id": "series-3525beb9f6f50640",
       "dateValue": "2027-01-09T15:30",
       "endDateValue": "2027-01-09T17:00",
       "title": "Open Poetry Readings",
@@ -133,19 +133,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1326d7d1d542002ccb7502",
       "status": "missing",
       "sourceFingerprint": "c87ad41a46b14b42360d5de1b62ccea8a7b2187b44fea70c53aa43e1f135aa13",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6970253094297d3600a66ca5",
-      "dateValue": "2027-01-10T14:00",
-      "endDateValue": "2027-01-10T15:30",
-      "title": "Board Game Sunday!",
-      "description": "Everyone is invited to play board games!",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6970253094297d3600a66ca5",
-      "status": "missing",
-      "sourceFingerprint": "896ca775c58b280dcd213cfcfdc0179e1948cb3fccac139c1afd1bcebe855355",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -523,6 +510,19 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b1ef274c4cd573e58f969ce",
       "status": "missing",
       "sourceFingerprint": "5ed580206e617d986c795552d9a8d48cc684f7f4512308428adcdf81bd96cd18",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b2da82aa2cc91003a58d6c2",
+      "dateValue": "2027-01-20T18:00",
+      "endDateValue": "2027-01-20T20:00",
+      "title": "Beginner Acoustic and Sing Along Jam",
+      "description": "Play music together at our monthly Beginner Acoustic and Sing Alongnbsp;Jam session!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2da82aa2cc91003a58d6c2",
+      "status": "missing",
+      "sourceFingerprint": "5fd72011cfd6600c1b53b07369eeb1add7205117b707b566b5b23f8c4cdf08bc",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

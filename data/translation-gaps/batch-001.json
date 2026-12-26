@@ -1,10 +1,10 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-25T14:01:59.216Z",
-  "generatedForDate": "2026-12-25",
+  "generatedAt": "2026-12-26T13:26:02.154Z",
+  "generatedForDate": "2026-12-26",
   "batch": 1,
-  "totalBatches": 6,
+  "totalBatches": 7,
   "entries": [
     {
       "id": "rss-6b29851415b7b8713db62e59",
@@ -31,19 +31,6 @@
       "sourceFingerprint": "bb37196ed4540b4a02fe728e732b46159c73b428d030ea722fbea62ffec9f4fa",
       "priorTitleZh": "成人及青少年冬季自取手工包：水彩明信片",
       "priorDescriptionZh": "第 1 周：水彩明信片。材料包包含制作手绘水彩明信片所需的用品，可将明信片寄给亲友，为他们的冬日增添一点亮色。"
-    },
-    {
-      "id": "series-b7189517f26ea8a4",
-      "dateValue": "2026-12-25T13:15",
-      "endDateValue": "2026-12-25T16:35:00",
-      "title": "HEXED",
-      "description": "PG-rated movie screening at CineLux Morgan Hill.",
-      "source": "Official cinema listings",
-      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-tennant-station/tickets/278574000383",
-      "status": "missing",
-      "sourceFingerprint": "7639ff045dcdfef287036a8f5204ac18763cac2f69e10122a1c837a6efeda8d3",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
     },
     {
       "id": "filoli-3e117064cd0decd6",
@@ -107,6 +94,19 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b0243903d53232988764152",
       "status": "missing",
       "sourceFingerprint": "77d59b3f3c29c317ef533c29f99516d30109cc2bbaee83a14d4ce9a9976e08fa",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-b7189517f26ea8a4",
+      "dateValue": "2026-12-26T13:15",
+      "endDateValue": "2026-12-26T16:35:00",
+      "title": "HEXED",
+      "description": "PG-rated movie screening at CineLux Morgan Hill.",
+      "source": "Official cinema listings",
+      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-tennant-station/tickets/278624000383",
+      "status": "missing",
+      "sourceFingerprint": "7639ff045dcdfef287036a8f5204ac18763cac2f69e10122a1c837a6efeda8d3",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },

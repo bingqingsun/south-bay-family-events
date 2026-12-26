@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T13:59:55.023Z",
+  "generatedAt": "2026-12-26T13:24:25.560Z",
   "configuredSources": 120,
   "directSources": 105,
-  "fallbackSourcesRun": 15,
+  "fallbackSourcesRun": 0,
   "fallbackSourcesConfigured": 15,
-  "fallbackSearchStatus": "executed",
+  "fallbackSearchStatus": "not-scheduled",
   "sources": [
     {
       "key": "Palo Alto City Library|library.cityofpaloalto.org|https://gateway.bibliocommons.com/v2/libraries/paloalto/rss/events",
@@ -12,7 +12,7 @@
       "method": "rss",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 218,
+      "eventCount": 219,
       "failureStreak": 0,
       "error": ""
     },
@@ -22,7 +22,7 @@
       "method": "rss",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 335,
+      "eventCount": 334,
       "failureStreak": 0,
       "error": ""
     },
@@ -30,11 +30,8 @@
       "key": "Santa Clara County Parks|parks.santaclaracounty.gov|",
       "name": "Santa Clara County Parks",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 10,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "Midpeninsula Regional Open Space District|openspace.org|https://www.openspace.org/get-involved/events-activities?f%5B0%5D=rating%3A146",
@@ -42,7 +39,7 @@
       "method": "midpen",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 2,
+      "eventCount": 1,
       "failureStreak": 0,
       "error": ""
     },
@@ -90,11 +87,8 @@
       "key": "City of San José|sanjoseca.gov|",
       "name": "City of San José",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 9,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "Santa Clara County Library District|sccld.org|https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?audiences=5b28181c4727c7344c796675%2C5b28181c4727c7344c796676%2C5b28181c4727c7344c796677%2C5b28181c4727c7344c796678%2C5b28181c4727c7344c796679%2C5b28181c4727c7344c79667a%2C5b2a5dcb2c1d736b168c62ac",
@@ -102,7 +96,7 @@
       "method": "rss",
       "mode": "direct",
       "status": "ok",
-      "eventCount": 457,
+      "eventCount": 463,
       "failureStreak": 0,
       "error": ""
     },
@@ -110,21 +104,15 @@
       "key": "City of Sunnyvale|sunnyvale.ca.gov|",
       "name": "City of Sunnyvale",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 10,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "City of Mountain View|mountainview.gov|",
       "name": "City of Mountain View",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 9,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "City of Cupertino|cupertino.gov|https://www.cupertino.gov/Events-directory",
@@ -140,11 +128,8 @@
       "key": "City of Santa Clara|santaclaraca.gov|",
       "name": "City of Santa Clara",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 9,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "Computer History Museum|computerhistory.org|https://computerhistory.org/events/feed/",
@@ -303,7 +288,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 162,
+      "failureStreak": 163,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -313,7 +298,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 162,
+      "failureStreak": 163,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -323,7 +308,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 162,
+      "failureStreak": 163,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -373,7 +358,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 72,
+      "failureStreak": 73,
       "error": "MLS official schedule was not valid: 404"
     },
     {
@@ -463,7 +448,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 95,
+      "failureStreak": 96,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
@@ -603,7 +588,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 26,
+      "failureStreak": 27,
       "error": "Google Visitor Experience calendar was not valid: 404"
     },
     {
@@ -633,7 +618,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 84,
+      "failureStreak": 85,
       "error": "Wix official event list was not valid: 200"
     },
     {
@@ -671,10 +656,10 @@
       "name": "Bay Area Lebanese Festival",
       "method": "annual-festival",
       "mode": "direct",
-      "status": "ok",
+      "status": "failed",
       "eventCount": 0,
-      "failureStreak": 0,
-      "error": ""
+      "failureStreak": 1,
+      "error": "Annual festival official page was not valid: 429"
     },
     {
       "key": "Holy Family Parish|holyfamilysanjose.org|https://holyfamilysanjose.org/holy-family-parish-festival",
@@ -940,11 +925,8 @@
       "key": "Santa Clara Community Calendar|calendar.santaclaraca.gov|",
       "name": "Santa Clara Community Calendar",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 1,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "Fremont Parents' Nursery School|gopher-chinchilla-xn32.squarespace.com|https://gopher-chinchilla-xn32.squarespace.com/events",
@@ -1043,7 +1025,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 64,
+      "failureStreak": 65,
       "error": "Annual festival official page was not valid: 404"
     },
     {
@@ -1120,144 +1102,117 @@
       "key": "Hidden Villa|hiddenvilla.org|",
       "name": "Hidden Villa",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 10,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "Bayer Ballet|bayerballet.com|",
       "name": "Bayer Ballet",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 10,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "Mountain View Center for the Performing Arts|mvcpa.com|",
       "name": "Mountain View Center for the Performing Arts",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 10,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "Billy Jones Wildcat Railroad|bjwrr.org|",
       "name": "Billy Jones Wildcat Railroad",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 2,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "Campbell Museums|campbellmuseums.com|",
       "name": "Campbell Museums",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 10,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "South Valley Civic Theatre|svct.org|",
       "name": "South Valley Civic Theatre",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 10,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "BigBang Artwork|bigbangartwork.org|",
       "name": "BigBang Artwork",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 9,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "Cupertino Symphonic Band|cupertinosymphonicband.org|",
       "name": "Cupertino Symphonic Band",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 2,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     },
     {
       "key": "Alameda County Library|aclibrary.bibliocommons.com|",
       "name": "Alameda County Library",
       "method": "search-fallback",
-      "mode": "search-fallback",
-      "status": "ok",
-      "eventCount": 10,
-      "failureStreak": 0,
-      "error": ""
+      "mode": "not-run",
+      "failureStreak": 0
     }
   ],
   "alerts": [
     {
       "name": "Cinemark Century Oakridge 20",
-      "failureStreak": 162,
+      "failureStreak": 163,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark Century Great Mall 20",
-      "failureStreak": 162,
+      "failureStreak": 163,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark CineArts Santana Row",
-      "failureStreak": 162,
+      "failureStreak": 163,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "San Jose Earthquakes",
-      "failureStreak": 72,
+      "failureStreak": 73,
       "error": "MLS official schedule was not valid: 404"
     },
     {
       "name": "City of Los Altos Parks & Recreation",
-      "failureStreak": 95,
+      "failureStreak": 96,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
       "name": "Google Visitor Experience",
-      "failureStreak": 26,
+      "failureStreak": 27,
       "error": "Google Visitor Experience calendar was not valid: 404"
     },
     {
       "name": "365 Night Market",
-      "failureStreak": 84,
+      "failureStreak": 85,
       "error": "Wix official event list was not valid: 200"
     },
     {
       "name": "South Bay Clean Creeks Coalition",
-      "failureStreak": 64,
+      "failureStreak": 65,
       "error": "Annual festival official page was not valid: 404"
     }
   ],
   "publicationStages": {
     "usable-official-description": {
       "before": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 335,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 334,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 457,
+        "Santa Clara County Library District": 463,
         "City of Cupertino": 9,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1280,7 +1235,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1288,12 +1242,12 @@
         "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 334,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 333,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 457,
+        "Santa Clara County Library District": 463,
         "City of Cupertino": 9,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1316,7 +1270,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1326,12 +1279,12 @@
     },
     "not-closure": {
       "before": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 334,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 333,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 457,
+        "Santa Clara County Library District": 463,
         "City of Cupertino": 9,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1354,7 +1307,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1362,12 +1314,12 @@
         "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 334,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 333,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 457,
+        "Santa Clara County Library District": 463,
         "City of Cupertino": 9,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1390,7 +1342,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1400,12 +1351,12 @@
     },
     "not-routine-venue-access": {
       "before": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 334,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 333,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 457,
+        "Santa Clara County Library District": 463,
         "City of Cupertino": 9,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1428,7 +1379,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1436,12 +1386,12 @@
         "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 334,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 333,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 457,
+        "Santa Clara County Library District": 463,
         "City of Cupertino": 9,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1464,7 +1414,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1474,12 +1423,12 @@
     },
     "not-routine-support-service": {
       "before": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 334,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 333,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 457,
+        "Santa Clara County Library District": 463,
         "City of Cupertino": 9,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1502,7 +1451,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1510,12 +1458,12 @@
         "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 294,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 293,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 413,
+        "Santa Clara County Library District": 419,
         "City of Cupertino": 8,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1538,7 +1486,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1548,12 +1495,12 @@
     },
     "available": {
       "before": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 294,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 293,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 413,
+        "Santa Clara County Library District": 419,
         "City of Cupertino": 8,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1576,7 +1523,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1584,12 +1530,12 @@
         "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 294,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 293,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 413,
+        "Santa Clara County Library District": 419,
         "City of Cupertino": 8,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1612,7 +1558,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1622,12 +1567,12 @@
     },
     "family-relevant": {
       "before": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 294,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 293,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 413,
+        "Santa Clara County Library District": 419,
         "City of Cupertino": 8,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1650,7 +1595,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1658,12 +1602,12 @@
         "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 294,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 293,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 413,
+        "Santa Clara County Library District": 419,
         "City of Cupertino": 8,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1686,7 +1630,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1696,12 +1639,12 @@
     },
     "quality-reviewed": {
       "before": {
-        "Palo Alto City Library": 218,
-        "San José Public Library": 294,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 219,
+        "San José Public Library": 293,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 7,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 413,
+        "Santa Clara County Library District": 419,
         "City of Cupertino": 8,
         "Gilroy Gardens": 6,
         "Foothill College": 8,
@@ -1724,7 +1667,6 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
@@ -1732,12 +1674,12 @@
         "Visit San Jose": 1
       },
       "after": {
-        "Palo Alto City Library": 207,
-        "San José Public Library": 281,
-        "Midpeninsula Regional Open Space District": 2,
+        "Palo Alto City Library": 208,
+        "San José Public Library": 280,
+        "Midpeninsula Regional Open Space District": 1,
         "The Tech Interactive": 6,
         "Palo Alto Junior Museum & Zoo": 10,
-        "Santa Clara County Library District": 321,
+        "Santa Clara County Library District": 326,
         "City of Cupertino": 8,
         "Gilroy Gardens": 5,
         "Foothill College": 8,
@@ -1760,41 +1702,40 @@
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
         "Google Visitor Experience": 1,
-        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "Visit San Jose": 1
       }
     }
   },
   "paloAltoChildrensTheatreEnrichment": {
-    "checkedAt": "2026-12-25T13:59:55.023Z",
+    "checkedAt": "2026-12-26T13:24:25.560Z",
     "enriched": 2
   },
   "canonicalDetailEnrichment": {
     "frameworkVersion": "canonical-detail-enrichment-v1",
-    "checkedAt": "2026-12-25T13:59:55.023Z",
+    "checkedAt": "2026-12-26T13:24:25.560Z",
     "cached": 4,
-    "enriched": 458,
-    "fetch-blocked": 20,
+    "enriched": 464,
+    "fetch-blocked": 12,
     "identity-mismatch": 30,
     "fieldUpdates": {
-      "place": 253,
-      "description": 376,
-      "endDateValue": 345,
+      "place": 260,
+      "description": 382,
+      "endDateValue": 354,
       "address": 18
     }
   },
   "officialImageEnrichment": {
     "frameworkVersion": "official-image-enrichment-v2",
-    "checkedAt": "2026-12-25T13:59:55.023Z",
-    "official": 450,
-    "unclassified": 60,
+    "checkedAt": "2026-12-26T13:24:25.560Z",
+    "official": 457,
     "missing": 2,
-    "failure:no_verified_official_image_candidate": 2
+    "failure:no_verified_official_image_candidate": 2,
+    "unclassified": 51
   },
   "editorialCoverGeneration": {
     "frameworkVersion": "editorial-cover-v1",
-    "checkedAt": "2026-12-25T13:59:55.023Z",
+    "checkedAt": "2026-12-26T13:24:25.560Z",
     "generated": 2,
     "byReason": {
       "no_verified_official_image_candidate": 2
@@ -1807,15 +1748,14 @@
   "publishedSourceCounts": {
     "CuriOdyssey": 2,
     "Christmas in the Park": 1,
-    "Santa Clara County Library District": 133,
+    "Santa Clara County Library District": 134,
     "The Tech Interactive": 6,
-    "San José Public Library": 196,
-    "Midpeninsula Regional Open Space District": 2,
-    "Official cinema listings": 1,
+    "San José Public Library": 194,
     "Filoli Historic House & Garden": 3,
     "Hiller Aviation Museum": 19,
     "City of Cupertino": 8,
     "Gilroy Gardens": 1,
+    "Official cinema listings": 1,
     "Symphony San Jose": 4,
     "San Jose Sharks": 24,
     "Palo Alto City Library": 43,
@@ -1829,6 +1769,7 @@
     "Santa Clara County Fairgrounds": 2,
     "Palo Alto Junior Museum & Zoo": 1,
     "Peninsula Youth Theatre": 6,
+    "Midpeninsula Regional Open Space District": 1,
     "Santana Row": 1,
     "Bay FC": 15,
     "Visit San Jose": 1,
@@ -1839,15 +1780,15 @@
   },
   "officialImageMirror": {
     "frameworkVersion": "official-image-mirror-v1",
-    "checkedAt": "2026-12-25T14:01:52.812Z",
+    "checkedAt": "2026-12-26T13:25:56.478Z",
     "configuredSources": 1,
     "mirroredEvents": 2,
     "mirroredAssets": 2,
     "failures": []
   },
   "publishedImageCoverage": {
-    "checkedAt": "2026-12-25T14:01:53.402Z",
-    "officialOrSource": 515,
+    "checkedAt": "2026-12-26T13:25:56.925Z",
+    "officialOrSource": 513,
     "illustration": 17,
     "missing": 0,
     "unresolvedOfficial": [
