@@ -1,50 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-26T13:26:02.154Z",
-  "generatedForDate": "2026-12-26",
+  "generatedAt": "2026-12-27T13:37:28.198Z",
+  "generatedForDate": "2026-12-27",
   "batch": 4,
   "totalBatches": 7,
   "entries": [
-    {
-      "id": "rss-6b202972821b6e002c12621e",
-      "dateValue": "2027-01-08T15:00",
-      "endDateValue": "2027-01-08T17:30",
-      "title": "Game On!",
-      "description": "Our Nintendo Switch console is available for teens to play after school on Fridays.nbsp; Controllers and games may be checked out at the Information Desk for IN LIBRARY USE ONLY.nbsp;nbsp;For teens 13-18.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b202972821b6e002c12621e",
-      "status": "missing",
-      "sourceFingerprint": "2a5fbc0a9ed88c3a80165bee980a246081f89f1d94b3447ae3c117e49dba013f",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-f5dbe117da06479d",
-      "dateValue": "2027-01-08T15:30",
-      "endDateValue": "2027-01-08T17:00",
-      "title": "Kids Keva Club for ages 5 and up",
-      "description": "Practice your artistic and architectural skills without tools, glue, nails, or tape - just planks!",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2d7891357d162f6abe4c73",
-      "status": "missing",
-      "sourceFingerprint": "48a883b7f7806a12e15a949dd54a82ab8a9394d2fd4de0375dfcd3b3d28efbfc",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b1ca9e416790829eb8b8e43",
-      "dateValue": "2027-01-08T16:00",
-      "endDateValue": "2027-01-08T17:00",
-      "title": "1K Books Pajama Storytime",
-      "description": "Families with children ages 0–5 are invited to wear their favorite pajamas, bring a stuffed animal, and enjoy a warm storytime filled with gentle songs, soothing stories, and quiet activities.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1ca9e416790829eb8b8e43",
-      "status": "missing",
-      "sourceFingerprint": "b4255aa9feb0cd419a7ea049367425958239954c7518d7455c20553c318b2d64",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6b259d956c2ff6003a160d68",
       "dateValue": "2027-01-08T16:00",
@@ -523,6 +484,45 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b242c6912cb5700450f68fe",
       "status": "missing",
       "sourceFingerprint": "cda7aaaa1820266f6d8626c0951477499e0f8565ff78b58d3a8f62346d84252f",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b11b7ad0b1c3600d4c459e7",
+      "dateValue": "2027-01-09T15:00",
+      "endDateValue": "2027-01-09T16:00",
+      "title": "Practice Spanish Speaking Skills for Spanish Language Learners",
+      "description": "Build confidencenbsp;speaking Spanish in a friendly, supportive group.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b7ad0b1c3600d4c459e7",
+      "status": "missing",
+      "sourceFingerprint": "c248ca20adf49170932399cd8582f986bfa60867e63bb20c7da6807649ec079e",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b2c1f69c445a77f26390636",
+      "dateValue": "2027-01-09T15:00",
+      "endDateValue": "2027-01-09T16:00",
+      "title": "STEM for Kids: Catapults",
+      "description": "In this hands-on STEM program, kids will design, build, and test their own catapults while learning about simple machines, force, and motion.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2c1f69c445a77f26390636",
+      "status": "missing",
+      "sourceFingerprint": "a4ce8862d8b7244fe2ce7f42c879e43da7a51100caaeb77ff73efcb8c264b147",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-3525beb9f6f50640",
+      "dateValue": "2027-01-09T15:30",
+      "endDateValue": "2027-01-09T17:00",
+      "title": "Open Poetry Readings",
+      "description": "Everyone is welcome to attend and listen ornbsp;read poetry and join in related discussions.nbsp;Meetings are onnbsp;the second Saturday of everynbsp;month, no registration needed.nbsp;\\nThe Garlicky Group of Poetsnbsp;has been hosted by the Gilroy Librarynbsp;since 1995.nbsp; These monthly readings attract residents from throughout South County.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b232a65bc2a23003357c498",
+      "status": "missing",
+      "sourceFingerprint": "f227141da195d1328e03590c0756ac60118c51ad1c6011f4bf83523f5f6a391d",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

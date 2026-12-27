@@ -1,50 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-26T13:26:02.154Z",
-  "generatedForDate": "2026-12-26",
+  "generatedAt": "2026-12-27T13:37:28.198Z",
+  "generatedForDate": "2026-12-27",
   "batch": 3,
   "totalBatches": 7,
   "entries": [
-    {
-      "id": "rss-6b1caa6bb934482c609b1204",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T17:00",
-      "title": "Crochet Club",
-      "description": "A casual crochet club for all skill levels.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1caa6bb934482c609b1204",
-      "status": "missing",
-      "sourceFingerprint": "39b62a329970abaea4806b7ea49d5fa585c1e8f627270454d743c098e068523d",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b21e3096c2ff6003a155c93",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T17:30",
-      "title": "Family Movie Club: Inside Out 2",
-      "description": "Popcorn will be provided, and we will have coloring pages available for those who prefer a quiet activity during the movie.\\nFree.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b21e3096c2ff6003a155c93",
-      "status": "missing",
-      "sourceFingerprint": "7bfdac31efdda310e4ba50d9479f232e74da82f3e2b9e3bdd283a1236b347a6b",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b05d6132c95110045344f3d",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T17:00",
-      "title": "Reading Buddy in English & Spanish",
-      "description": "Children in kindergartennbsp;through 3rd grade are invited to read aloud in English ornbsp;Spanish to trained teen volunteers who will offer encouragement and help with pronunciation when needed.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b05d6132c95110045344f3d",
-      "status": "missing",
-      "sourceFingerprint": "d22439da6292c52df489ac29de9e1cf7881e7364da7b00fddaec49e2a14b6c03",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6adbea97a6e1da73bc898620",
       "dateValue": "2027-01-06T16:00",
@@ -523,6 +484,45 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b17578612cb5700450cf98e",
       "status": "missing",
       "sourceFingerprint": "b91bc65f91bba9d4196e2ce2de215a14361b3af0b4b65e732e46a077b391ed91",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b202972821b6e002c12621e",
+      "dateValue": "2027-01-08T15:00",
+      "endDateValue": "2027-01-08T17:30",
+      "title": "Game On!",
+      "description": "Our Nintendo Switch console is available for teens to play after school on Fridays.nbsp; Controllers and games may be checked out at the Information Desk for IN LIBRARY USE ONLY.nbsp;nbsp;For teens 13-18.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b202972821b6e002c12621e",
+      "status": "missing",
+      "sourceFingerprint": "2a5fbc0a9ed88c3a80165bee980a246081f89f1d94b3447ae3c117e49dba013f",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-f5dbe117da06479d",
+      "dateValue": "2027-01-08T15:30",
+      "endDateValue": "2027-01-08T17:00",
+      "title": "Kids Keva Club for ages 5 and up",
+      "description": "Practice your artistic and architectural skills without tools, glue, nails, or tape - just planks!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2d7891357d162f6abe4c73",
+      "status": "missing",
+      "sourceFingerprint": "48a883b7f7806a12e15a949dd54a82ab8a9394d2fd4de0375dfcd3b3d28efbfc",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b1ca9e416790829eb8b8e43",
+      "dateValue": "2027-01-08T16:00",
+      "endDateValue": "2027-01-08T17:00",
+      "title": "1K Books Pajama Storytime",
+      "description": "Families with children ages 0–5 are invited to wear their favorite pajamas, bring a stuffed animal, and enjoy a warm storytime filled with gentle songs, soothing stories, and quiet activities.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1ca9e416790829eb8b8e43",
+      "status": "missing",
+      "sourceFingerprint": "b4255aa9feb0cd419a7ea049367425958239954c7518d7455c20553c318b2d64",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

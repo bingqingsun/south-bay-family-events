@@ -1,50 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-26T13:26:02.154Z",
-  "generatedForDate": "2026-12-26",
+  "generatedAt": "2026-12-27T13:37:28.198Z",
+  "generatedForDate": "2026-12-27",
   "batch": 5,
   "totalBatches": 7,
   "entries": [
-    {
-      "id": "rss-6b11b7ad0b1c3600d4c459e7",
-      "dateValue": "2027-01-09T15:00",
-      "endDateValue": "2027-01-09T16:00",
-      "title": "Practice Spanish Speaking Skills for Spanish Language Learners",
-      "description": "Build confidencenbsp;speaking Spanish in a friendly, supportive group.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11b7ad0b1c3600d4c459e7",
-      "status": "missing",
-      "sourceFingerprint": "c248ca20adf49170932399cd8582f986bfa60867e63bb20c7da6807649ec079e",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b2c1f69c445a77f26390636",
-      "dateValue": "2027-01-09T15:00",
-      "endDateValue": "2027-01-09T16:00",
-      "title": "STEM for Kids: Catapults",
-      "description": "In this hands-on STEM program, kids will design, build, and test their own catapults while learning about simple machines, force, and motion.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2c1f69c445a77f26390636",
-      "status": "missing",
-      "sourceFingerprint": "a4ce8862d8b7244fe2ce7f42c879e43da7a51100caaeb77ff73efcb8c264b147",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-3525beb9f6f50640",
-      "dateValue": "2027-01-09T15:30",
-      "endDateValue": "2027-01-09T17:00",
-      "title": "Open Poetry Readings",
-      "description": "Everyone is welcome to attend and listen ornbsp;read poetry and join in related discussions.nbsp;Meetings are onnbsp;the second Saturday of everynbsp;month, no registration needed.nbsp;\\nThe Garlicky Group of Poetsnbsp;has been hosted by the Gilroy Librarynbsp;since 1995.nbsp; These monthly readings attract residents from throughout South County.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b232a65bc2a23003357c498",
-      "status": "missing",
-      "sourceFingerprint": "f227141da195d1328e03590c0756ac60118c51ad1c6011f4bf83523f5f6a391d",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6a3ec53af56bd86e00b94807",
       "dateValue": "2027-01-09T16:00",
@@ -241,6 +202,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b172265821b6e002c10a854",
+      "dateValue": "2027-01-12T16:00",
+      "endDateValue": "2027-01-12T17:00",
+      "title": "Educational Park Art Club",
+      "description": "Join us every Tuesday as we learn about an artist or art style, then make art of our own.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b172265821b6e002c10a854",
+      "status": "missing",
+      "sourceFingerprint": "9c2d5fcc0af4cf8232937067da5a99db4f0c756890aa8b8ac5681d802d843db8",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "series-1636da0ec8401df6",
       "dateValue": "2027-01-12T16:00",
       "endDateValue": "2027-01-12T17:00",
@@ -254,6 +228,58 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-68c345b1ce3cf62f00efa3a0",
+      "dateValue": "2027-01-12T16:00",
+      "endDateValue": "2027-01-12T17:00",
+      "title": "Rose Garden Teens Reach Meeting",
+      "description": "Our in-person meet up plans for this school year include: Teen Volunteer Opportunities Election for Advisory Board Community Youth Engagement Games & Activities Snacks Guest Speakers Bring a friend, and learn more about what to expect with volunteering this year.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/68c345b1ce3cf62f00efa3a0",
+      "status": "missing",
+      "sourceFingerprint": "3ecef257633df829e3a5f7d30ed1fc558f1b8e07978ca4d8138a0c410e304018",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b1b0de0bc2a2300335658e2",
+      "dateValue": "2027-01-12T16:00",
+      "endDateValue": "2027-01-12T17:30",
+      "title": "Teen Foodies",
+      "description": "Love to craft AND love to eat?",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1b0de0bc2a2300335658e2",
+      "status": "missing",
+      "sourceFingerprint": "61c0eb9d47bbb4a6bab99bba0d8aca23715237e870fe69c8abfe45564467cafb",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6af3b52f6d7b4d002c66e8e7",
+      "dateValue": "2027-01-12T16:00",
+      "endDateValue": "2027-01-12T17:00",
+      "title": "Wee Play Dates: Wee Build",
+      "description": "It's a wonderful way to learn through play and create lasting memories together.\\nThis event is free.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6af3b52f6d7b4d002c66e8e7",
+      "status": "missing",
+      "sourceFingerprint": "3f5b7f1f0e75a7af7d6fac141de1efa449aa0009033c4b614cec1f24fe144622",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b19a80053adde29c84c4e5a",
+      "dateValue": "2027-01-12T16:30",
+      "endDateValue": "2027-01-12T17:30",
+      "title": "Writing Group for Teens",
+      "description": "You’ll have a chance to read your stories and poems to others, and we'll practice writing by responding to fun prompts.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b19a80053adde29c84c4e5a",
+      "status": "missing",
+      "sourceFingerprint": "cffe2c1158a49036fe8013021d209b776864d9c2afe78402158f903c81b6aa35",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "series-4b1b4a439fef731c",
       "dateValue": "2027-01-12T17:00",
       "endDateValue": "2027-01-12T18:30",
@@ -263,6 +289,19 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b29dd9a4f94b82ff053d28c",
       "status": "missing",
       "sourceFingerprint": "bf7fe2d9dec65f1d71154d663837528691849d72c2cb57b16c8e20b26fd8511b",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6984cee5d34a4e759284bb6c",
+      "dateValue": "2027-01-12T17:00",
+      "endDateValue": "2027-01-12T18:00",
+      "title": "Volunteer Away Your Fines",
+      "description": "You donbsp;notnbsp;need to have fines to participate!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6984cee5d34a4e759284bb6c",
+      "status": "missing",
+      "sourceFingerprint": "dd10d6a5f71f7b38524a2273ce63179de40f8b60367c265c5e3572494512bc47",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -384,6 +423,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b3040e989c5d52f83633184",
+      "dateValue": "2027-01-16T14:00",
+      "endDateValue": "2027-01-16T16:30",
+      "title": "Indian Instrumental Duet Concert",
+      "description": "If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@lib.sccgov.org.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b3040e989c5d52f83633184",
+      "status": "missing",
+      "sourceFingerprint": "4d7f0100418b064d57afeb22dac4a2119988dc10b4f773a8803dac01c9d7bfd0",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6b19d2b2bc2a230033561810",
       "dateValue": "2027-01-16T14:00",
       "endDateValue": "2027-01-16T15:00",
@@ -471,58 +523,6 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b259d78c3c08a00336d08d0",
       "status": "missing",
       "sourceFingerprint": "d6d63d733bec60c1638aca05716057cfd5f4ea75c8a3139935839d77359895ed",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-32a14599d6424927",
-      "dateValue": "2027-01-20T15:30",
-      "endDateValue": "2027-01-20T16:30",
-      "title": "Button Making Pop-up for Teens!",
-      "description": "Drop by after school for button making in the Teen Zone!",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6aee37c330b4d5b2f42c0da6",
-      "status": "stale",
-      "sourceFingerprint": "fe99d843dbc9f67caf75f6a53c335d5c5cc5ce7fbd7d0d11e136952056f59fb9",
-      "priorTitleZh": "青少年徽章制作快闪活动",
-      "priorDescriptionZh": "利用旧漫画制作独特的图案，或从头设计自己的作品。"
-    },
-    {
-      "id": "rss-6b1c7a2516b9173d3a5ab08d",
-      "dateValue": "2027-01-20T15:30",
-      "endDateValue": "2027-01-20T17:00",
-      "title": "Kids Art Club: Stain Painting",
-      "description": "Join us for a fun afternoon of creativity with the Kids Art Club.\\nWinter/Spring series:\\nJan 20 - Stain Painting inspired by Richard Diebenkorn\\nFeb 17 - Layered Landscapes inspired by Grafton Tyler Brown\\nMar 17 - Expressive Geometric Drawingnbsp;inspired by Lyubov Popova\\nApr 14 - Scratch Art inspired by Don Freeman, Beth Krommes, and Claudia McGeheeMay 19 - Wire Sculptures inspired by Ruth Asawa\\nThis is a drop-in program for children ages 5 - 14 and their adults.\\n",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b1c7a2516b9173d3a5ab08d",
-      "status": "stale",
-      "sourceFingerprint": "0a01b1cb69beb5c6192951621693526257cb09f9c171cac69bef757521bba4f7",
-      "priorTitleZh": "儿童艺术俱乐部：染色绘画",
-      "priorDescriptionZh": "冬春系列：\n一月 20 日：受 Richard Diebenkorn 启发的染色绘画\n二月 17 日：受 Grafton Tyler Brown 启发的层叠风景\n三月 17 日：受 Lyubov Popova 启发的表现性几何绘画\n四月 14 日：受 Don Freeman、Beth Krommes 和 Claudia McGehee 启发的刮画\n五月 19 日：受 Ruth Asawa 启发的金属丝雕塑。\n欢迎 5–14 岁儿童及陪同成人直接到场参加。"
-    },
-    {
-      "id": "rss-6b1ef274c4cd573e58f969ce",
-      "dateValue": "2027-01-20T16:00",
-      "endDateValue": "2027-01-20T17:00",
-      "title": "Page Turners Book Club for Grades 4-5",
-      "description": "At the meeting, we will discuss the book and participate in an activity related to the book.nbsp;\\nMany thanks to the Friends of the Los Altos Library for making this program possible.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b1ef274c4cd573e58f969ce",
-      "status": "missing",
-      "sourceFingerprint": "5ed580206e617d986c795552d9a8d48cc684f7f4512308428adcdf81bd96cd18",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b2da82aa2cc91003a58d6c2",
-      "dateValue": "2027-01-20T18:00",
-      "endDateValue": "2027-01-20T20:00",
-      "title": "Beginner Acoustic and Sing Along Jam",
-      "description": "Play music together at our monthly Beginner Acoustic and Sing Alongnbsp;Jam session!",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2da82aa2cc91003a58d6c2",
-      "status": "missing",
-      "sourceFingerprint": "5fd72011cfd6600c1b53b07369eeb1add7205117b707b566b5b23f8c4cdf08bc",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }
