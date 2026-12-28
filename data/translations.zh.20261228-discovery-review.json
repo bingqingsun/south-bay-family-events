@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official organizer discovery review on December 28, 2026",
+  "entries": [
+    {
+      "id": "editorial-cupertino-hop-n-hunt-2027-03-27",
+      "title": "Cupertino 春日寻蛋会",
+      "description": "到 Quinlan 社区中心吃简餐、做手工、和兔兔合影，再一起找彩蛋。",
+      "sourceFingerprint": "3acde5bdf80e6ff03cfc98cf92c46f3cef9baa0c52dea31074d14fde486f0da2",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-pact-one-grain-of-rice-holi-2027",
+      "title": "Playhouse 儿童剧《一粒米》与洒红节庆祝活动",
+      "description": "观看儿童故事剧《一粒米》，演出结束后还可以参加洒红节庆祝活动。",
+      "sourceFingerprint": "8043f0ac78a23da0ac91e978e151ca039cfd2fe5681f6b0f51592a2539a212ac",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-svct-addams-family-2027",
+      "title": "南湾社区剧团音乐剧《亚当斯一家》",
+      "description": "星期三邀请男友一家来吃晚餐，戈麦斯却得瞒着莫蒂西亚一个秘密。当地青少年将出演这部音乐喜剧。",
+      "sourceFingerprint": "e58bc4544d6951f2d6424523bd2c27b2da991b8068872838079c0112f41b9770",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-cdm-nowruz-2027-03-27",
+      "title": "儿童探索博物馆波斯新年庆典",
+      "description": "听音乐、看舞蹈、动手做艺术，迎接波斯新年，也来认识传统 Haft-sin 桌上摆放的物品。",
+      "sourceFingerprint": "bc7f6223e5896dff6c3cb5550bd0127b0bb8e3010c97ad3833e59989059eb486",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-aclibrary-backyard-astronomy-2027",
+      "title": "后院天文课",
+      "description": "跟着青少年志愿者辨认星座和北极星，动手模拟月相、把光分成不同颜色，还能设计火星着陆器。",
+      "sourceFingerprint": "3539a2fd5bb7a40d031315faf4330f887d74262db10e824cb53c5ccfe8b32bcb",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-sccp-quicksilver-history-hike-2027-01-30",
+      "title": "Almaden 水银矿历史徒步",
+      "description": "跟着公园讲解员走 3–4 英里，了解昔日的 Almaden 水银矿如何变成今天的县公园。",
+      "sourceFingerprint": "7432b4f4fc06ec117980e5624b27e07c1467b372a0eead0824eaeeee81ddf36b",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-hhpz-sheep-fleece-to-fabric-2027",
+      "title": "Happy Hollow 亲子课：羊毛变布料",
+      "description": "参加室内和户外活动，看看绵羊身上的羊毛是怎样变成布料的。",
+      "sourceFingerprint": "e2de99b5b9b3421561e0f4c41d4c9bb473c3ce91b2683a97e344c2439ab1154c",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-hhpz-spring-bees-2027-03-06",
+      "title": "Happy Hollow 亲子课：春天的蜜蜂",
+      "description": "一起认识蜜蜂的工作，了解 Happy Hollow 动物园自己的蜂场。",
+      "sourceFingerprint": "0b97237c9a667087ad70d81b37b0ede272512d2b2caedd0c50eae78d47a2005b",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-hhpz-hidden-barnyard-2027-01-02",
+      "title": "Happy Hollow 幼儿科学课：寻找隐藏的农场",
+      "description": "沿着动物园的寻宝路线，寻找搭建迷你农场所需要的材料。",
+      "sourceFingerprint": "cac1414eab83946368ab0ce33d09cdfce5f44eb16137b39d4a97765052a7b3a9",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-hhpz-zoo-escape-room-2027-01-23",
+      "title": "Happy Hollow 动物园密室解谜",
+      "description": "用动物知识和饲养员技能解开线索，找到钥匙，完成动物园主题密室挑战。",
+      "sourceFingerprint": "557da11f2d805daf77873ac98f8f5f652033df0e6dd5b8b2be353ec0e1bfcfbc",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    }
+  ]
+}
