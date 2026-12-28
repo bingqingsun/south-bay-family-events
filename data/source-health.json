@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:55:37.041Z",
+  "generatedAt": "2026-12-28T17:05:20.424Z",
   "configuredSources": 120,
   "directSources": 105,
   "fallbackSourcesRun": 0,
@@ -166,10 +166,10 @@
       "name": "Happy Hollow Park & Zoo",
       "method": "happyhollow",
       "mode": "direct",
-      "status": "failed",
+      "status": "ok",
       "eventCount": 0,
-      "failureStreak": 1,
-      "error": "The operation was aborted due to timeout"
+      "failureStreak": 0,
+      "error": ""
     },
     {
       "key": "Gilroy Gardens|gilroygardens.org|https://www.gilroygardens.org/calendar-hours/",
@@ -288,7 +288,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 165,
+      "failureStreak": 166,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -298,7 +298,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 165,
+      "failureStreak": 166,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -308,7 +308,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 165,
+      "failureStreak": 166,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
@@ -358,7 +358,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 75,
+      "failureStreak": 76,
       "error": "MLS official schedule was not valid: 404"
     },
     {
@@ -448,7 +448,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 98,
+      "failureStreak": 99,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
@@ -588,7 +588,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 29,
+      "failureStreak": 30,
       "error": "Google Visitor Experience calendar was not valid: 404"
     },
     {
@@ -618,7 +618,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 87,
+      "failureStreak": 88,
       "error": "Wix official event list was not valid: 200"
     },
     {
@@ -1013,10 +1013,10 @@
       "name": "Los Altos Village Association",
       "method": "annual-festival",
       "mode": "direct",
-      "status": "ok",
+      "status": "failed",
       "eventCount": 0,
-      "failureStreak": 0,
-      "error": ""
+      "failureStreak": 1,
+      "error": "fetch failed"
     },
     {
       "key": "South Bay Clean Creeks Coalition|sanjose.org|https://www.sanjose.org/events/salmon-festival-2026",
@@ -1025,7 +1025,7 @@
       "mode": "direct",
       "status": "failed",
       "eventCount": 0,
-      "failureStreak": 67,
+      "failureStreak": 68,
       "error": "Annual festival official page was not valid: 404"
     },
     {
@@ -1165,42 +1165,42 @@
   "alerts": [
     {
       "name": "Cinemark Century Oakridge 20",
-      "failureStreak": 165,
+      "failureStreak": 166,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark Century Great Mall 20",
-      "failureStreak": 165,
+      "failureStreak": 166,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "Cinemark CineArts Santana Row",
-      "failureStreak": 165,
+      "failureStreak": 166,
       "error": "Cinemark official showtimes were not valid: 200"
     },
     {
       "name": "San Jose Earthquakes",
-      "failureStreak": 75,
+      "failureStreak": 76,
       "error": "MLS official schedule was not valid: 404"
     },
     {
       "name": "City of Los Altos Parks & Recreation",
-      "failureStreak": 98,
+      "failureStreak": 99,
       "error": "CivicPlus official calendar was not valid: 403"
     },
     {
       "name": "Google Visitor Experience",
-      "failureStreak": 29,
+      "failureStreak": 30,
       "error": "Google Visitor Experience calendar was not valid: 404"
     },
     {
       "name": "365 Night Market",
-      "failureStreak": 87,
+      "failureStreak": 88,
       "error": "Wix official event list was not valid: 200"
     },
     {
       "name": "South Bay Clean Creeks Coalition",
-      "failureStreak": 67,
+      "failureStreak": 68,
       "error": "Annual festival official page was not valid: 404"
     }
   ],
@@ -1230,12 +1230,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1265,12 +1266,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1302,12 +1304,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1337,12 +1340,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1374,12 +1378,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1409,12 +1414,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1446,12 +1452,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1481,12 +1488,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1518,12 +1526,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1553,12 +1562,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1590,12 +1600,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1625,12 +1636,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1662,12 +1674,13 @@
         "Symphony San Jose": 13,
         "San Jose Theaters": 5,
         "Santana Row": 1,
-        "Hiller Aviation Museum": 49,
+        "Hiller Aviation Museum": 50,
         "CuriOdyssey": 2,
         "Christmas in the Park": 1,
         "Environmental Volunteers": 9,
         "Santa Clara County Fairgrounds": 2,
-        "Happy Hollow Park & Zoo": 2,
+        "Computer History Museum": 2,
+        "Happy Hollow Park & Zoo": 6,
         "Chinese Historical & Cultural Project": 1,
         "City of Palo Alto": 1,
         "CMT San Jose": 8,
@@ -1701,40 +1714,42 @@
         "Christmas in the Park": 1,
         "Environmental Volunteers": 8,
         "Santa Clara County Fairgrounds": 2,
+        "Computer History Museum": 2,
         "Chinese Historical & Cultural Project": 1,
         "Visit San Jose": 1
       }
     }
   },
   "paloAltoChildrensTheatreEnrichment": {
-    "checkedAt": "2026-12-28T16:55:37.041Z",
+    "checkedAt": "2026-12-28T17:05:20.424Z",
     "enriched": 2
   },
   "canonicalDetailEnrichment": {
     "frameworkVersion": "canonical-detail-enrichment-v1",
-    "checkedAt": "2026-12-28T16:55:37.041Z",
+    "checkedAt": "2026-12-28T17:05:20.424Z",
     "cached": 4,
-    "enriched": 419,
+    "enriched": 435,
+    "fetch-failed": 3,
     "identity-mismatch": 31,
-    "fetch-blocked": 45,
+    "fetch-blocked": 26,
     "fieldUpdates": {
-      "place": 225,
-      "description": 341,
-      "endDateValue": 316,
-      "address": 16
+      "place": 241,
+      "description": 359,
+      "endDateValue": 333,
+      "address": 17
     }
   },
   "officialImageEnrichment": {
     "frameworkVersion": "official-image-enrichment-v2",
-    "checkedAt": "2026-12-28T16:55:37.041Z",
-    "official": 411,
-    "unclassified": 86,
+    "checkedAt": "2026-12-28T17:05:20.424Z",
+    "official": 428,
+    "unclassified": 69,
     "missing": 2,
     "failure:no_verified_official_image_candidate": 2
   },
   "editorialCoverGeneration": {
     "frameworkVersion": "editorial-cover-v1",
-    "checkedAt": "2026-12-28T16:55:37.041Z",
+    "checkedAt": "2026-12-28T17:05:20.424Z",
     "generated": 2,
     "byReason": {
       "no_verified_official_image_candidate": 2
@@ -1778,16 +1793,16 @@
   },
   "officialImageMirror": {
     "frameworkVersion": "official-image-mirror-v1",
-    "checkedAt": "2026-12-28T16:57:28.372Z",
+    "checkedAt": "2026-12-28T17:07:13.211Z",
     "configuredSources": 1,
     "mirroredEvents": 2,
     "mirroredAssets": 2,
     "failures": []
   },
   "publishedImageCoverage": {
-    "checkedAt": "2026-12-28T16:57:29.221Z",
-    "officialOrSource": 501,
-    "illustration": 16,
+    "checkedAt": "2026-12-28T17:07:13.879Z",
+    "officialOrSource": 505,
+    "illustration": 22,
     "missing": 0,
     "unresolvedOfficial": [
       {
@@ -1806,6 +1821,11 @@
         "reason": "no_loadable_event_image"
       },
       {
+        "id": "editorial-hhpz-hidden-barnyard-2027-01-02",
+        "title": "Wild Science: Hidden Barnyard",
+        "reason": "no_loadable_event_image"
+      },
+      {
         "id": "calendar-10000828",
         "title": "Winter Bird Count Hike",
         "reason": "no_loadable_event_image"
@@ -1814,6 +1834,11 @@
         "id": "editorial-cdm-three-kings-day-2027-01-09",
         "title": "El Día de los Tres Reyes Magos – Children's Discovery Museum",
         "reason": "detail_http_403"
+      },
+      {
+        "id": "editorial-hhpz-sheep-fleece-to-fabric-2027",
+        "title": "Family Fun: Sheep Fleece to Fabric",
+        "reason": "no_loadable_event_image"
       },
       {
         "id": "editorial-sccp-fungus-among-us-2027-01-10",
@@ -1831,6 +1856,11 @@
         "reason": "no_loadable_event_image"
       },
       {
+        "id": "editorial-hhpz-zoo-escape-room-2027-01-23",
+        "title": "Zoo U-niversity: Escape Room at the Zoo",
+        "reason": "no_loadable_event_image"
+      },
+      {
         "id": "editorial-wild-kratts-live-san-jose-2027",
         "title": "Wild Kratts Live! 2.0 – Activate Creature Power!",
         "reason": "detail_http_403"
@@ -1839,6 +1869,16 @@
         "id": "editorial-hidden-villa-dig-in-2027",
         "title": "Dig In! Teen Sustainability & Agriculture Program",
         "reason": "no_loadable_event_image"
+      },
+      {
+        "id": "editorial-aclibrary-backyard-astronomy-2027",
+        "title": "Backyard Astronomy",
+        "reason": "detail_http_403"
+      },
+      {
+        "id": "editorial-sccp-quicksilver-history-hike-2027-01-30",
+        "title": "Quicksilver History Hike",
+        "reason": "detail_http_403"
       },
       {
         "id": "editorial-cdm-lunar-new-year-2027-01-30",
@@ -1866,11 +1906,16 @@
         "reason": "no_loadable_event_image"
       },
       {
-        "id": "editorial-pact-rumpelstiltskin-2027",
-        "title": "Playhouse Series: Rumpelstiltskin",
+        "id": "editorial-svct-addams-family-2027",
+        "title": "The Addams Family – South Valley Civic Theatre",
+        "reason": "detail_http_failed"
+      },
+      {
+        "id": "editorial-hhpz-spring-bees-2027-03-06",
+        "title": "Family Fun: The Spring Bees",
         "reason": "no_loadable_event_image"
       }
     ],
-    "generated": 16
+    "generated": 22
   }
 }

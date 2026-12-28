@@ -33,7 +33,7 @@
       "feedUrl": "https://www.cupertino.gov/Events-directory",
       "status": "ok",
       "next60Days": 6,
-      "next90Days": 8
+      "next90Days": 9
     },
     {
       "source": "City of Palo Alto",
@@ -49,7 +49,7 @@
       "feedUrl": "https://pact.showare.com/include/widgets/events/performancelist.asp?action=perf&page=1&listPageSize=100&showPackages=1",
       "status": "ok",
       "next60Days": 3,
-      "next90Days": 3
+      "next90Days": 4
     },
     {
       "source": "The Tech Interactive",
@@ -63,9 +63,9 @@
       "source": "Happy Hollow Park & Zoo",
       "method": "happyhollow",
       "feedUrl": "https://happyhollow.org/events/",
-      "status": "failed",
-      "next60Days": 2,
-      "next90Days": 2
+      "status": "ok",
+      "next60Days": 5,
+      "next90Days": 6
     },
     {
       "source": "Gilroy Gardens",
@@ -128,8 +128,8 @@
       "method": "search-only",
       "feedUrl": "",
       "status": "not run",
-      "next60Days": 1,
-      "next90Days": 1
+      "next60Days": 2,
+      "next90Days": 2
     },
     {
       "source": "City of San José",
@@ -224,8 +224,8 @@
       "method": "search-only",
       "feedUrl": "https://www.svct.org/",
       "status": "not run",
-      "next60Days": 0,
-      "next90Days": 0
+      "next60Days": 1,
+      "next90Days": 1
     },
     {
       "source": "Santa Clara County Fairgrounds",
@@ -264,8 +264,8 @@
       "method": "search-only",
       "feedUrl": "https://aclibrary.bibliocommons.com/v2/events",
       "status": "not run",
-      "next60Days": 0,
-      "next90Days": 0
+      "next60Days": 1,
+      "next90Days": 1
     },
     {
       "source": "History San José",
@@ -277,7 +277,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 240,
+  "translationGaps": 243,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -304,6 +304,18 @@
       "url": "https://www.gilroygardens.org/new-years-eve/"
     },
     {
+      "title": "Wild Science: Hidden Barnyard",
+      "dateValue": "2027-01-02T10:00",
+      "registrationStatus": "required",
+      "url": "https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144043?onlineSiteId=0&locale=en-US&from_original_cui=true"
+    },
+    {
+      "title": "Family Fun: Sheep Fleece to Fabric",
+      "dateValue": "2027-01-09T10:00",
+      "registrationStatus": "required",
+      "url": "https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144055?onlineSiteId=0&locale=en-US&from_original_cui=true"
+    },
+    {
       "title": "Join-A-Ranger: Night Hike and Flashlight Tour",
       "dateValue": "2027-01-15T18:00:00",
       "registrationStatus": "required",
@@ -320,6 +332,12 @@
       "dateValue": "2027-01-17T15:00",
       "registrationStatus": "required",
       "url": "https://www.hiddenvilla.org/programs/catalog/565-behind-the-scenes-with-the-farmer/region-HV/"
+    },
+    {
+      "title": "Zoo U-niversity: Escape Room at the Zoo",
+      "dateValue": "2027-01-23T14:00",
+      "registrationStatus": "required",
+      "url": "https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144053?onlineSiteId=0&locale=en-US&from_original_cui=true"
     },
     {
       "title": "Wild Kratts Live! 2.0 – Activate Creature Power!",
@@ -364,24 +382,43 @@
       "url": "https://www.cmtsj.org/shrek-the-musical/"
     },
     {
+      "title": "The Addams Family – South Valley Civic Theatre",
+      "dateValue": "2027-02-19T20:00",
+      "registrationStatus": "required",
+      "url": "https://www.svct.org/2027_addams/"
+    },
+    {
       "title": "Playhouse Series: Rumpelstiltskin",
       "dateValue": "2027-02-20T10:00",
       "registrationStatus": "required",
-      "url": "https://www.paloalto.gov/Departments/Community-Services/Arts-Sciences/Palo-Alto-Childrens-Theatre/Productions/Playhouse-Productions"
+      "url": "https://www.paloalto.gov/Events-Directory/Community-Services/Playhouse-Series-Rumpelstiltskin"
     },
     {
       "title": "Sesame Street Live: Elmo's Got the Moves",
       "dateValue": "2027-02-21T14:00",
       "registrationStatus": "required",
       "url": "https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves"
+    },
+    {
+      "title": "Family Fun: The Spring Bees",
+      "dateValue": "2027-03-06T10:00",
+      "registrationStatus": "required",
+      "url": "https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144057?onlineSiteId=0&locale=en-US&from_original_cui=true"
+    },
+    {
+      "title": "Hop 'n' Hunt",
+      "dateValue": "2027-03-27T09:00",
+      "registrationStatus": "required",
+      "url": "https://www.cupertino.gov/Parks-Recreation/Events/Hop-n-Hunt"
+    },
+    {
+      "title": "Playhouse Series: One Grain of Rice & Holi Celebration",
+      "dateValue": "2027-03-27T10:00",
+      "registrationStatus": "required",
+      "url": "https://www.paloalto.gov/Events-Directory/Community-Services/Playhouse-Series-One-Grain-of-Rice"
     }
   ],
   "alerts": [
-    {
-      "kind": "source-health",
-      "source": "Happy Hollow Park & Zoo",
-      "detail": "The operation was aborted due to timeout"
-    },
     {
       "kind": "coverage-review",
       "source": "Montalvo Arts Center",
@@ -488,11 +525,6 @@
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
     },
     {
-      "kind": "coverage-review",
-      "source": "South Valley Civic Theatre",
-      "detail": "No published events in the next 60 days; check the official calendar."
-    },
-    {
       "kind": "search-only",
       "source": "BigBang Artwork",
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
@@ -516,11 +548,6 @@
       "kind": "search-only",
       "source": "Alameda County Library",
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
-    },
-    {
-      "kind": "coverage-review",
-      "source": "Alameda County Library",
-      "detail": "No published events in the next 60 days; check the official calendar."
     },
     {
       "kind": "coverage-review",
@@ -546,6 +573,16 @@
       "kind": "ticket-review",
       "source": "New Year's Eve Celebration at Gilroy Gardens",
       "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 27 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Wild Science: Hidden Barnyard",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144043?onlineSiteId=0&locale=en-US&from_original_cui=true). Last verified -1 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Family Fun: Sheep Fleece to Fabric",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144055?onlineSiteId=0&locale=en-US&from_original_cui=true). Last verified -1 days ago."
     },
     {
       "kind": "ticket-review",
@@ -575,7 +612,7 @@
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "240 current translations require review in data/translation-gaps/."
+      "detail": "243 current translations require review in data/translation-gaps/."
     }
   ]
 }
