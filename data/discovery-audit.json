@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "auditedForDate": "2026-12-27",
+  "auditedForDate": "2026-12-28",
   "horizonDays": 90,
   "coverage": [
     {
@@ -8,23 +8,23 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?audiences=5b28181c4727c7344c796675%2C5b28181c4727c7344c796676%2C5b28181c4727c7344c796677%2C5b28181c4727c7344c796678%2C5b28181c4727c7344c796679%2C5b28181c4727c7344c79667a%2C5b2a5dcb2c1d736b168c62ac",
       "status": "ok",
-      "next60Days": 132,
-      "next90Days": 132
+      "next60Days": 130,
+      "next90Days": 130
     },
     {
       "source": "San José Public Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events",
       "status": "ok",
-      "next60Days": 191,
-      "next90Days": 191
+      "next60Days": 189,
+      "next90Days": 189
     },
     {
       "source": "Palo Alto City Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/paloalto/rss/events",
       "status": "ok",
-      "next60Days": 32,
+      "next60Days": 31,
       "next90Days": 39
     },
     {
@@ -39,7 +39,7 @@
       "source": "City of Palo Alto",
       "method": "paloalto",
       "feedUrl": "https://www.paloalto.gov/Events-Directory",
-      "status": "failed",
+      "status": "ok",
       "next60Days": 1,
       "next90Days": 1
     },
@@ -63,7 +63,7 @@
       "source": "Happy Hollow Park & Zoo",
       "method": "happyhollow",
       "feedUrl": "https://happyhollow.org/events/",
-      "status": "ok",
+      "status": "failed",
       "next60Days": 2,
       "next90Days": 2
     },
@@ -104,8 +104,8 @@
       "method": "tribe",
       "feedUrl": "https://www.hiller.org/wp-json/tribe/events/v1/events?per_page=50",
       "status": "ok",
-      "next60Days": 14,
-      "next90Days": 19
+      "next60Days": 13,
+      "next90Days": 18
     },
     {
       "source": "CuriOdyssey",
@@ -128,8 +128,8 @@
       "method": "search-only",
       "feedUrl": "",
       "status": "not run",
-      "next60Days": 2,
-      "next90Days": 2
+      "next60Days": 1,
+      "next90Days": 1
     },
     {
       "source": "City of San José",
@@ -208,8 +208,8 @@
       "method": "search-only",
       "feedUrl": "https://www.bjwrr.org/calendar",
       "status": "not run",
-      "next60Days": 1,
-      "next90Days": 1
+      "next60Days": 0,
+      "next90Days": 0
     },
     {
       "source": "Campbell Museums",
@@ -277,7 +277,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 242,
+  "translationGaps": 240,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -293,7 +293,7 @@
     },
     {
       "title": "North Pole Nights",
-      "dateValue": "2026-12-27T13:00:00+00:00",
+      "dateValue": "2026-12-28T17:00:00+00:00",
       "registrationStatus": "required",
       "url": "https://www.gilroygardens.org/holiday/"
     },
@@ -379,8 +379,8 @@
   "alerts": [
     {
       "kind": "source-health",
-      "source": "City of Palo Alto",
-      "detail": "Palo Alto official calendar was not valid: 200"
+      "source": "Happy Hollow Park & Zoo",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "kind": "coverage-review",
@@ -468,6 +468,11 @@
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
     },
     {
+      "kind": "coverage-review",
+      "source": "Billy Jones Wildcat Railroad",
+      "detail": "No published events in the next 60 days; check the official calendar."
+    },
+    {
       "kind": "search-only",
       "source": "Campbell Museums",
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
@@ -525,12 +530,12 @@
     {
       "kind": "ticket-review",
       "source": "San Jose Holiday Lights 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 47 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 48 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Lights",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 47 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 48 days ago."
     },
     {
       "kind": "ticket-review",
@@ -540,37 +545,37 @@
     {
       "kind": "ticket-review",
       "source": "New Year's Eve Celebration at Gilroy Gardens",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 26 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 27 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Little Snowflakes: A Frozen Sensory Adventure",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 16 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 17 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Wild Kratts Live! 2.0 – Activate Creature Power!",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.ticketmaster.com/wild-kratts-live-20-activate-creature-san-jose-california-01-24-2027/event/1C00651AAFF84EE0). Last verified 12 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.ticketmaster.com/wild-kratts-live-20-activate-creature-san-jose-california-01-24-2027/event/1C00651AAFF84EE0). Last verified 13 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Dig In! Teen Sustainability & Agriculture Program",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.hiddenvilla.org/programs/catalog/573-dig-in/region-HV/). Last verified 9 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.hiddenvilla.org/programs/catalog/573-dig-in/region-HV/). Last verified 10 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Little Love Bugs: A Valentine's Sensory Adventure",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 16 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 17 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Sesame Street Live: Elmo's Got the Moves",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves). Last verified 16 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves). Last verified 17 days ago."
     },
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "242 current translations require review in data/translation-gaps/."
+      "detail": "240 current translations require review in data/translation-gaps/."
     }
   ]
 }

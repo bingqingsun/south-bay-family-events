@@ -1,50 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-27T13:37:28.198Z",
-  "generatedForDate": "2026-12-27",
+  "generatedAt": "2026-12-28T16:57:39.531Z",
+  "generatedForDate": "2026-12-28",
   "batch": 2,
-  "totalBatches": 7,
+  "totalBatches": 6,
   "entries": [
-    {
-      "id": "calendar-10000828",
-      "dateValue": "2027-01-04T14:30:00",
-      "endDateValue": "2027-01-04T16:00:00",
-      "title": "Winter Bird Count Hike",
-      "description": "Bundle up and discover who’s spending the winter in the baylands right outside our doors.",
-      "source": "CuriOdyssey",
-      "sourceUrl": "https://curiodyssey.org/event/winter-bird-count-hike/2027-01-04/",
-      "status": "missing",
-      "sourceFingerprint": "423541a0e97e6b02b5e6d43053879dfdff8179b9b4e002b6debc52726242e4f9",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-6cab07209682ac9a",
-      "dateValue": "2027-01-04T15:00",
-      "endDateValue": "2027-01-04T16:00",
-      "title": "Reading to Children with Aysha",
-      "description": "Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad91b2b29c3d60033318857",
-      "status": "missing",
-      "sourceFingerprint": "5334b1a8325caa866b490ce694e3305ea17593c8aec0ed7c176303e095e7c16d",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b172a6cbc2a230033558615",
-      "dateValue": "2027-01-04T15:00",
-      "endDateValue": "2027-01-04T16:00",
-      "title": "Rose STEM Arts & Crafts: New Year's Make & Play",
-      "description": "Ring in the Newnbsp;Year by building celebratory toys and accessories out of everyday objects!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b172a6cbc2a230033558615",
-      "status": "missing",
-      "sourceFingerprint": "8406b558184fe332efaa624101f1b83408939eb1b51550c0411bb549c0b7d01b",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "series-ab93dd07a2022f6a",
       "dateValue": "2027-01-04T15:30",
@@ -384,19 +345,6 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6af640a4e4f7a1002c077908",
-      "dateValue": "2027-01-06T11:00",
-      "endDateValue": "2027-01-06T12:00",
-      "title": "Baby Lap-Sit Story Time",
-      "description": "This program is geared for pre-walking children and their parents ornbsp;caregivers.\\nBaby Lap-Sit Storytime invites newborns, infants, and their caregivers to learn together by strengthening their relationship with each other through stories, songs, bounces, tickles, rhymes, books, and play.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6af640a4e4f7a1002c077908",
-      "status": "missing",
-      "sourceFingerprint": "dd9779e1342ac977edb2d32de437263d02f77bbc378d362d09d6ffe795dcebe7",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
       "id": "rss-6b2af002a1a84876c0dd4bec",
       "dateValue": "2027-01-06T11:00",
       "endDateValue": "2027-01-06T12:00",
@@ -523,6 +471,58 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b05d6132c95110045344f3d",
       "status": "missing",
       "sourceFingerprint": "d22439da6292c52df489ac29de9e1cf7881e7364da7b00fddaec49e2a14b6c03",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6adbea97a6e1da73bc898620",
+      "dateValue": "2027-01-06T16:00",
+      "endDateValue": "2027-01-06T17:00",
+      "title": "Reading to Furry Friends",
+      "description": "Children are invited to practice reading to gentle, trained assistance dogs who love books.nbsp;\\nEliminate fines ornbsp;fees related to lost or damaged items by being read to.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6adbea97a6e1da73bc898620",
+      "status": "missing",
+      "sourceFingerprint": "10b6ae0d4161d75bedccda412901ccf98bc15471e8439ebefc09e3869edb1ad7",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b2af0127825e56fabbf25be",
+      "dateValue": "2027-01-06T16:00",
+      "endDateValue": "2027-01-06T17:00",
+      "title": "STEAM Club",
+      "description": "Join us every Wednesday afternoon for a new STEAM adventure, from robots to engineering to science to making.\\nJanuary 6 - Touchscreen GlovesJanuary 13 - Robot Petting ZooJanuary 20 - ProbabilityJanuary 27 - Kazoo Day\\nAppropriate for ages 8 to 12.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2af0127825e56fabbf25be",
+      "status": "missing",
+      "sourceFingerprint": "69613c4ed4958ef665d195daf32d29027891b09be049801e7b3930558f83648d",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6aab3cbaca248a002916677e",
+      "dateValue": "2027-01-06T16:00",
+      "endDateValue": "2027-01-06T16:45",
+      "title": "STEM Wednesday: Paper Engineers: The Great Bridge Challenge!",
+      "description": "Using just sheets of paper, you'll design, fold, and test your very own bridge to see how much weight it can carry.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6aab3cbaca248a002916677e",
+      "status": "missing",
+      "sourceFingerprint": "1a5c45c91cc602f944af8e3aa64fafec2746cceb386ec2a1f8f59590276c50fe",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6a6265aae9de6536001dc490",
+      "dateValue": "2027-01-06T16:00",
+      "endDateValue": "2027-01-06T17:30",
+      "title": "Teens Reach Meeting & Activity",
+      "description": "Get involved, earn volunteer hours, and be a leader in the library.\\nTo join Teens Reach you must be 13-18 years of age, have a strong interest in the library, enjoy working with people of all ages and cultures, be reliable and communicative,nbsp;and be willing to learn new skills.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a6265aae9de6536001dc490",
+      "status": "missing",
+      "sourceFingerprint": "7e36e4e8a58b6a01791ec421cba6d96ce86e5d1e6f6143fdf330c06110751060",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

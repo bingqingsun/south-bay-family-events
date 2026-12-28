@@ -1,63 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-27T13:37:28.198Z",
-  "generatedForDate": "2026-12-27",
+  "generatedAt": "2026-12-28T16:57:39.531Z",
+  "generatedForDate": "2026-12-28",
   "batch": 5,
-  "totalBatches": 7,
+  "totalBatches": 6,
   "entries": [
-    {
-      "id": "rss-6a3ec53af56bd86e00b94807",
-      "dateValue": "2027-01-09T16:00",
-      "endDateValue": "2027-01-09T17:00",
-      "title": "Print it, Don't Just Think it: 3D Printing and TinkerCAD Workshop for Kids",
-      "description": "We will learn how to use TinkerCAD and how 3D printing works.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3ec53af56bd86e00b94807",
-      "status": "missing",
-      "sourceFingerprint": "b557cf0f8f0378b6b7209c2bf128d046dc20ec4752b1e43887419ef73d74a6fd",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6af3b75308e64c003ab8768c",
-      "dateValue": "2027-01-10T13:00",
-      "endDateValue": "2027-01-10T14:00",
-      "title": "3D Printing and TinkerCAD Workshop",
-      "description": "Learn how to use Tinkercad and watch a live demonstration of a 3D printer in action.\\nParticipants may receive a 3D-printed giveaway.\\nFree.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6af3b75308e64c003ab8768c",
-      "status": "missing",
-      "sourceFingerprint": "b6764b7212ba46e3984d68e5d0b3b4aa58b0b90ea9c6bda187945f6333f6d389",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b11f349a2cc91003a522797",
-      "dateValue": "2027-01-10T13:00",
-      "endDateValue": "2027-01-10T14:00",
-      "title": "Furry Friends Reading Buddies",
-      "description": "Kids can come practice reading out loud to dogs.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11f349a2cc91003a522797",
-      "status": "missing",
-      "sourceFingerprint": "d30526dcfaa14dcb1c62d8747be7febecedff48edaddea4aab885ddf0f40b041",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b170aa3bc2a230033557db2",
-      "dateValue": "2027-01-10T13:00",
-      "endDateValue": "2027-01-10T14:00",
-      "title": "Monthly STEM Workshop",
-      "description": "Join us for our monthly STEM Workshop presented by teen volunteers innbsp;Girls Empowered in Math and Science (GEMS)!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b170aa3bc2a230033557db2",
-      "status": "missing",
-      "sourceFingerprint": "9c7ea4e667c09e7c176ca97a4f80d17330e2b95c08b39cf3583cee5034d984dc",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6b219c1b6c2ff6003a1544d4",
       "dateValue": "2027-01-10T13:30",
@@ -332,6 +280,45 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b202eb06c2ff6003a14fbaa",
+      "dateValue": "2027-01-13T10:30",
+      "endDateValue": "2027-01-13T11:30",
+      "title": "Pequeños en Movimiento: Explora, Juega y Crece | Little Ones in Motion: Explore, Play & Grow",
+      "description": "Join JMM Dance Co. for a bilingual movement workshop designed for young children and their families!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b202eb06c2ff6003a14fbaa",
+      "status": "missing",
+      "sourceFingerprint": "0752355ec1cffd2ea0b4d7a7766595afd84467f0e7de1c1c5c5a453b1c2165fa",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6ae0f7319dbc2b002c9165bc",
+      "dateValue": "2027-01-13T10:30",
+      "endDateValue": "2027-01-13T11:00",
+      "title": "Wee Love Art: Winter Sensory Bags",
+      "description": "Join us for artsy fun as we learn about different artists and art styles that have made a major impact on creative thinking in our world. \\nThis month we’ll create winter sensory bags using shapes and paint.\\nFree.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae0f7319dbc2b002c9165bc",
+      "status": "missing",
+      "sourceFingerprint": "0d9024440e6fe0a3e8bed2f19903c24df380dd9976dd811c125604b0735e0139",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6ad91b55e06996003a85108e",
+      "dateValue": "2027-01-13T11:00",
+      "endDateValue": "2027-01-13T12:00",
+      "title": "Reading to Children: Special Baby Edition",
+      "description": "Learn together and strengthen bonds through stories, songs, bounces, tickles, rhymes, books, and play.\\nAfter the program, we we invite you to stay and play.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad91b55e06996003a85108e",
+      "status": "missing",
+      "sourceFingerprint": "47311b05496dbc1f30f1f6a55957a000295193fb2ed06f72be492dc7c1d2ebf6",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6b243997d26dea5bb5120cce",
       "dateValue": "2027-01-13T15:00",
       "endDateValue": "2027-01-13T16:00",
@@ -525,6 +512,19 @@
       "sourceFingerprint": "d6d63d733bec60c1638aca05716057cfd5f4ea75c8a3139935839d77359895ed",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-32a14599d6424927",
+      "dateValue": "2027-01-20T15:30",
+      "endDateValue": "2027-01-20T16:30",
+      "title": "Button Making Pop-up for Teens!",
+      "description": "Drop by after school for button making in the Teen Zone!",
+      "source": "Palo Alto City Library",
+      "sourceUrl": "https://paloalto.bibliocommons.com/events/6aee37c330b4d5b2f42c0da6",
+      "status": "stale",
+      "sourceFingerprint": "fe99d843dbc9f67caf75f6a53c335d5c5cc5ce7fbd7d0d11e136952056f59fb9",
+      "priorTitleZh": "青少年徽章制作快闪活动",
+      "priorDescriptionZh": "利用旧漫画制作独特的图案，或从头设计自己的作品。"
     }
   ]
 }
