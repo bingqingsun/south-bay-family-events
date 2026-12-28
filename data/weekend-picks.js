@@ -1,19 +1,19 @@
 window.SBFF_WEEKEND_PICKS = {
-  "id": "2026-12-26",
-  "weekendStart": "2026-12-25",
-  "weekendEnd": "2026-12-27",
+  "id": "2027-01-02",
+  "weekendStart": "2027-01-01",
+  "weekendEnd": "2027-01-03",
   "status": "published",
-  "publishedAt": "2026-12-21T13:09:06.993Z",
-  "updatedAt": "2026-12-21T13:09:06.993Z",
-  "intro": "12 curated South Bay family activities for Dec 25–Dec 27, selected from verified organizer listings.",
-  "introZh": "精选 12月25日周五–12月27日周日 12 个南湾亲子活动，活动信息来自主办方官方渠道。",
+  "publishedAt": "2026-12-28T14:28:57.851Z",
+  "updatedAt": "2026-12-28T14:28:57.851Z",
+  "intro": "9 curated South Bay family activities for Jan 1–Jan 3, selected from verified organizer listings.",
+  "introZh": "精选 1月1日周五–1月3日周日 9 个南湾亲子活动，活动信息来自主办方官方渠道。",
   "picks": [
     {
       "eventRef": {
         "id": "curated-01d12e2578784d51",
         "title": "Christmas in the Park",
         "url": "https://christmasinthepark.com/",
-        "dateValue": "2026-12-25"
+        "dateValue": "2027-01-01"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
@@ -22,22 +22,10 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "rss-6b05d51e3377ce00332d53ce",
-        "title": "Winter Reading Bingo",
-        "url": "https://sccl.bibliocommons.com/events/6b05d51e3377ce00332d53ce",
-        "dateValue": "2026-12-25"
-      },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "This free program invites readers of all ages to explore new stories, make time for reading, and earn a prize.",
-      "whyWePickedZh": "面向各年龄读者的免费阅读活动，探索新故事、养成阅读习惯并有机会获得奖品。"
-    },
-    {
-      "eventRef": {
         "id": "editorial-polar-play-days-2026",
         "title": "Polar Play Days",
         "url": "https://www.thetech.org/explore/upcoming-events/polar-play-days/",
-        "dateValue": "2026-12-25"
+        "dateValue": "2027-01-01"
       },
       "label": "Family Show Pick",
       "labelZh": "亲子演出精选",
@@ -46,34 +34,10 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "midpen-d23c4e01139840b4",
-        "title": "A Road Less Traveled",
-        "url": "https://www.openspace.org/events/guided-activities/road-less-traveled-3",
-        "dateValue": "2026-12-25T10:00"
-      },
-      "label": "Outdoor Adventure Pick",
-      "labelZh": "户外探索精选",
-      "whyWePicked": "(Note: Children capable of hiking four miles are welcome but the trail will not accommodate strollers.)",
-      "whyWePickedZh": "注意：能够徒步四英里的儿童也欢迎参加，但这条步道不适合推婴儿车。"
-    },
-    {
-      "eventRef": {
-        "id": "calendar-282988",
-        "title": "Open Cockpit Day",
-        "url": "https://www.hiller.org/event/open-cockpit/",
-        "dateValue": "2026-12-26T10:00:00"
-      },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "The doors and canopies of many additional aircraft in the Museum’s collection swing open, giving visitors a rare opportunity to step inside and discover what it’s like to fly these incredible…",
-      "whyWePickedZh": "博物馆还会打开多架馆藏飞机的舱门和座舱盖，游客可进入机内，了解驾驶这些飞机是什么感觉。"
-    },
-    {
-      "eventRef": {
-        "id": "cupertino-a1a4ff84b7d0ef04",
+        "id": "cupertino-96e7bace8cdc3480",
         "title": "Baer Blacksmith Shop Demonstrations",
         "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Baer-Blacksmith-Shop-Demonstrations",
-        "dateValue": "2026-12-26T11:00:00"
+        "dateValue": "2027-01-01"
       },
       "label": "Hands-on Learning Pick",
       "labelZh": "探索学习精选",
@@ -82,75 +46,75 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "series-9629f554b59c7375",
-        "title": "Saturday Fun: Arts, Crafts, and More",
-        "url": "https://sjpl.bibliocommons.com/events/69445123571fb4d550be638a",
-        "dateValue": "2026-12-26T13:00"
-      },
-      "label": "Creative Arts Pick",
-      "labelZh": "艺术体验精选",
-      "whyWePicked": "Join us for a free, fun-filled program with arts, crafts more!",
-      "whyWePickedZh": "参加免费的美术手工活动，一起动手做点有趣的作品。"
-    },
-    {
-      "eventRef": {
-        "id": "nhl-2026020611",
-        "title": "San Jose Sharks vs Vegas Golden Knights",
-        "url": "https://www.nhl.com/gamecenter/vgk-vs-sjs/2026/12/26/2026020611",
-        "dateValue": "2026-12-26T19:00"
+        "id": "nhl-2026020653",
+        "title": "San Jose Sharks vs Philadelphia Flyers",
+        "url": "https://www.nhl.com/gamecenter/phi-vs-sjs/2027/01/01/2026020653",
+        "dateValue": "2027-01-01T13:00"
       },
       "label": "Live Sports Pick",
       "labelZh": "现场体育精选",
-      "whyWePicked": "Official San Jose Sharks home game against Vegas Golden Knights at SAP Center at San Jose.",
-      "whyWePickedZh": "圣何塞鲨鱼队在圣何塞 SAP Center 主场迎战维加斯金骑士队的官方比赛。"
+      "whyWePicked": "Official San Jose Sharks home game against Philadelphia Flyers at SAP Center at San Jose.",
+      "whyWePickedZh": "San Jose Sharks 在 SAP Center at San Jose 主场迎战 Philadelphia Flyers。"
     },
     {
       "eventRef": {
-        "id": "rss-6a397278c7d3cd5800621211",
-        "title": "Photography Meetup",
-        "url": "https://paloalto.bibliocommons.com/events/6a397278c7d3cd5800621211",
-        "dateValue": "2026-12-27T10:00"
-      },
-      "label": "Creative Arts Pick",
-      "labelZh": "艺术体验精选",
-      "whyWePicked": "Each session will feature discussions on techniques, tips for improving your craft, and other aspects of photography.",
-      "whyWePickedZh": "每次活动将讨论摄影技巧、提升拍摄能力的方法以及摄影的其他方面。有关 5-10 分钟主题、摄影故事或演示的构想，可发送邮件至 matthewtwhuang@gmail.com。"
-    },
-    {
-      "eventRef": {
-        "id": "google-visitor-4f7c26ceaae8960d",
-        "title": "Creating Wooden Toys with SCRAP SF",
-        "url": "https://rsvp.withgoogle.com/events/creating-wooden-toys-with-scrap-sf?psv=1",
-        "dateValue": "2026-12-27T11:00"
-      },
-      "label": "Creative Arts Pick",
-      "labelZh": "艺术体验精选",
-      "whyWePicked": "Step into the world of mechanical art in this free workshop with SCRAP SF (for ages 8+).",
-      "whyWePickedZh": "在这场免费的机械艺术工作坊中制作木制玩具，适合 8 岁及以上参加。"
-    },
-    {
-      "eventRef": {
-        "id": "rss-6b0644fe3e2a5f0050f1a4f0",
-        "title": "Cinema Sunday: Home Alone",
-        "url": "https://sccl.bibliocommons.com/events/6b0644fe3e2a5f0050f1a4f0",
-        "dateValue": "2026-12-27T14:00"
+        "id": "series-9394871cfab68802",
+        "title": "Reading To Children",
+        "url": "https://sjpl.bibliocommons.com/events/6b174bd6a2cc91003a54c4b8",
+        "dateValue": "2027-01-02T10:15"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Enjoy watching Kevin use elaborate booby traps to defend his home from two bumbling burglars before reuniting with his family.\\nThe film carries a PG rating.",
-      "whyWePickedZh": "欣赏 Kevin 用精巧机关保护家园、对付两个笨贼，并最终与家人团聚的故事。影片分级为 PG。无需报名。这是我们最后一次周日影院活动！"
+      "whyWePicked": "Throughout this 30-minute session, our trained volunteer or a staff member of the library will not only read to your kids but also engage with them using music, felts and finger plays.",
+      "whyWePickedZh": "在这场 30 分钟的活动中，受过培训的志愿者或图书馆工作人员不仅会给孩子读故事，还会通过音乐、毛毡教具和手指游戏与他们互动。参加活动有助于培养孩子的想象力以及对书籍和阅读的热爱。活动在儿童区举行。"
     },
     {
       "eventRef": {
-        "id": "series-3365d6d8ebe9a49e",
-        "title": "Reading to Children",
-        "url": "https://sjpl.bibliocommons.com/events/6b22fabc2cd39e4978126f2b",
-        "dateValue": "2026-12-27T16:00"
+        "id": "rss-6a405c29c52cdc3600ed5ad8",
+        "title": "Bollywood Dance",
+        "url": "https://sjpl.bibliocommons.com/events/6a405c29c52cdc3600ed5ad8",
+        "dateValue": "2027-01-02T12:00"
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
-      "whyWePickedZh": "志愿者在儿童区陪孩子小组阅读、听故事，激发想象力并培养阅读兴趣。"
+      "whyWePicked": "This family-friendly event is open to all ages.Get ready to move to the rhythm, learn some new dance moves, and immerse yourself in the energetic world of Bollywood.",
+      "whyWePickedZh": "这项适合全家参加的活动向所有年龄段开放。跟随节奏舞动，学习新的舞蹈动作，感受充满活力的宝莱坞舞蹈世界。"
+    },
+    {
+      "eventRef": {
+        "id": "rss-6b075f4f614b8b0045fa4781",
+        "title": "Board Game Day at Saratoga Library",
+        "url": "https://sccl.bibliocommons.com/events/6b075f4f614b8b0045fa4781",
+        "dateValue": "2027-01-02T14:00"
+      },
+      "label": "Community Favorite",
+      "labelZh": "社区亲子精选",
+      "whyWePicked": "Join us for a fun family game day at the Saratoga Library.",
+      "whyWePickedZh": "带上家人到 Saratoga 图书馆一起玩桌游。"
+    },
+    {
+      "eventRef": {
+        "id": "rss-6b1336fdd1d542002ccb79e3",
+        "title": "Vision Boards for 2027 /  Tableros de sueños y metas",
+        "url": "https://sccl.bibliocommons.com/events/6b1336fdd1d542002ccb79e3",
+        "dateValue": "2027-01-02T14:00"
+      },
+      "label": "Creative Arts Pick",
+      "labelZh": "艺术体验精选",
+      "whyWePicked": "You can focus on finance, career, health, or a mix of these or others goals.\\nJoin us and create a personal collage of images and words that represent all that you hope to accomplish in 2027.",
+      "whyWePickedZh": "用图片和文字做一张个人愿景板，展现你在 2027 年想实现的目标。主题可以是理财、职业、健康，也可以结合不同目标。"
+    },
+    {
+      "eventRef": {
+        "id": "nhl-2026020663",
+        "title": "San Jose Sharks vs Toronto Maple Leafs",
+        "url": "https://www.nhl.com/gamecenter/tor-vs-sjs/2027/01/02/2026020663",
+        "dateValue": "2027-01-02T16:00"
+      },
+      "label": "Live Sports Pick",
+      "labelZh": "现场体育精选",
+      "whyWePicked": "Official San Jose Sharks home game against Toronto Maple Leafs at SAP Center at San Jose.",
+      "whyWePickedZh": "San Jose Sharks 在 SAP Center at San Jose 主场迎战 Toronto Maple Leafs。"
     }
   ]
 };
