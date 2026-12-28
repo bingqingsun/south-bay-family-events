@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official organizer discovery review on December 28, 2026",
+  "entries": [
+    {
+      "id": "editorial-cupertino-hop-n-hunt-2027-03-27",
+      "title": "Cupertino 春日寻蛋会",
+      "description": "到 Quinlan 社区中心吃简餐、做手工、和兔兔合影，再一起找彩蛋。",
+      "sourceFingerprint": "3acde5bdf80e6ff03cfc98cf92c46f3cef9baa0c52dea31074d14fde486f0da2",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-pact-one-grain-of-rice-holi-2027",
+      "title": "Playhouse 儿童剧《一粒米》与洒红节庆祝活动",
+      "description": "观看儿童故事剧《一粒米》，演出结束后还可以参加洒红节庆祝活动。",
+      "sourceFingerprint": "8043f0ac78a23da0ac91e978e151ca039cfd2fe5681f6b0f51592a2539a212ac",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-svct-addams-family-2027",
+      "title": "南湾社区剧团音乐剧《亚当斯一家》",
+      "description": "星期三邀请男友一家来吃晚餐，戈麦斯却得瞒着莫蒂西亚一个秘密。当地青少年将出演这部音乐喜剧。",
+      "sourceFingerprint": "e58bc4544d6951f2d6424523bd2c27b2da991b8068872838079c0112f41b9770",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-cdm-nowruz-2027-03-27",
+      "title": "儿童探索博物馆波斯新年庆典",
+      "description": "听音乐、看舞蹈、动手做艺术，迎接波斯新年，也来认识传统 Haft-sin 桌上摆放的物品。",
+      "sourceFingerprint": "bc7f6223e5896dff6c3cb5550bd0127b0bb8e3010c97ad3833e59989059eb486",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-aclibrary-backyard-astronomy-2027",
+      "title": "后院天文课",
+      "description": "跟着青少年志愿者辨认星座和北极星，动手模拟月相、把光分成不同颜色，还能设计火星着陆器。",
+      "sourceFingerprint": "3539a2fd5bb7a40d031315faf4330f887d74262db10e824cb53c5ccfe8b32bcb",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    },
+    {
+      "id": "editorial-sccp-quicksilver-history-hike-2027-01-30",
+      "title": "Almaden 水银矿历史徒步",
+      "description": "跟着公园讲解员走 3–4 英里，了解昔日的 Almaden 水银矿如何变成今天的县公园。",
+      "sourceFingerprint": "7432b4f4fc06ec117980e5624b27e07c1467b372a0eead0824eaeeee81ddf36b",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-28T16:58:09Z"
+    }
+  ]
+}
