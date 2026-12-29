@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "auditedForDate": "2026-12-28",
+  "auditedForDate": "2026-12-29",
   "horizonDays": 90,
   "coverage": [
     {
@@ -8,23 +8,23 @@
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?audiences=5b28181c4727c7344c796675%2C5b28181c4727c7344c796676%2C5b28181c4727c7344c796677%2C5b28181c4727c7344c796678%2C5b28181c4727c7344c796679%2C5b28181c4727c7344c79667a%2C5b2a5dcb2c1d736b168c62ac",
       "status": "ok",
-      "next60Days": 130,
-      "next90Days": 130
+      "next60Days": 133,
+      "next90Days": 133
     },
     {
       "source": "San José Public Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events",
       "status": "ok",
-      "next60Days": 189,
-      "next90Days": 189
+      "next60Days": 192,
+      "next90Days": 192
     },
     {
       "source": "Palo Alto City Library",
       "method": "rss",
       "feedUrl": "https://gateway.bibliocommons.com/v2/libraries/paloalto/rss/events",
       "status": "ok",
-      "next60Days": 31,
+      "next60Days": 32,
       "next90Days": 39
     },
     {
@@ -80,8 +80,8 @@
       "method": "filoli",
       "feedUrl": "https://filoli.org/whats-on/events/",
       "status": "ok",
-      "next60Days": 2,
-      "next90Days": 2
+      "next60Days": 7,
+      "next90Days": 7
     },
     {
       "source": "Montalvo Arts Center",
@@ -104,8 +104,8 @@
       "method": "tribe",
       "feedUrl": "https://www.hiller.org/wp-json/tribe/events/v1/events?per_page=50",
       "status": "ok",
-      "next60Days": 13,
-      "next90Days": 18
+      "next60Days": 15,
+      "next90Days": 19
     },
     {
       "source": "CuriOdyssey",
@@ -175,7 +175,7 @@
       "source": "Environmental Volunteers",
       "method": "official-venue-calendar",
       "feedUrl": "https://www.environmentalvolunteers.org/events/",
-      "status": "ok",
+      "status": "failed",
       "next60Days": 3,
       "next90Days": 3
     },
@@ -277,7 +277,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 243,
+  "translationGaps": 250,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -293,7 +293,7 @@
     },
     {
       "title": "North Pole Nights",
-      "dateValue": "2026-12-28T17:00:00+00:00",
+      "dateValue": "2026-12-29T17:00:00+00:00",
       "registrationStatus": "required",
       "url": "https://www.gilroygardens.org/holiday/"
     },
@@ -475,6 +475,11 @@
       "detail": "No published events in the next 60 days; check the official calendar."
     },
     {
+      "kind": "source-health",
+      "source": "Environmental Volunteers",
+      "detail": "Venue calendar has neither official Event data nor a confirmed empty state"
+    },
+    {
       "kind": "search-only",
       "source": "Hidden Villa",
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
@@ -557,12 +562,12 @@
     {
       "kind": "ticket-review",
       "source": "San Jose Holiday Lights 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 48 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 49 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Lights",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 48 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 49 days ago."
     },
     {
       "kind": "ticket-review",
@@ -572,47 +577,62 @@
     {
       "kind": "ticket-review",
       "source": "New Year's Eve Celebration at Gilroy Gardens",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 27 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.gilroygardens.org/new-years-eve/). Last verified 28 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Wild Science: Hidden Barnyard",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144043?onlineSiteId=0&locale=en-US&from_original_cui=true). Last verified -1 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144043?onlineSiteId=0&locale=en-US&from_original_cui=true). Last verified 0 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Family Fun: Sheep Fleece to Fabric",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144055?onlineSiteId=0&locale=en-US&from_original_cui=true). Last verified -1 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144055?onlineSiteId=0&locale=en-US&from_original_cui=true). Last verified 0 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Little Snowflakes: A Frozen Sensory Adventure",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 17 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 18 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Wild Kratts Live! 2.0 – Activate Creature Power!",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.ticketmaster.com/wild-kratts-live-20-activate-creature-san-jose-california-01-24-2027/event/1C00651AAFF84EE0). Last verified 13 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.ticketmaster.com/wild-kratts-live-20-activate-creature-san-jose-california-01-24-2027/event/1C00651AAFF84EE0). Last verified 14 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Dig In! Teen Sustainability & Agriculture Program",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.hiddenvilla.org/programs/catalog/573-dig-in/region-HV/). Last verified 10 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.hiddenvilla.org/programs/catalog/573-dig-in/region-HV/). Last verified 11 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Stiles & Drewe's The Three Little Pigs",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.paloalto.gov/Departments/Community-Services/Arts-Sciences/Palo-Alto-Childrens-Theatre/Productions/Main-Stage-Productions). Last verified 7 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Alice in Wonderland Jr.",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cmtsj.org/alice-in-wonderland/). Last verified 7 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Little Love Bugs: A Valentine's Sensory Adventure",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 17 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0). Last verified 18 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Shrek The Musical – CMT San Jose",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.cmtsj.org/shrek-the-musical/). Last verified 7 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Sesame Street Live: Elmo's Got the Moves",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves). Last verified 17 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sanjose.org/theaters/events/sesame-street-live-elmos-got-moves). Last verified 18 days ago."
     },
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "243 current translations require review in data/translation-gaps/."
+      "detail": "250 current translations require review in data/translation-gaps/."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-28T17:07:33.838Z",
-  "generatedForDate": "2026-12-28",
+  "generatedAt": "2026-12-29T15:14:08.128Z",
+  "generatedForDate": "2026-12-29",
   "batch": 1,
   "totalBatches": 7,
   "entries": [
@@ -20,19 +20,6 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "filoli-3e117064cd0decd6",
-      "dateValue": "2026-12-28",
-      "endDateValue": "2026-12-28T23:59:59",
-      "title": "Discovering Filoli Tour",
-      "description": "Take a 90-minute guided tour of Filoli's House and Garden.",
-      "source": "Filoli Historic House & Garden",
-      "sourceUrl": "https://filoli.org/whats-on/events/discovering-filoli-tour/",
-      "status": "missing",
-      "sourceFingerprint": "a69d881651085880c848e5b60b6db9243524d476488c4ea8a4f0ddb5f2cb6466",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
       "id": "rss-6b0f5ea314ad16002cb7a9ca",
       "dateValue": "2026-12-28",
       "endDateValue": "2027-01-03T23:59:59",
@@ -46,41 +33,28 @@
       "priorDescriptionZh": "第 2 周：棒针与钩针编织材料包（https://sccl.bibliocommons.com...）。材料包内含学习棒针或钩针编织所需的材料，并附视频指导。"
     },
     {
+      "id": "filoli-3e117064cd0decd6",
+      "dateValue": "2026-12-29",
+      "endDateValue": "2026-12-29T23:59:59",
+      "title": "Discovering Filoli Tour",
+      "description": "Take a 90-minute guided tour of Filoli's House and Garden.",
+      "source": "Filoli Historic House & Garden",
+      "sourceUrl": "https://filoli.org/whats-on/events/discovering-filoli-tour/",
+      "status": "missing",
+      "sourceFingerprint": "a69d881651085880c848e5b60b6db9243524d476488c4ea8a4f0ddb5f2cb6466",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "series-b7189517f26ea8a4",
-      "dateValue": "2026-12-28T13:15",
-      "endDateValue": "2026-12-28T16:35:00",
+      "dateValue": "2026-12-29T13:15",
+      "endDateValue": "2026-12-29T16:35:00",
       "title": "HEXED",
       "description": "PG-rated movie screening at CineLux Morgan Hill.",
       "source": "Official cinema listings",
-      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-tennant-station/tickets/278688000383",
+      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-tennant-station/tickets/278738000383",
       "status": "missing",
       "sourceFingerprint": "7639ff045dcdfef287036a8f5204ac18763cac2f69e10122a1c837a6efeda8d3",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-f350121da71fb3af",
-      "dateValue": "2026-12-28T16:30",
-      "endDateValue": "2026-12-28T17:30",
-      "title": "Knitting, Crocheting, Tatting, and Bobbin Lace Club",
-      "description": "Do you want to learn how, see what others are working on, refine your skills, or talk about all kinds of hand needle crafts?",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a655635f494c55649eb2df1",
-      "status": "missing",
-      "sourceFingerprint": "4d234fe5aa5ce2898007fc262cf7e87da377854f4ab7c1772f8627f0fcad3942",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-05c79973aabf1654",
-      "dateValue": "2026-12-28T18:30",
-      "endDateValue": "2026-12-28T19:00",
-      "title": "Pajama Storytime / Hora de cuentos en pijama",
-      "description": "Learning while having fun.Every Monday at 6:30pm, in the Burrow\\n--\\nAcompañenos en nuestra Hora de Cuentos en Pijama en la biblioteca de Gilroy, donde leemos cuentos, cantamos canciones, y jugamos con la bibliotecario Cameron.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2d7309c3c08a00336e7375",
-      "status": "missing",
-      "sourceFingerprint": "f49408d3bdc3465d848aa9a7c9063c0ecb4a642808d9f961f4dd657aa2f0007d",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -185,6 +159,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a0632da43b41b3d00668cf0",
       "status": "missing",
       "sourceFingerprint": "98d99ad3deb48435d1c7d474fb107ac84c094d587eb5424f30a9c82a26587c80",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-9106ac83c2e40b2e",
+      "dateValue": "2027-01-02T10:30",
+      "endDateValue": "2027-01-02T11:00",
+      "title": "Sing, Play, Learn:  MaryLee Sunseri/ Canta, Juega y Aprende: MaryLee Sunseri",
+      "description": "Get ready to Sing, Dance and Learn with us on the first Saturday of the month.nbsp; Children's performer MaryLee Sunseri brings her captivating shows to the Gilroy Library to help our youngest patrons get ready for kindergarten.nbsp; This program consists of fun songs and rhymes and an amazing array of puppets to engage your entire family.nbsp;nbsp;nbsp;Prepárate para cantar, bailar y aprender con nosotros el primer sábado de cada mes.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b32fce3ee7fa0750ba393c8",
+      "status": "missing",
+      "sourceFingerprint": "7a8fa87e7646e86b63fd4ef8a058dc5ee3f2657d249106d59d93c763ef01ed3e",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -523,6 +510,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b172a6cbc2a230033558615",
       "status": "missing",
       "sourceFingerprint": "8406b558184fe332efaa624101f1b83408939eb1b51550c0411bb549c0b7d01b",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-ab93dd07a2022f6a",
+      "dateValue": "2027-01-04T15:30",
+      "endDateValue": "2027-01-04T17:00",
+      "title": "Village Square Homework Club",
+      "description": "Join as at the Village Square Homework Club.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a63cbe80e562e28009c3a1f",
+      "status": "missing",
+      "sourceFingerprint": "8500149ec244c620e0e0b8ec921d8cfe30d23f4a5662665d76cd4999d8a2c572",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

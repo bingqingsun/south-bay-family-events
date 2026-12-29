@@ -1,11 +1,24 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-28T17:07:33.838Z",
-  "generatedForDate": "2026-12-28",
+  "generatedAt": "2026-12-29T15:14:08.128Z",
+  "generatedForDate": "2026-12-29",
   "batch": 4,
   "totalBatches": 7,
   "entries": [
+    {
+      "id": "rss-6af3bd5515292a005cfb974c",
+      "dateValue": "2027-01-08T16:00",
+      "endDateValue": "2027-01-08T17:00",
+      "title": "Decorate Tote Bags with Teens Reach",
+      "description": "Come join us to decorate tote bags with our Teens Reach officers!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6af3bd5515292a005cfb974c",
+      "status": "missing",
+      "sourceFingerprint": "d08ac43068b645ee590fdbe95ab9840e255fd1cf8604734386a760383dab352e",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-68c3468915946f2800d2899c",
       "dateValue": "2027-01-08T16:00",
@@ -113,13 +126,13 @@
     {
       "id": "rss-698fb6994a9fd98b7f7df317",
       "dateValue": "2027-01-08T16:30",
-      "endDateValue": "2027-01-08T17:30",
+      "endDateValue": "2027-01-08T17:30:00",
       "title": "Almaden Teens Reach Meeting",
-      "description": "Join ournbsp;teen service group andnbsp;earn community service credit, supporting the community by assisting with book displays, presenting children's programs, running book sales and more.",
+      "description": "Teens Reach is the youth council for the San José Public Library, providing a key way for young adults to build their leadership skills by developing and participating in library activities, as well as becoming library advisors and advocates.",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/698fb6994a9fd98b7f7df317",
       "status": "missing",
-      "sourceFingerprint": "5caaeeb13e1256b4dbd3b90374152543f135dfcb2ddadf913d81fe430ed65c2f",
+      "sourceFingerprint": "5df9f4f84a57151ee7dac93b2974ff9201884ac2628324af99d6969ba83bfa9f",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -189,6 +202,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "series-fc33b592c41b8cf1",
+      "dateValue": "2027-01-09T10:00",
+      "endDateValue": "2027-01-09T13:00",
+      "title": "Friends of Campbell Library Used Book Sale",
+      "description": "Items for sale include puzzles, games, hardback fiction books, children's books, romances, thrillers, audio books, DVDs, CDs, and a variety of 'how to' books.\\nPay cash, check, Zelle, card, or Venmo.Remember to bring a bag for your purchases!",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b32e526ee7fa0750ba39055",
+      "status": "missing",
+      "sourceFingerprint": "a109b17293a9d2c435cd32c1f7c97ea143e81530867766e6513b3dc39940a15d",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-69cd48c08089f23c6765fcc5",
       "dateValue": "2027-01-09T10:00",
       "endDateValue": "2027-01-09T12:00",
@@ -204,13 +230,13 @@
     {
       "id": "rss-6b19d856bc2a23003356192d",
       "dateValue": "2027-01-09T10:30",
-      "endDateValue": "2027-01-09T11:30",
+      "endDateValue": "2027-01-09T11:30:00",
       "title": "DIY Goal Punch Cards / Tarjetas con tus objetivos",
-      "description": "\\n You'll create a set of physical cards with a set number of spots to mark off each time a specific action is completed.",
+      "description": "You'll create a set of physical cards with a set number of spots to mark off each time a specific action is completed.",
       "source": "Santa Clara County Library District",
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b19d856bc2a23003356192d",
       "status": "stale",
-      "sourceFingerprint": "5ea69845b2d4558757a5c7c9b9299fd7935914a74179e2614f344de023502a41",
+      "sourceFingerprint": "4987e1e693f1868465d33feae92917a8ca7e77679dc4987ba26b4b5eecc5dd7d",
       "priorTitleZh": "目标打卡卡片",
       "priorDescriptionZh": "动手做一套带有固定打卡栏的卡片，每完成一次指定行动就标记一格。"
     },
@@ -306,6 +332,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b2c1e237825e56fabbf425c",
+      "dateValue": "2027-01-09T11:00",
+      "endDateValue": "2027-01-09T12:00:00",
+      "title": "Volunteer Away Your Fines",
+      "description": "Details and Requirements: Must be able to commit to the full session Anyone under the age of 15 must volunteer alongside a parent/guardian No experience or special skills necessary",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2c1e237825e56fabbf425c",
+      "status": "missing",
+      "sourceFingerprint": "1192875b05ff36951c8f3e86dac09f11aa86f8d5e39577bc5786fee490b365db",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6b132712c3c08a003369a577",
       "dateValue": "2027-01-09T12:00",
       "endDateValue": "2027-01-09T13:00",
@@ -360,13 +399,13 @@
     {
       "id": "rss-6b1f18f96c2ff6003a14d180",
       "dateValue": "2027-01-09T13:00",
-      "endDateValue": "2027-01-09T14:00",
+      "endDateValue": "2027-01-09T14:00:00",
       "title": "Volunteer Away Your Fines as a Branch Buddy",
-      "description": "This is a perfect opportunity for anyone interested in volunteering away their library fines.\\nDetails and Requirements:\\nMust be able to commit to a 60-minute sessionAnyone under the age of 15 must volunteer alongside a parent/guardianNo experience or special skills necessarySupplies will be provided.",
+      "description": "Details and Requirements: Must be able to commit to a 60-minute session Anyone under the age of 15 must volunteer alongside a parent/guardian No experience or special skills necessary Supplies will be provided.",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1f18f96c2ff6003a14d180",
       "status": "missing",
-      "sourceFingerprint": "7cf01a1a8b473b18dfa91d55b5fc24edccdc8e2d7bf51d0490bf9ef4409075f1",
+      "sourceFingerprint": "6bb02d54d845cbbb71198c4b20f7e8afb51bdafa27942eed77ca25476f97ef2b",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -399,13 +438,13 @@
     {
       "id": "rss-6aad7352129d8e0031f34f15",
       "dateValue": "2027-01-09T14:00",
-      "endDateValue": "2027-01-09T16:00",
+      "endDateValue": "2027-01-09T16:00:00",
       "title": "TeenHQ Publishing House",
-      "description": "Over the course of 12 months, you will create a book (minimum 17,500 words) and professionally publish it.\\nCompletion of the novel/novella within the 12 month period is not mandatory, but If you complete your novel in the allotted timeframe, you will receive your own ISBN.\\nRegistration required.",
+      "description": "Over the course of 12 months, you will create a book (minimum 17,500 words) and professionally publish it.",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6aad7352129d8e0031f34f15",
       "status": "missing",
-      "sourceFingerprint": "9ac6f076382cc46c21ff2c75c0eb2c8aa6863e99997d77709449aef28d4b3339",
+      "sourceFingerprint": "6e0cd9693e3e3ba88835d7b59adf0c2b9889941c0ce94e813911e75d70fb8e41",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -477,52 +516,13 @@
     {
       "id": "rss-6a3ec53af56bd86e00b94807",
       "dateValue": "2027-01-09T16:00",
-      "endDateValue": "2027-01-09T17:00",
+      "endDateValue": "2027-01-09T17:00:00",
       "title": "Print it, Don't Just Think it: 3D Printing and TinkerCAD Workshop for Kids",
       "description": "We will learn how to use TinkerCAD and how 3D printing works.",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a3ec53af56bd86e00b94807",
       "status": "missing",
       "sourceFingerprint": "b557cf0f8f0378b6b7209c2bf128d046dc20ec4752b1e43887419ef73d74a6fd",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6af3b75308e64c003ab8768c",
-      "dateValue": "2027-01-10T13:00",
-      "endDateValue": "2027-01-10T14:00",
-      "title": "3D Printing and TinkerCAD Workshop",
-      "description": "Learn how to use Tinkercad and watch a live demonstration of a 3D printer in action.\\nParticipants may receive a 3D-printed giveaway.\\nFree.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6af3b75308e64c003ab8768c",
-      "status": "missing",
-      "sourceFingerprint": "b6764b7212ba46e3984d68e5d0b3b4aa58b0b90ea9c6bda187945f6333f6d389",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b11f349a2cc91003a522797",
-      "dateValue": "2027-01-10T13:00",
-      "endDateValue": "2027-01-10T14:00",
-      "title": "Furry Friends Reading Buddies",
-      "description": "Kids can come practice reading out loud to dogs.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b11f349a2cc91003a522797",
-      "status": "missing",
-      "sourceFingerprint": "d30526dcfaa14dcb1c62d8747be7febecedff48edaddea4aab885ddf0f40b041",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b170aa3bc2a230033557db2",
-      "dateValue": "2027-01-10T13:00",
-      "endDateValue": "2027-01-10T14:00",
-      "title": "Monthly STEM Workshop",
-      "description": "Join us for our monthly STEM Workshop presented by teen volunteers innbsp;Girls Empowered in Math and Science (GEMS)!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b170aa3bc2a230033557db2",
-      "status": "missing",
-      "sourceFingerprint": "9c7ea4e667c09e7c176ca97a4f80d17330e2b95c08b39cf3583cee5034d984dc",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

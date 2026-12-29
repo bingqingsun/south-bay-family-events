@@ -1,24 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-28T17:07:33.838Z",
-  "generatedForDate": "2026-12-28",
+  "generatedAt": "2026-12-29T15:14:08.128Z",
+  "generatedForDate": "2026-12-29",
   "batch": 2,
   "totalBatches": 7,
   "entries": [
-    {
-      "id": "series-ab93dd07a2022f6a",
-      "dateValue": "2027-01-04T15:30",
-      "endDateValue": "2027-01-04T17:00",
-      "title": "Village Square Homework Club",
-      "description": "Join as at the Village Square Homework Club.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a63cbe80e562e28009c3a1f",
-      "status": "missing",
-      "sourceFingerprint": "8500149ec244c620e0e0b8ec921d8cfe30d23f4a5662665d76cd4999d8a2c572",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "series-3d37cec1ceafe857",
       "dateValue": "2027-01-04T16:00",
@@ -59,6 +46,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "series-f350121da71fb3af",
+      "dateValue": "2027-01-04T16:30",
+      "endDateValue": "2027-01-04T17:30",
+      "title": "Knitting, Crocheting, Tatting, and Bobbin Lace Club",
+      "description": "Do you want to learn how, see what others are working on, refine your skills, or talk about all kinds of hand needle crafts?",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a655635f494c55649eb2df2",
+      "status": "missing",
+      "sourceFingerprint": "4d234fe5aa5ce2898007fc262cf7e87da377854f4ab7c1772f8627f0fcad3942",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "series-41992ce9eb0c2584",
       "dateValue": "2027-01-04T17:00",
       "endDateValue": "2027-01-04T18:00",
@@ -68,6 +68,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad9263ede300e00451bf3f5",
       "status": "missing",
       "sourceFingerprint": "d58c1ca6ac8b3c93019cdad0f0034de1c810d1d34d5b3dfb7b3ec8fb30ce5089",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-05c79973aabf1654",
+      "dateValue": "2027-01-04T18:30",
+      "endDateValue": "2027-01-04T19:00",
+      "title": "Pajama Storytime / Hora de cuentos en pijama",
+      "description": "Learning while having fun.Every Monday at 6:30pm, in the Burrow\\n--\\nAcompañenos en nuestra Hora de Cuentos en Pijama en la biblioteca de Gilroy, donde leemos cuentos, cantamos canciones, y jugamos con la bibliotecario Cameron.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2c68f0a2cc91003a58a6a3",
+      "status": "missing",
+      "sourceFingerprint": "f49408d3bdc3465d848aa9a7c9063c0ecb4a642808d9f961f4dd657aa2f0007d",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -345,15 +358,15 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b2af002a1a84876c0dd4bec",
-      "dateValue": "2027-01-06T11:00",
-      "endDateValue": "2027-01-06T12:00",
-      "title": "Infant & Toddler Storytime",
-      "description": "Infant and Toddler Storytime invites children and their caregivers to wiggle, rhyme, and sing with diverse books, songs, and fingerplays that encourage language, play, and exploration.\\nThis program is geared for children 0 to 3 years of age and their parents/caregivers, but all children are welcome!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2af002a1a84876c0dd4bec",
+      "id": "stanford-c8c68d6353d29729",
+      "dateValue": "2027-01-06T10:30:00-08:00",
+      "endDateValue": "2027-01-06T12:00:00",
+      "title": "International Spouse Coffee ☕️",
+      "description": "The Coffee events are ideal opportunities to make new friends & learn more about Bechtel’s programs, classes & workshops, the Stanford campus, and helpful resources in the nearby communities.",
+      "source": "Stanford Events",
+      "sourceUrl": "https://events.stanford.edu/event/international-spouse-coffee-6560",
       "status": "missing",
-      "sourceFingerprint": "e339adfffaed3ddb10924c6d36ee019b5a51d5c486c618d000cbf479798af414",
+      "sourceFingerprint": "888eba42c7f8f32f3da9c43a0ed99bbb5f8cecdb4e0eea7cbc4b9462c53cb74b",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -510,19 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6aab3cbaca248a002916677e",
       "status": "missing",
       "sourceFingerprint": "1a5c45c91cc602f944af8e3aa64fafec2746cceb386ec2a1f8f59590276c50fe",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a6265aae9de6536001dc490",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T17:30",
-      "title": "Teens Reach Meeting & Activity",
-      "description": "Get involved, earn volunteer hours, and be a leader in the library.\\nTo join Teens Reach you must be 13-18 years of age, have a strong interest in the library, enjoy working with people of all ages and cultures, be reliable and communicative,nbsp;and be willing to learn new skills.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a6265aae9de6536001dc490",
-      "status": "missing",
-      "sourceFingerprint": "7e36e4e8a58b6a01791ec421cba6d96ce86e5d1e6f6143fdf330c06110751060",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

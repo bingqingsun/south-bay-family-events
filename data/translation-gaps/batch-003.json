@@ -1,11 +1,24 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-28T17:07:33.838Z",
-  "generatedForDate": "2026-12-28",
+  "generatedAt": "2026-12-29T15:14:08.128Z",
+  "generatedForDate": "2026-12-29",
   "batch": 3,
   "totalBatches": 7,
   "entries": [
+    {
+      "id": "rss-6a6265aae9de6536001dc490",
+      "dateValue": "2027-01-06T16:00",
+      "endDateValue": "2027-01-06T17:30",
+      "title": "Teens Reach Meeting & Activity",
+      "description": "Get involved, earn volunteer hours, and be a leader in the library.\\nTo join Teens Reach you must be 13-18 years of age, have a strong interest in the library, enjoy working with people of all ages and cultures, be reliable and communicative,nbsp;and be willing to learn new skills.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a6265aae9de6536001dc490",
+      "status": "missing",
+      "sourceFingerprint": "7e36e4e8a58b6a01791ec421cba6d96ce86e5d1e6f6143fdf330c06110751060",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6ad94513f4d1423e2ce4101f",
       "dateValue": "2027-01-06T16:00",
@@ -510,19 +523,6 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6afdfe2c22b92c0041aac08b",
       "status": "missing",
       "sourceFingerprint": "6a2b5233fa5c3e2759e4d45136f8cdc05044b10e58217e77e05112ba0ef1fef6",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6af3bd5515292a005cfb974c",
-      "dateValue": "2027-01-08T16:00",
-      "endDateValue": "2027-01-08T17:00",
-      "title": "Decorate Tote Bags with Teens Reach",
-      "description": "Come join us to decorate tote bags with our Teens Reach officers!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6af3bd5515292a005cfb974c",
-      "status": "missing",
-      "sourceFingerprint": "d08ac43068b645ee590fdbe95ab9840e255fd1cf8604734386a760383dab352e",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }
