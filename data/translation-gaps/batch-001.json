@@ -1,10 +1,10 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-29T15:14:08.128Z",
-  "generatedForDate": "2026-12-29",
+  "generatedAt": "2026-12-30T14:32:12.010Z",
+  "generatedForDate": "2026-12-30",
   "batch": 1,
-  "totalBatches": 7,
+  "totalBatches": 8,
   "entries": [
     {
       "id": "rss-6b29851415b7b8713db62e59",
@@ -34,53 +34,14 @@
     },
     {
       "id": "filoli-3e117064cd0decd6",
-      "dateValue": "2026-12-29",
-      "endDateValue": "2026-12-29T23:59:59",
+      "dateValue": "2026-12-30",
+      "endDateValue": "2026-12-30T23:59:59",
       "title": "Discovering Filoli Tour",
       "description": "Take a 90-minute guided tour of Filoli's House and Garden.",
       "source": "Filoli Historic House & Garden",
       "sourceUrl": "https://filoli.org/whats-on/events/discovering-filoli-tour/",
       "status": "missing",
       "sourceFingerprint": "a69d881651085880c848e5b60b6db9243524d476488c4ea8a4f0ddb5f2cb6466",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-b7189517f26ea8a4",
-      "dateValue": "2026-12-29T13:15",
-      "endDateValue": "2026-12-29T16:35:00",
-      "title": "HEXED",
-      "description": "PG-rated movie screening at CineLux Morgan Hill.",
-      "source": "Official cinema listings",
-      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-tennant-station/tickets/278738000383",
-      "status": "missing",
-      "sourceFingerprint": "7639ff045dcdfef287036a8f5204ac18763cac2f69e10122a1c837a6efeda8d3",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a83713669166f088b92df81",
-      "dateValue": "2026-12-29T15:15",
-      "endDateValue": "2026-12-29T16:15",
-      "title": "Origami for Kids",
-      "description": "Folding for FunOrigami Zoo",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a83713669166f088b92df81",
-      "status": "missing",
-      "sourceFingerprint": "55dda1234851e34720b930abac8b92774f017b0c23fc2243df2dbae312cfda81",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6a36f828c7d3cd580061b59b",
-      "dateValue": "2026-12-29T16:30",
-      "endDateValue": "2026-12-29T17:30",
-      "title": "LEGO® Club",
-      "description": "Explore your creativity and utilize your engineering skills to build towers, spaceships, forts, and more withnbsp;LEGO® bricks.nbsp;\\nThis event is recommended for children 5 and older.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a36f828c7d3cd580061b59b",
-      "status": "missing",
-      "sourceFingerprint": "060604807b3152f46db1d3013868a6fce1b5592db5934e6ac0a6fa879e1d7216",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -124,7 +85,20 @@
       "priorDescriptionZh": "孩子在互动游戏中学习分享、轮流和合作，照护者也可以与其他家庭建立联系。"
     },
     {
-      "id": "series-ffb37d06455a2790",
+      "id": "series-b7189517f26ea8a4",
+      "dateValue": "2026-12-30T13:15",
+      "endDateValue": "2026-12-30T16:35:00",
+      "title": "HEXED",
+      "description": "PG-rated movie screening at CineLux Morgan Hill.",
+      "source": "Official cinema listings",
+      "sourceUrl": "https://www.cineluxtheatres.com/cinelux-tennant-station/tickets/278788000383",
+      "status": "missing",
+      "sourceFingerprint": "7639ff045dcdfef287036a8f5204ac18763cac2f69e10122a1c837a6efeda8d3",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-d4bdfe5765391148",
       "dateValue": "2026-12-30T14:00",
       "endDateValue": "2026-12-30T15:45",
       "title": "Family Movie & Snacks",
@@ -133,19 +107,6 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b2d8608a2cc91003a58d141",
       "status": "missing",
       "sourceFingerprint": "309059625d35aee0a3a2d9cdc0a920881ba073c731f21dd924d945e0cc5470fc",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-8653189855c4681b",
-      "dateValue": "2026-12-30T17:00",
-      "endDateValue": "2026-12-30T18:00",
-      "title": "Knitting, Crocheting, Tatting, and Bobbin Lace Club",
-      "description": "Do you want to learn how, see what others are working on, refine your skills, or talk about all kinds of hand needle crafts?",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a9863ec69166f088b96d0b4",
-      "status": "missing",
-      "sourceFingerprint": "4d234fe5aa5ce2898007fc262cf7e87da377854f4ab7c1772f8627f0fcad3942",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -163,15 +124,28 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "series-9106ac83c2e40b2e",
-      "dateValue": "2027-01-02T10:30",
-      "endDateValue": "2027-01-02T11:00",
-      "title": "Sing, Play, Learn:  MaryLee Sunseri/ Canta, Juega y Aprende: MaryLee Sunseri",
-      "description": "Get ready to Sing, Dance and Learn with us on the first Saturday of the month.nbsp; Children's performer MaryLee Sunseri brings her captivating shows to the Gilroy Library to help our youngest patrons get ready for kindergarten.nbsp; This program consists of fun songs and rhymes and an amazing array of puppets to engage your entire family.nbsp;nbsp;nbsp;Prepárate para cantar, bailar y aprender con nosotros el primer sábado de cada mes.",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b32fce3ee7fa0750ba393c8",
+      "id": "south-first-fridays-c2327fb405c36bfe",
+      "dateValue": "2027-01-01",
+      "endDateValue": "2027-01-01T23:59:59",
+      "title": "South FIRST FRIDAYS ArtWalk SJ",
+      "description": "Enjoy a fun and safe New Year and we look forward to seeing you on First Friday February 5th!",
+      "source": "South FIRST FRIDAYS / ArtWalkSJ",
+      "sourceUrl": "https://www.southfirstfridays.com/2026/12/january-1-2027-happy-new-year-no-artwalk-in-january/",
       "status": "missing",
-      "sourceFingerprint": "7a8fa87e7646e86b63fd4ef8a058dc5ee3f2657d249106d59d93c763ef01ed3e",
+      "sourceFingerprint": "3e4666456d1e2d317357126aa05ce007c50ca2d4b3a8bef2d7f9fc84288bde31",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b34119889c5d52f8363fc15",
+      "dateValue": "2027-01-02T10:30",
+      "endDateValue": "2027-01-02T12:00",
+      "title": "Sanatan Kriya – Yoga, Meditation & Inner Balance",
+      "description": "Presented by Dhyan Foundation.\\nThe session includes yogic practices, breathing techniques (pranayama), and meditation to enhance self-awareness and experience inner balance.\\nNo prior experience is required. \\nLight refreshments will be served following the session.\\nFree and open to all.\\n“Yoga is not bound by age, diet, gender, lifestyle, or religion.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b34119889c5d52f8363fc15",
+      "status": "missing",
+      "sourceFingerprint": "3211136e503fe241c3cfcdf8d8ec90e093f27008966bf92091904f4749444800",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -215,6 +189,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b3411c94f94b82ff055b5b3",
+      "dateValue": "2027-01-02T14:00",
+      "endDateValue": "2027-01-02T15:00",
+      "title": "Sensory Play",
+      "description": "Every 1st Saturday of the month we have a sensory play activity.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b3411c94f94b82ff055b5b3",
+      "status": "missing",
+      "sourceFingerprint": "93226fb512035bf68620c36b601839c83bb38cb4c4aff2569e9869445bf9ae2e",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6b2aeffdf19038750ceef0a4",
       "dateValue": "2027-01-02T14:00",
       "endDateValue": "2027-01-02T16:00",
@@ -224,6 +211,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2aeffdf19038750ceef0a4",
       "status": "missing",
       "sourceFingerprint": "7d2d091800e377095aee66b991972c4286039e73616be923547d2cfb1a12f478",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b340d4e4f94b82ff055ad93",
+      "dateValue": "2027-01-02T15:00",
+      "endDateValue": "2027-01-02T16:30",
+      "title": "Everyone Can Create: Let's Animate! Using FlipaClip",
+      "description": "We will be learning how to make 2D animations using the FlipaClip app to bring our illustrations to life.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b340d4e4f94b82ff055ad93",
+      "status": "missing",
+      "sourceFingerprint": "d17812c05d930b76129d25c38a261c919ef2459dc953fc639ee23218af3beba5",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -319,6 +319,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b3411a83c44772f5f59c41e",
+      "dateValue": "2027-01-03T12:00",
+      "endDateValue": "2027-01-03T16:00",
+      "title": "Sunday Game Day",
+      "description": "We welcome children, teens, adults, andnbsp;families to play a variety of board games and card games at the Edenvale Branch Library, every first Sunday of the month.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b3411a83c44772f5f59c41e",
+      "status": "missing",
+      "sourceFingerprint": "7630276a77e1bd17d072dff638e185f7f6cd231aa14adbe7a2ed3920eaf67f0b",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "series-88962924d0ec1565",
       "dateValue": "2027-01-03T12:30",
       "endDateValue": "2027-01-03T13:30",
@@ -384,6 +397,32 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "series-2b62fac5a71b78a8",
+      "dateValue": "2027-01-03T14:00",
+      "endDateValue": "2027-01-03T16:00",
+      "title": "Board Game Zone",
+      "description": "Join us every Sunday between 2:00 - 4:00 PMnbsp;at the Seven Trees Library to play fun board games!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b3412213c44772f5f59c4db",
+      "status": "missing",
+      "sourceFingerprint": "b56630578b425318696553d21e11e88b6213e18f46951adda8e7b11f8103c798",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b2da1a0bc2a230033599789",
+      "dateValue": "2027-01-03T14:00",
+      "endDateValue": "2027-01-03T16:30",
+      "title": "Movie & Snacks: Spider-Man: Brand New Day",
+      "description": "Join us to watch the movienbsp;Spider-Man: Brand New Day and enjoy snacks while supplies last.nbsp;\\n",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b2da1a0bc2a230033599789",
+      "status": "missing",
+      "sourceFingerprint": "453c19ebb9d6b03ce73093a3974f8042a851fc2e125420753620dd2b67b81cdc",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "series-e02524c0b2a269b2",
       "dateValue": "2027-01-03T14:00",
       "endDateValue": "2027-01-03T15:00",
@@ -425,7 +464,7 @@
     {
       "id": "rss-6ab2a51386d845003117f27b",
       "dateValue": "2027-01-03T15:00",
-      "endDateValue": "2027-01-03T16:00",
+      "endDateValue": "2027-01-03T15:45",
       "title": "STEM Sundays",
       "description": "Join special Science, Technology, Engineering, and Math (STEM) themed programs!",
       "source": "San José Public Library",
@@ -484,45 +523,6 @@
       "sourceUrl": "https://curiodyssey.org/event/winter-bird-count-hike/2027-01-04/",
       "status": "missing",
       "sourceFingerprint": "423541a0e97e6b02b5e6d43053879dfdff8179b9b4e002b6debc52726242e4f9",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-6cab07209682ac9a",
-      "dateValue": "2027-01-04T15:00",
-      "endDateValue": "2027-01-04T16:00",
-      "title": "Reading to Children with Aysha",
-      "description": "Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad91b2b29c3d60033318857",
-      "status": "missing",
-      "sourceFingerprint": "5334b1a8325caa866b490ce694e3305ea17593c8aec0ed7c176303e095e7c16d",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b172a6cbc2a230033558615",
-      "dateValue": "2027-01-04T15:00",
-      "endDateValue": "2027-01-04T16:00",
-      "title": "Rose STEM Arts & Crafts: New Year's Make & Play",
-      "description": "Ring in the Newnbsp;Year by building celebratory toys and accessories out of everyday objects!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b172a6cbc2a230033558615",
-      "status": "missing",
-      "sourceFingerprint": "8406b558184fe332efaa624101f1b83408939eb1b51550c0411bb549c0b7d01b",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-ab93dd07a2022f6a",
-      "dateValue": "2027-01-04T15:30",
-      "endDateValue": "2027-01-04T17:00",
-      "title": "Village Square Homework Club",
-      "description": "Join as at the Village Square Homework Club.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a63cbe80e562e28009c3a1f",
-      "status": "missing",
-      "sourceFingerprint": "8500149ec244c620e0e0b8ec921d8cfe30d23f4a5662665d76cd4999d8a2c572",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "generatedAt": "2026-12-30T14:32:12.010Z",
+  "generatedForDate": "2026-12-30",
+  "batch": 8,
+  "totalBatches": 8,
+  "entries": [
+    {
+      "id": "mlb-866853",
+      "dateValue": "2027-04-27T11:00",
+      "endDateValue": "2027-04-27T15:00:00",
+      "title": "San Jose Giants vs Visalia Rawhide",
+      "description": "Official San Jose Giants home game against Visalia Rawhide at Excite Ballpark.",
+      "source": "San Jose Giants",
+      "sourceUrl": "https://www.milb.com/san-jose/schedule",
+      "status": "missing",
+      "sourceFingerprint": "426de281473e6c92f3389d74b780a37889bbc34e48b22ea028739dfce9b43fce",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "mlb-866838",
+      "dateValue": "2027-04-28T18:00",
+      "endDateValue": "2027-04-28T22:00:00",
+      "title": "San Jose Giants vs Visalia Rawhide",
+      "description": "Official San Jose Giants home game against Visalia Rawhide at Excite Ballpark.",
+      "source": "San Jose Giants",
+      "sourceUrl": "https://www.milb.com/san-jose/schedule",
+      "status": "missing",
+      "sourceFingerprint": "426de281473e6c92f3389d74b780a37889bbc34e48b22ea028739dfce9b43fce",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "mlb-866835",
+      "dateValue": "2027-04-29T18:00",
+      "endDateValue": "2027-04-29T22:00:00",
+      "title": "San Jose Giants vs Visalia Rawhide",
+      "description": "Official San Jose Giants home game against Visalia Rawhide at Excite Ballpark.",
+      "source": "San Jose Giants",
+      "sourceUrl": "https://www.milb.com/san-jose/schedule",
+      "status": "missing",
+      "sourceFingerprint": "426de281473e6c92f3389d74b780a37889bbc34e48b22ea028739dfce9b43fce",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    }
+  ]
+}
