@@ -1,7 +1,7 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-31T16:35:33.200Z",
+  "generatedAt": "2026-12-31T17:44:45.819Z",
   "generatedForDate": "2026-12-31",
   "batch": 3,
   "totalBatches": 8,
@@ -451,13 +451,13 @@
     {
       "id": "rss-6abbde51de300e004516efd7",
       "dateValue": "2027-01-07T17:00",
-      "endDateValue": "2027-01-07T18:00:00",
+      "endDateValue": "2027-01-07T18:00",
       "title": "3D Printer Escape Room: Sci-Fi",
-      "description": "Each month features a new theme and challenge, so come back and see if you can escape them all.",
+      "description": "You'll need teamwork, creativity, and a sharp eye to complete the challenge before time runs out.nbsp;This month’s theme isnbsp;Sci-Fi.\\nEach month features a new theme and challenge, so come back and see if you can escape them all.\\nFor middle and high school students.",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6abbde51de300e004516efd7",
       "status": "missing",
-      "sourceFingerprint": "d85c33bfb3c90c481b34198e7cfcaf9e81b9cddb4dc59f30c4062a7fdb283a7f",
+      "sourceFingerprint": "94a22e97cd79f5b25a0591df6a9c5e6f6c1e1c50aa144418971d1677f693fe11",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
