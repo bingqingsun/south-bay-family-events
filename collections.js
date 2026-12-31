@@ -359,6 +359,7 @@
       }
       sessionLink.textContent = dateLabel(item.dateValue) || item.date || 'View session';
       row.append(sessionLink);
+      window.SBFFEventCard.configureSessionTicket(node, row, sessionLink, { event, session: item, locale: language, analytics });
       sessionList.append(row);
     });
     sessionToggle.addEventListener('click', () => {
@@ -375,7 +376,7 @@
     else link.removeAttribute('href');
     link.firstChild.textContent = ui.viewDetails;
     link.addEventListener('click', () => {
-      if (!resolvedLink) return;
+      if (!resolvedLink || link.rel.includes('sponsored')) return;
       track('view_event_details', {
         ...analytics,
         ...collectionContextParameters(event),
@@ -383,6 +384,7 @@
       });
     });
 
+    window.SBFFEventCard.configureTicketLink(node, { event, session, locale: language, analytics });
     const heart = node.querySelector('.heart');
     heart.dataset.id = event.id;
     heart.addEventListener('click', () => {

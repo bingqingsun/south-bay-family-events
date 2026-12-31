@@ -162,7 +162,8 @@
     const source = node.querySelector('.source-link');
     source.textContent = isZh ? '查看活动详情 →' : 'View activity details →';
     source.href = eventUrl(event, pick);
-    source.addEventListener('click', () => track('view_event_details', analytics));
+    source.addEventListener('click', () => { if (!source.rel.includes('sponsored')) track('view_event_details', analytics); });
+    window.SBFFEventCard.configureTicketLink(node, { event, session, locale, analytics });
 
     const heart = node.querySelector('.heart');
     const ids = savedIds();
