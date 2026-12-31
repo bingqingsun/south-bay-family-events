@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Official organizer discovery review on December 31, 2026",
+  "entries": [
+    {
+      "id": "editorial-365-night-market-lunar-new-year-2027",
+      "title": "365 夜市农历新年庆典",
+      "description": "到 Grand Century Mall 逛手作摊位、品尝街头小吃，欣赏音乐和文化表演，一起庆祝农历新年。",
+      "sourceFingerprint": "06593b6fdc346f6e6ecd6e164da9c2d4fa0d40d6b2792b0bc32509cbcd458441",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-31T16:25:30Z"
+    },
+    {
+      "id": "editorial-milpitas-lunar-new-year-lantern-festival-2027",
+      "title": "Milpitas 农历新年灯会",
+      "description": "和彩灯合影、看舞狮、写下新年心愿，一家人到 Milpitas 过新年。",
+      "sourceFingerprint": "c158c47db33b82eae26fcb9be8ecbba521c1352cf5567208859d9d00c7285bb5",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-31T16:25:30Z"
+    },
+    {
+      "id": "editorial-sjma-community-day-lunar-new-year-2027",
+      "title": "圣何塞艺术博物馆农历新年社区日",
+      "description": "全家一起动手做艺术、看文化技艺展示和现场演出，认识不同地方的农历新年传统。",
+      "sourceFingerprint": "414fbbb3d4d9bfd28b48362255a4d19f33a11e029aa488b14b4fa0bcfee32b19",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-31T16:25:30Z"
+    },
+    {
+      "id": "editorial-zgzg-chinese-new-year-gala-2027",
+      "title": "载歌在谷丁未羊年春晚",
+      "description": "看舞蹈、声乐、器乐、喜剧和武术等节目，一起迎接农历新年。",
+      "sourceFingerprint": "aa5c7d58fda0e7252a72f9a513b1f67f38831dca05f7a376f7cb94ff85343122",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-31T16:25:30Z"
+    },
+    {
+      "id": "editorial-cpaa-love-beyond-boundaries-2027",
+      "title": "《心无界·爱相随》飞扬硅谷春晚",
+      "description": "欣赏飞扬艺术团和其他文化团体带来的舞台表演，一起庆祝农历新年。",
+      "sourceFingerprint": "e3a3bb5e3c9c1af605c3ac578120bbd82a8124ae165fff3325073f069f01aac2",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-31T16:25:30Z"
+    },
+    {
+      "id": "editorial-raac-family-maker-faire-2027",
+      "title": "RAAC Academy 亲子创客嘉年华",
+      "description": "到 Coyote Grange Hall 一起体验动手科学、科技和艺术项目。主办方将在临近活动时公布最终项目清单。",
+      "sourceFingerprint": "4ff1d9861c4b9f91df25c969d7b0fd23618da171c0dc8fc5bd086a8ae1f34c25",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-31T16:25:30Z"
+    },
+    {
+      "id": "editorial-hidden-villa-lamb-yoga-2027-winter",
+      "title": "Hidden Villa 小羊瑜伽",
+      "description": "在牧场做轻柔的户外瑜伽，课后和小羊相处，欢迎没有瑜伽经验的参加者。",
+      "sourceFingerprint": "19c1278d811cc565839d665d52c3685790b2a35fca75014fd8fb2d3393c0c05d",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-31T16:25:30Z"
+    },
+    {
+      "id": "editorial-hidden-villa-weekend-farm-tour-2027-winter",
+      "title": "Hidden Villa 周末农场导览",
+      "description": "跟着向导逛农场，近距离看看动物，了解工作人员每天怎样照顾它们。",
+      "sourceFingerprint": "687e0328222c880bce9b3221b1b394a4493acd549d4d43c5260e085116e9429a",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-31T16:25:30Z"
+    },
+    {
+      "id": "editorial-cupertino-symphonic-band-childrens-concert-2027-03-07",
+      "title": "Cupertino 交响管乐团儿童音乐会",
+      "description": "和家人一起听 Cupertino 交响管乐团演奏电影配乐、动画经典和流行曲目。",
+      "sourceFingerprint": "72f04907d623bda3beeff5e0d00bc1eb9d1c21b29fdfeeea4d3643068817981a",
+      "status": "approved",
+      "override": true,
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2026-12-31T16:25:30Z"
+    }
+  ]
+}

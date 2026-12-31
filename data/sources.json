@@ -180,6 +180,8 @@
   {
     "name": "Happy Hollow Park & Zoo",
     "domain": "happyhollow.org",
+    "linkHosts": ["anc.apm.activecommunities.com"],
+    "landingUrl": "https://happyhollow.org/learn/hh-experience-programs/",
     "method": "happyhollow",
     "feedUrl": "https://happyhollow.org/events/",
     "address": "748 Story Road, San Jose",
@@ -766,6 +768,8 @@
   {
     "name": "365 Night Market",
     "domain": "365nightmarket.com",
+    "linkHosts": ["www.eventbrite.com"],
+    "landingUrl": "https://www.365nightmarket.com/events",
     "method": "wix-events",
     "feedUrl": "https://www.365nightmarket.com/",
     "city": "San Jose",
@@ -783,6 +787,8 @@
   {
     "name": "Chinese Performing Arts of America",
     "domain": "cpaasv.org",
+    "linkHosts": ["www.sanjose.org"],
+    "landingUrl": "https://www.cpaasv.org/events",
     "method": "squarespace-events",
     "feedUrl": "https://www.cpaasv.org/events",
     "address": "6148 Bollinger Rd, San Jose",

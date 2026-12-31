@@ -11,6 +11,18 @@ const source = {
 assert.equal(normalizeOfficialUrl('http://events.platform.org/a?utm_source=x#top'), 'https://events.platform.org/a');
 assert.equal(staticLinkResult({ url: 'https://gateway.platform.org/rss/events' }, source).linkStatus, 'invalid');
 
+const zooSource = {
+  domain: 'happyhollow.org',
+  linkHosts: ['anc.apm.activecommunities.com'],
+  landingUrl: 'https://happyhollow.org/learn/hh-experience-programs/'
+};
+const zooBooking = 'https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144055';
+assert.equal(staticLinkResult({ url: zooBooking }, zooSource).linkStatus, 'unknown');
+assert.equal(staticLinkResult({ url: zooBooking }, { domain: 'happyhollow.org' }).linkStatus, 'invalid');
+assert.equal(staticLinkResult({
+  url: 'https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search'
+}, zooSource).linkStatus, 'invalid');
+
 const cityWithOrganizerCompanion = {
   id: 'palo-alto',
   name: 'City of Palo Alto',
