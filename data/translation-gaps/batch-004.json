@@ -1,11 +1,24 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-30T14:32:12.010Z",
-  "generatedForDate": "2026-12-30",
+  "generatedAt": "2026-12-31T14:44:42.182Z",
+  "generatedForDate": "2026-12-31",
   "batch": 4,
   "totalBatches": 8,
   "entries": [
+    {
+      "id": "rss-6b17578612cb5700450cf98e",
+      "dateValue": "2027-01-08T15:00",
+      "endDateValue": "2027-01-08T17:00",
+      "title": "Friday Crafternoons at Joyce Ellington Branch Library",
+      "description": "Come join us every Friday for a new craft activity!",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b17578612cb5700450cf98e",
+      "status": "missing",
+      "sourceFingerprint": "b91bc65f91bba9d4196e2ce2de215a14361b3af0b4b65e732e46a077b391ed91",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6b202972821b6e002c12621e",
       "dateValue": "2027-01-08T15:00",
@@ -423,6 +436,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b3587345730ef40f29ad144",
+      "dateValue": "2027-01-09T11:00",
+      "endDateValue": "2027-01-09T14:00",
+      "title": "Friends of Hillview Book Sale",
+      "description": "Browse our collection of gently used books and find your next favorite read.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b3587345730ef40f29ad144",
+      "status": "missing",
+      "sourceFingerprint": "4182f0bb96e2702744ea9cefc792993da468aa3c9b4dab96c3e7d769221d4506",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6934d94204caba2f00d3a3de",
       "dateValue": "2027-01-09T11:00",
       "endDateValue": "2027-01-09T12:30",
@@ -488,41 +514,15 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b242c2da2cc91003a57232a",
-      "dateValue": "2027-01-09T12:30",
+      "id": "rss-6b060d492e92520090b3a2f8",
+      "dateValue": "2027-01-09T12:00",
       "endDateValue": "2027-01-09T13:30",
-      "title": "Taller de Robótica en Español // Spanish Robotics Workshop: Presented by SJBees",
-      "description": "\\nThrough a hands-on challenge, students will work in pairs to navigate a simulated delivery robot through a neighborhood, develop command sequences, overcome unexpected obstacles, and explore how robots use sensors to interact with the world around them.",
+      "title": "Silicon Valley Reads: Community Yoga & Meditation",
+      "description": "Learn basic Yoga routines, develop flexibility, relaxation and better health.\\nNo registration needed.nbsp;Walk-ins are welcome.",
       "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b242c2da2cc91003a57232a",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b060d492e92520090b3a2f8",
       "status": "missing",
-      "sourceFingerprint": "d8d3638e375f0908c943136db4eb5a509e26e3b03a08a4052a5d743963b7b2b3",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b2c31fb6086128914ccf12e",
-      "dateValue": "2027-01-09T13:00",
-      "endDateValue": "2027-01-09T14:00",
-      "title": "Once Upon a Craft",
-      "description": "Children will build their imagination and explore their creativity.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2c31fb6086128914ccf12e",
-      "status": "missing",
-      "sourceFingerprint": "58d2f72d1cc97306f84ee85d6fe933ad66526caff1f13809b5e4a12b69294d9b",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b0f03382c76170041d0279a",
-      "dateValue": "2027-01-09T13:00",
-      "endDateValue": "2027-01-09T14:00",
-      "title": "Reading to Children with Ms. Bria",
-      "description": "Join us in our monthly reading to children program with the the special voice talents of Ms. Bria.\\nParticipating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f03382c76170041d0279a",
-      "status": "missing",
-      "sourceFingerprint": "79d415fe493394a2a8c8b4b3547dc185d8fa0c75f25d6d01f3ca16a3d268c0aa",
+      "sourceFingerprint": "c10e79678139777be13ad311df046c26cc66389d41b59eb0a8d9e521e1a31a63",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

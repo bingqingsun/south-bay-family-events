@@ -1,11 +1,50 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-30T14:32:12.010Z",
-  "generatedForDate": "2026-12-30",
+  "generatedAt": "2026-12-31T14:44:42.182Z",
+  "generatedForDate": "2026-12-31",
   "batch": 5,
   "totalBatches": 8,
   "entries": [
+    {
+      "id": "rss-6b242c2da2cc91003a57232a",
+      "dateValue": "2027-01-09T12:30",
+      "endDateValue": "2027-01-09T13:30",
+      "title": "Taller de Robótica en Español // Spanish Robotics Workshop: Presented by SJBees",
+      "description": "\\nThrough a hands-on challenge, students will work in pairs to navigate a simulated delivery robot through a neighborhood, develop command sequences, overcome unexpected obstacles, and explore how robots use sensors to interact with the world around them.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b242c2da2cc91003a57232a",
+      "status": "missing",
+      "sourceFingerprint": "d8d3638e375f0908c943136db4eb5a509e26e3b03a08a4052a5d743963b7b2b3",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b2c31fb6086128914ccf12e",
+      "dateValue": "2027-01-09T13:00",
+      "endDateValue": "2027-01-09T14:00",
+      "title": "Once Upon a Craft",
+      "description": "Children will build their imagination and explore their creativity.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b2c31fb6086128914ccf12e",
+      "status": "missing",
+      "sourceFingerprint": "58d2f72d1cc97306f84ee85d6fe933ad66526caff1f13809b5e4a12b69294d9b",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b0f03382c76170041d0279a",
+      "dateValue": "2027-01-09T13:00",
+      "endDateValue": "2027-01-09T14:00",
+      "title": "Reading to Children with Ms. Bria",
+      "description": "Join us in our monthly reading to children program with the the special voice talents of Ms. Bria.\\nParticipating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b0f03382c76170041d0279a",
+      "status": "missing",
+      "sourceFingerprint": "79d415fe493394a2a8c8b4b3547dc185d8fa0c75f25d6d01f3ca16a3d268c0aa",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
     {
       "id": "rss-6b1f18f96c2ff6003a14d180",
       "dateValue": "2027-01-09T13:00",
@@ -23,12 +62,12 @@
       "id": "rss-6a2b3ca7c7d3cd58005fc03e",
       "dateValue": "2027-01-09T14:00",
       "endDateValue": "2027-01-09T15:00",
-      "title": "Saturday STEM",
+      "title": "Saturday STEM: Car on a Roll",
       "description": "\\nKids will explore a fun STEM activity focused on the theme of the day.",
       "source": "San José Public Library",
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a2b3ca7c7d3cd58005fc03e",
       "status": "missing",
-      "sourceFingerprint": "5016c0b84faf5271368862e9c75b252f32d6d0b3de08d2981814538c42204839",
+      "sourceFingerprint": "4eb7350ede31916199f111f53dfeec3624b92fe056e520f013e211c5ab81e8ef",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -133,6 +172,19 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/6b232a65bc2a23003357c498",
       "status": "missing",
       "sourceFingerprint": "f227141da195d1328e03590c0756ac60118c51ad1c6011f4bf83523f5f6a391d",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b358796c3c08a00336fe529",
+      "dateValue": "2027-01-09T16:00",
+      "endDateValue": "2027-01-09T17:00",
+      "title": "Chess Club: Beginner to Intermediate",
+      "description": "Each week will consist of a short presentation and dedicated time to practice through a game.nbsp;\\nWinter 2026 SessionsSaturday, January 9Saturday, January 16Saturday, January 23Saturday, January 30Saturday, February 13\\nFor ages 8-18.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b358796c3c08a00336fe529",
+      "status": "missing",
+      "sourceFingerprint": "dcfd040a7538e4f1f3cabd76ca01a62f70d9ffda7707db2b2a30263bec83f8df",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -473,58 +525,6 @@
       "sourceFingerprint": "4a8676537fe67d0da6827ac83f0be0e61945a364543557aa5bfc25d15d67ac1c",
       "priorTitleZh": "亲子欢乐夜：自制图书",
       "priorDescriptionZh": "有 5–14 岁学龄儿童的家庭可以创作艺术作品、制作手工或参加动手 STEM 活动。"
-    },
-    {
-      "id": "series-c7c46904648acb4e",
-      "dateValue": "2027-01-13T10:30",
-      "endDateValue": "2027-01-13T11:00",
-      "title": "Little Ones Storytime",
-      "description": "Join Librarian Heidi onnbsp;Wednesday mornings at 10:30AM for Little Ones Storytime at Children's Library.\\nStorytime includes a variety of early literacy activities such as stories, songs, rhymes, and movement activities.",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b296401b35a4e5c984a81f8",
-      "status": "missing",
-      "sourceFingerprint": "ba0cc657af8a839ff2c8e10a01403da17d297f17118b504551b0da10dd152108",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b202eb06c2ff6003a14fbaa",
-      "dateValue": "2027-01-13T10:30",
-      "endDateValue": "2027-01-13T11:30",
-      "title": "Pequeños en Movimiento: Explora, Juega y Crece | Little Ones in Motion: Explore, Play & Grow",
-      "description": "Join JMM Dance Co. for a bilingual movement workshop designed for young children and their families!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b202eb06c2ff6003a14fbaa",
-      "status": "missing",
-      "sourceFingerprint": "0752355ec1cffd2ea0b4d7a7766595afd84467f0e7de1c1c5c5a453b1c2165fa",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6ae0f7319dbc2b002c9165bc",
-      "dateValue": "2027-01-13T10:30",
-      "endDateValue": "2027-01-13T11:00",
-      "title": "Wee Love Art: Winter Sensory Bags",
-      "description": "Join us for artsy fun as we learn about different artists and art styles that have made a major impact on creative thinking in our world. \\nThis month we’ll create winter sensory bags using shapes and paint.\\nFree.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ae0f7319dbc2b002c9165bc",
-      "status": "missing",
-      "sourceFingerprint": "0d9024440e6fe0a3e8bed2f19903c24df380dd9976dd811c125604b0735e0139",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b242c79bc2a23003357eb07",
-      "dateValue": "2027-01-13T11:00",
-      "endDateValue": "2027-01-13T12:00",
-      "title": "Reading to Children: Babies and Toddlers",
-      "description": "Learn together and strengthen bonds through stories, songs, bounces, tickles, dances, rhymes, books, and play.\\nAfter the program, wenbsp;we invite you to stay and play.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b242c79bc2a23003357eb07",
-      "status": "missing",
-      "sourceFingerprint": "c48a93905cdcdd4cd730687d464a5a5999df4c5dff5ef55a5fb9aadb36817f10",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
     }
   ]
 }

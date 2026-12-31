@@ -1,63 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-30T14:32:12.010Z",
-  "generatedForDate": "2026-12-30",
+  "generatedAt": "2026-12-31T14:44:42.182Z",
+  "generatedForDate": "2026-12-31",
   "batch": 2,
   "totalBatches": 8,
   "entries": [
-    {
-      "id": "series-6cab07209682ac9a",
-      "dateValue": "2027-01-04T15:00",
-      "endDateValue": "2027-01-04T16:00",
-      "title": "Reading to Children with Aysha",
-      "description": "Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6ad91b2b29c3d60033318857",
-      "status": "missing",
-      "sourceFingerprint": "5334b1a8325caa866b490ce694e3305ea17593c8aec0ed7c176303e095e7c16d",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b172a6cbc2a230033558615",
-      "dateValue": "2027-01-04T15:00",
-      "endDateValue": "2027-01-04T16:00",
-      "title": "Rose STEM Arts & Crafts: New Year's Make & Play",
-      "description": "Ring in the Newnbsp;Year by building celebratory toys and accessories out of everyday objects!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b172a6cbc2a230033558615",
-      "status": "missing",
-      "sourceFingerprint": "8406b558184fe332efaa624101f1b83408939eb1b51550c0411bb549c0b7d01b",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-ab93dd07a2022f6a",
-      "dateValue": "2027-01-04T15:30",
-      "endDateValue": "2027-01-04T17:00",
-      "title": "Village Square Homework Club",
-      "description": "Join as at the Village Square Homework Club.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a63cbe80e562e28009c3a1f",
-      "status": "missing",
-      "sourceFingerprint": "8500149ec244c620e0e0b8ec921d8cfe30d23f4a5662665d76cd4999d8a2c572",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "series-3d37cec1ceafe857",
-      "dateValue": "2027-01-04T16:00",
-      "endDateValue": "2027-01-04T17:00",
-      "title": "Chess Club for Kids",
-      "description": "Come learn to play chess, or just play a game.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6adbeba8198b996a80a8c128",
-      "status": "missing",
-      "sourceFingerprint": "b356a955b785238ff94ced38d6c710952f337710ba6667ab97412b7381981a5e",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "series-b484f74e4ce32404",
       "dateValue": "2027-01-04T16:00",
@@ -241,6 +189,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b358744c3c08a00336fe506",
+      "dateValue": "2027-01-05T16:00",
+      "endDateValue": "2027-01-05T17:00",
+      "title": "Educational Park Art Club: Jackson Pollock",
+      "description": "Join us every Tuesday as we learn about an artist or art style, then make art of our own.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b358744c3c08a00336fe506",
+      "status": "missing",
+      "sourceFingerprint": "80251ecd2b276394b238b2528d36ddae6cb52197809cf6abf05c33777b826a27",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6b1b0d31bc2a2300335658c9",
       "dateValue": "2027-01-05T16:00",
       "endDateValue": "2027-01-05T17:00",
@@ -263,6 +224,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1f18f0c3c08a00336bcf96",
       "status": "missing",
       "sourceFingerprint": "b1c708627175f1fd5d6e8b00b6367730a0af2027faf8f5d493c43bc751550b88",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-93a3d3ceb7fc8aa9",
+      "dateValue": "2027-01-05T16:00",
+      "endDateValue": "2027-01-05T17:00",
+      "title": "Reading to Children / 中文朗读故事時間",
+      "description": "Reading to Children Our wonderful volunteer, Ning, will read stories in Mandarin or English to children and their families.Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b3587205730ef40f29ad12d",
+      "status": "missing",
+      "sourceFingerprint": "36e8f246a9c269864cee0225956e27d8ca17b9da59548f242bf0f706e4637e26",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -449,6 +423,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "series-62089ec340040394",
+      "dateValue": "2027-01-06T13:00",
+      "endDateValue": "2027-01-06T14:30",
+      "title": "Kids LEGO Club",
+      "description": "nbsp;Children will use their creativity and engineering skills to free build anything they can imagine. \\nLEGOS available for ages 2 up.\\nCreations will be displayed in\\nthe library until the next meeting.\\nNo registration required.",
+      "source": "Santa Clara County Library District",
+      "sourceUrl": "https://sccl.bibliocommons.com/events/6b281274c3c08a00336d70e4",
+      "status": "stale",
+      "sourceFingerprint": "0ab717b399ee1436fdc693da9a2612b09747bda6ed7c5607fffbc2045000c9fd",
+      "priorTitleZh": "儿童乐高俱乐部",
+      "priorDescriptionZh": "孩子们可以发挥创造力和工程思维，用乐高自由搭建任何想象中的作品。"
+    },
+    {
       "id": "rss-6af6414422b92c0041a96e50",
       "dateValue": "2027-01-06T15:00",
       "endDateValue": "2027-01-06T17:00",
@@ -488,7 +475,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b1caa6bb934482c609b1204",
+      "id": "series-4af76315bfc880da",
       "dateValue": "2027-01-06T16:00",
       "endDateValue": "2027-01-06T17:00",
       "title": "Crochet Club",
@@ -523,6 +510,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6b21e3096c2ff6003a155c93",
       "status": "missing",
       "sourceFingerprint": "7bfdac31efdda310e4ba50d9479f232e74da82f3e2b9e3bdd283a1236b347a6b",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "series-27f8e998922f5659",
+      "dateValue": "2027-01-06T16:00",
+      "endDateValue": "2027-01-06T17:00",
+      "title": "Reading Buddy in English & Spanish",
+      "description": "Children in kindergartennbsp;through 3rd grade are invited to read aloud in English ornbsp;Spanish to trained teen volunteers who will offer encouragement and help with pronunciation when needed.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b05d6132c95110045344f3d",
+      "status": "missing",
+      "sourceFingerprint": "d22439da6292c52df489ac29de9e1cf7881e7364da7b00fddaec49e2a14b6c03",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }

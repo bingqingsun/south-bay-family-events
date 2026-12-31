@@ -1,24 +1,11 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2026-12-30T14:32:12.010Z",
-  "generatedForDate": "2026-12-30",
+  "generatedAt": "2026-12-31T14:44:42.182Z",
+  "generatedForDate": "2026-12-31",
   "batch": 3,
   "totalBatches": 8,
   "entries": [
-    {
-      "id": "rss-6b05d6132c95110045344f3d",
-      "dateValue": "2027-01-06T16:00",
-      "endDateValue": "2027-01-06T17:00",
-      "title": "Reading Buddy in English & Spanish",
-      "description": "Children in kindergartennbsp;through 3rd grade are invited to read aloud in English ornbsp;Spanish to trained teen volunteers who will offer encouragement and help with pronunciation when needed.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b05d6132c95110045344f3d",
-      "status": "missing",
-      "sourceFingerprint": "d22439da6292c52df489ac29de9e1cf7881e7364da7b00fddaec49e2a14b6c03",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
     {
       "id": "rss-6adbea97a6e1da73bc898620",
       "dateValue": "2027-01-06T16:00",
@@ -33,7 +20,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6b2af0127825e56fabbf25be",
+      "id": "series-cab243a731fc7b4d",
       "dateValue": "2027-01-06T16:00",
       "endDateValue": "2027-01-06T17:00",
       "title": "STEAM Club",
@@ -85,7 +72,7 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a50273c0d65ac36003ea7a4",
+      "id": "series-2f8e3b29ecdc1a33",
       "dateValue": "2027-01-06T16:30",
       "endDateValue": "2027-01-06T17:30",
       "title": "*Virtual* Math Olympiad Club",
@@ -120,6 +107,19 @@
       "sourceUrl": "https://sjpl.bibliocommons.com/events/6a9863ec69166f088b96d0b5",
       "status": "missing",
       "sourceFingerprint": "4d234fe5aa5ce2898007fc262cf7e87da377854f4ab7c1772f8627f0fcad3942",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "rss-6b35a6ab5730ef40f29add3e",
+      "dateValue": "2027-01-06T17:00",
+      "endDateValue": "2027-01-06T18:00",
+      "title": "Reading to Children",
+      "description": "They are also welcome to practice reading to our volunteer.nbsp;Pre-registration is not required, and children may drop in to hear a story any time during the program.nbsp;\\nThis program is best suited for preschoolers and children in grades K to3 and will be held in the Children's area.\\nFree.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b35a6ab5730ef40f29add3e",
+      "status": "missing",
+      "sourceFingerprint": "997f74395c00dc6a7a5b7d1811cd652b8c2851e11aeab508c70cb599ef0f4b36",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     },
@@ -384,6 +384,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "rss-6b1710dabc2a230033557fd1",
+      "dateValue": "2027-01-07T16:00",
+      "endDateValue": "2027-01-07T17:00",
+      "title": "STEM Club: Shape Nets",
+      "description": "This week we'll be exploring geometry and making shape nets.\\nFree.",
+      "source": "San José Public Library",
+      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b1710dabc2a230033557fd1",
+      "status": "missing",
+      "sourceFingerprint": "7301517799900c48dbc82b4883a29962c99309ec156a87a2e2dcd97022b1b777",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6a45a7527e16a03d00e98ad9",
       "dateValue": "2027-01-07T16:30",
       "endDateValue": "2027-01-07T17:30",
@@ -510,19 +523,6 @@
       "sourceUrl": "https://sccl.bibliocommons.com/events/69320e7e8d33cc4900c514be",
       "status": "missing",
       "sourceFingerprint": "dd21d4260ce6701c4ff04fe3b8bb92cd453037f697140ef162d3a9f8037da031",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b17578612cb5700450cf98e",
-      "dateValue": "2027-01-08T15:00",
-      "endDateValue": "2027-01-08T17:00",
-      "title": "Friday Crafternoons at Joyce Ellington Branch Library",
-      "description": "Come join us every Friday for a new craft activity!",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6b17578612cb5700450cf98e",
-      "status": "missing",
-      "sourceFingerprint": "b91bc65f91bba9d4196e2ce2de215a14361b3af0b4b65e732e46a077b391ed91",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
     }
