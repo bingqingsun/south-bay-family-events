@@ -43,7 +43,12 @@ export function isAllowedOfficialUrl(value, source = {}) {
 export function isUserFacingUrl(value) {
   try {
     const url = new URL(value);
-    return /^https?:$/.test(url.protocol) && !API_PATH.test(url.pathname);
+    if (!/^https?:$/.test(url.protocol)) return false;
+    // The numbered ActiveCommunities detail route renders a public booking
+    // page even though the platform names a path segment "search".
+    if (url.hostname === 'anc.apm.activecommunities.com'
+      && /^\/[a-z0-9-]+\/activity\/search\/detail\/\d+\/?$/i.test(url.pathname)) return true;
+    return !API_PATH.test(url.pathname);
   } catch {
     return false;
   }
