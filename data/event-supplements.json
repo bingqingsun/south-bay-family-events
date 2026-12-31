@@ -3754,22 +3754,23 @@
   },
   {
     "id": "editorial-cupertino-symphonic-band-childrens-concert-2027-03-07",
+    "replaceExisting": true,
     "title": "Children's Concert – Cupertino Symphonic Band",
     "dateValue": "2027-03-07T15:00",
-    "description": "Listen to the Cupertino Symphonic Band perform a concert for children at Quinlan Community Center.",
-    "sourceDescriptionRaw": "Cupertino Symphonic Band lists its Children's Concert on March 7, 2027 at 3 p.m. at Quinlan Community Center. The organizer has not published an end time, precise audience age range, admission price or ticketing details.",
+    "description": "Hear the Cupertino Symphonic Band play film soundtracks, animated favorites and popular music at a concert for all ages.",
+    "sourceDescriptionRaw": "Cupertino Symphonic Band lists its March 7 Children's Concert at 3 p.m. at Quinlan Community Center. The updated page announces film soundtracks, animated classics and popular music for all ages. The organizer has not published an end time, admission price or ticketing details.",
     "place": "Quinlan Community Center",
     "address": "10185 N Stelling Road, Cupertino, CA 95014",
     "city": "Cupertino",
     "source": "Cupertino Symphonic Band",
     "url": "https://www.cupertinosymphonicband.org/events",
-    "ageLabel": "Children; specific ages not published",
+    "ageLabel": "All ages",
     "ageSource": "Cupertino Symphonic Band official concert calendar",
     "costStatus": "unknown",
     "registrationStatus": "unknown",
     "type": "shows",
     "format": "live-show",
-    "verifiedAt": "2026-12-24T16:20:00Z"
+    "verifiedAt": "2026-12-31T16:25:30Z"
   },
   {
     "id": "editorial-hidden-villa-behind-the-scenes-farmer-2027-01-17",
@@ -4215,5 +4216,286 @@
     "registrationSource": "https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/144053?onlineSiteId=0&locale=en-US&from_original_cui=true",
     "registrationEvidence": "Fifteen openings shown December 28. Resident enrollment opened Nov. 21 at 10 a.m.; nonresident enrollment Nov. 23 at 10 a.m. Enrollment closes Jan. 22 at noon.",
     "verifiedAt": "2026-12-28T16:58:09Z"
+  },
+  {
+    "id": "editorial-365-night-market-lunar-new-year-2027",
+    "title": "365 Night Market Lunar New Year Festival",
+    "dateValue": "2027-02-05T16:00",
+    "endDateValue": "2027-02-06T22:00",
+    "description": "Celebrate Lunar New Year at Grand Century Mall with cultural entertainment, music, street food and artisan booths.",
+    "sourceDescriptionRaw": "365 Night Market, its official Eventbrite listing and Visit San Jose list the Lunar New Year Festival at Grand Century Mall on February 5 and 6, 2027, from 4 to 10 p.m. each day. The organizer lists all ages, free admission and free parking, with food, shopping, music and cultural entertainment. An optional free ticketing link is provided, but specific ticket inventory was not confirmed.",
+    "place": "Grand Century Mall",
+    "address": "1111 Story Road, San Jose, CA 95122",
+    "city": "San Jose",
+    "source": "365 Night Market",
+    "url": "https://www.eventbrite.com/e/lunar-new-year-festival-by-365-night-market-tickets-2007329118429",
+    "ageLabel": "All ages",
+    "ageSource": "365 Night Market official Eventbrite listing",
+    "costStatus": "free",
+    "costLabel": "免费入场及停车；餐饮和购物另付",
+    "costSource": "Official organizer and Visit San Jose event pages",
+    "costEvidence": "The official organizer and venue listing say admission and parking are free.",
+    "registrationStatus": "recommended",
+    "registrationSource": "https://www.eventbrite.com/e/lunar-new-year-festival-by-365-night-market-tickets-2007329118429",
+    "registrationEvidence": "The organizer links to free Eventbrite tickets. The public listing does not state that advance reservation is required or show a seat count.",
+    "type": "community",
+    "format": "festival",
+    "sessions": [
+      {
+        "id": "editorial-365-lny-02-05-1600",
+        "dateValue": "2027-02-05T16:00",
+        "endDateValue": "2027-02-05T22:00"
+      },
+      {
+        "id": "editorial-365-lny-02-06-1600",
+        "dateValue": "2027-02-06T16:00",
+        "endDateValue": "2027-02-06T22:00"
+      }
+    ],
+    "verifiedAt": "2026-12-31T16:25:30Z"
+  },
+  {
+    "id": "editorial-milpitas-lunar-new-year-lantern-festival-2027",
+    "title": "Bay Area Lunar New Year Lantern Festival",
+    "dateValue": "2027-02-06T11:00",
+    "endDateValue": "2027-02-07T17:00",
+    "description": "Walk under colorful lanterns, watch lion dancing and write a New Year wish at this family festival in Milpitas.",
+    "sourceDescriptionRaw": "Bodhi Meditation Silicon Valley's official ticket listing confirms an all-ages Lunar New Year Lantern Festival at 919 Hanson Court in Milpitas on February 6 and 7, 2027 from 11 a.m. to 5 p.m., with lanterns, lion dances and a wishing activity. Admission and parking are free. It says visitors may drop in and that a free Eventbrite reservation may qualify for a gift while supplies last. Both dates appear in the booking picker; exact inventory is not published.",
+    "place": "Bodhi Meditation Silicon Valley",
+    "address": "919 Hanson Court, Milpitas, CA 95035",
+    "city": "Milpitas",
+    "source": "Bodhi Meditation Silicon Valley",
+    "url": "https://www.eventbrite.com/e/bay-area-lunar-new-year-lantern-festival-2027-tickets-2005165298385",
+    "ageLabel": "All ages",
+    "ageSource": "Official organizer ticket listing",
+    "costStatus": "free",
+    "costLabel": "免费入场及停车",
+    "costSource": "Official organizer ticket listing",
+    "costEvidence": "The listing says admission and parking are free.",
+    "registrationStatus": "recommended",
+    "registrationSource": "https://www.eventbrite.com/e/bay-area-lunar-new-year-lantern-festival-2027-tickets-2005165298385",
+    "registrationEvidence": "Drop-in during event hours is permitted. Optional free tickets are listed for both days; gift eligibility is subject to organizer terms and supplies.",
+    "type": "community",
+    "format": "festival",
+    "sessions": [
+      {
+        "id": "editorial-bmsv-lantern-02-06-1100",
+        "dateValue": "2027-02-06T11:00",
+        "endDateValue": "2027-02-06T17:00"
+      },
+      {
+        "id": "editorial-bmsv-lantern-02-07-1100",
+        "dateValue": "2027-02-07T11:00",
+        "endDateValue": "2027-02-07T17:00"
+      }
+    ],
+    "verifiedAt": "2026-12-31T16:25:30Z"
+  },
+  {
+    "id": "editorial-sjma-community-day-lunar-new-year-2027",
+    "title": "Community Day: Lunar New Year – San José Museum of Art",
+    "dateValue": "2027-02-13T11:00",
+    "endDateValue": "2027-02-13T16:00",
+    "description": "Make art together, watch cultural demonstrations and enjoy live performances celebrating Lunar New Year traditions.",
+    "sourceDescriptionRaw": "San José Museum of Art confirms Community Day: Lunar New Year for February 13, 2027 from 11 a.m. to 4 p.m. Free for everyone, the event invites families and visitors of different generations to artmaking, cultural demonstrations and live performances. Its generic Order Tickets link is not a Community Day reservation page; event-specific registration details are not posted.",
+    "place": "San José Museum of Art",
+    "address": "110 South Market Street, San Jose, CA 95113",
+    "city": "San Jose",
+    "source": "San José Museum of Art",
+    "url": "https://sjmusart.org/event/community-day-lunar-new-year-2027",
+    "ageLabel": "All ages; multigenerational",
+    "ageSource": "Museum official event page",
+    "costStatus": "free",
+    "costLabel": "所有人免费",
+    "costSource": "Museum official event page",
+    "costEvidence": "The museum lists the event as free for everyone.",
+    "registrationStatus": "unknown",
+    "type": "community",
+    "format": "festival",
+    "verifiedAt": "2026-12-31T16:25:30Z"
+  },
+  {
+    "place": "San Jose Center for the Performing Arts",
+    "address": "255 S Almaden Blvd, San Jose, CA 95113",
+    "city": "San Jose",
+    "costStatus": "paid",
+    "registrationStatus": "required",
+    "type": "shows",
+    "format": "live-show",
+    "id": "editorial-zgzg-chinese-new-year-gala-2027",
+    "title": "ZaiGeZaiGu Chinese New Year Gala",
+    "dateValue": "2027-02-13T19:00",
+    "endDateValue": "2027-02-13T21:30",
+    "description": "Watch a Lunar New Year stage show with dance, singing, instrumental performances, comedy and martial arts.",
+    "sourceDescriptionRaw": "The organizer's 2027 ticket page confirms Saturday February 13 from 7 to 9:30 p.m. at San Jose Center for the Performing Arts. The venue listing describes dance, singing, instruments, comedy and martial arts. The organizer lists early-bird tiers $23.38–$72.82 including fees, alongside regular tiers $29.15–$90.94. The live seat map showed selectable seats, with others marked sold or unavailable. This year's ticket page does not state a minimum audience age or lap-child rule.",
+    "source": "ZaiGeZaiGu",
+    "url": "https://www.sanjose.org/theaters/events/2027-zaigezaigu-chinese-new-year-gala",
+    "ageLabel": "Community performance; audience age restrictions not posted",
+    "costLabel": "早鸟 $23.38–72.82；常规 $29.15–90.94（含手续费）",
+    "costSource": "Organizer's official 2027 seat map",
+    "costEvidence": "The current seat map lists both early-bird and standard tiers, including fees. Actual selectable seats can vary.",
+    "registrationSource": "https://zgzg.io/tickets",
+    "registrationEvidence": "The official seat map showed bookable seats on December 31. The initial on-sale date is not published in the current listing.",
+    "verifiedAt": "2026-12-31T16:25:30Z"
+  },
+  {
+    "place": "San Jose Center for the Performing Arts",
+    "address": "255 S Almaden Blvd, San Jose, CA 95113",
+    "city": "San Jose",
+    "costStatus": "paid",
+    "registrationStatus": "required",
+    "type": "shows",
+    "format": "live-show",
+    "id": "editorial-cpaa-love-beyond-boundaries-2027",
+    "title": "Love Beyond Boundaries – Lunar New Year Celebration",
+    "dateValue": "2027-02-14T19:00",
+    "endDateValue": "2027-02-14T21:30",
+    "description": "Celebrate Lunar New Year with performances from Chinese Performing Arts of America and other cultural traditions.",
+    "sourceDescriptionRaw": "Chinese Performing Arts of America and the San Jose venue list Love Beyond Boundaries, their Lunar New Year and multicultural festival performance, for February 14, 2027 at 7 p.m. at the Center for the Performing Arts. The official Eventbrite listing says all ages, ends at 9:30 p.m. and displayed active ticket options from $33.85 to $87.21 including fees during review.",
+    "source": "Chinese Performing Arts of America",
+    "url": "https://www.sanjose.org/theaters/events/love-beyond-boundaries-lunar-new-year-celebration",
+    "ageLabel": "All ages",
+    "ageSource": "Official organizer ticket listing and San Jose Theaters listing",
+    "costLabel": "$33.85–87.21（含手续费）",
+    "costSource": "Organizer's official Eventbrite ticket selector",
+    "costEvidence": "Eventbrite displayed $33.85 to $87.21 including fees.",
+    "registrationSource": "https://www.eventbrite.com/e/love-beyond-boundaries-tickets-2002849589036",
+    "registrationEvidence": "The official ticket selector displayed purchase options on December 31. The initial on-sale date is not published in the current listing.",
+    "verifiedAt": "2026-12-31T16:25:30Z"
+  },
+  {
+    "id": "editorial-raac-family-maker-faire-2027",
+    "title": "RAAC Academy Maker Faire",
+    "dateValue": "2027-03-20T11:00",
+    "endDateValue": "2027-03-20T17:00",
+    "description": "Explore hands-on STEAM projects together at Coyote Grange Hall. The academy will announce the final activity lineup closer to the event.",
+    "sourceDescriptionRaw": "RAAC Academy lists its family Maker Faire on March 20, 2027 from 11 a.m. to 5 p.m. at Coyote Grange Hall, 8140 Monterey Road. All ages are welcome; entry is free and donations are optional. Its web page has a free RSVP form to help plan attendance. The final set of activities and attendance capacity are not published.",
+    "place": "Coyote Grange Hall",
+    "address": "8140 Monterey Road, Coyote, CA",
+    "city": "San Jose",
+    "source": "RAAC Academy",
+    "url": "https://raac360.com/event/coyote-grange-maker-faire-2027-free-family-steam-festival/",
+    "ageLabel": "All ages",
+    "ageSource": "RAAC Academy official event page",
+    "costStatus": "free",
+    "costLabel": "免费，可自愿捐款",
+    "costSource": "RAAC Academy official event page",
+    "costEvidence": "Free for all ages, with optional donations.",
+    "registrationStatus": "recommended",
+    "registrationSource": "https://raac360.com/event/coyote-grange-maker-faire-2027-free-family-steam-festival/",
+    "registrationEvidence": "The organizer embeds an RSVP form for planning; no opening time or capacity is published.",
+    "type": "learning",
+    "format": "festival",
+    "verifiedAt": "2026-12-31T16:25:30Z"
+  },
+  {
+    "place": "Hidden Villa",
+    "address": "26870 Moody Road, Los Altos Hills, CA 94022",
+    "city": "Los Altos Hills",
+    "source": "Hidden Villa",
+    "costStatus": "paid",
+    "costSource": "Hidden Villa official program and booking list",
+    "registrationStatus": "required",
+    "type": "outdoor",
+    "format": "program",
+    "id": "editorial-hidden-villa-lamb-yoga-2027-winter",
+    "title": "Lamb Yoga at Hidden Villa",
+    "dateValue": "2027-01-31T10:00",
+    "endDateValue": "2027-03-28T11:15",
+    "description": "Do gentle outdoor yoga in the pasture and spend time with the lambs afterward. Beginners are welcome.",
+    "sourceDescriptionRaw": "Hidden Villa lists Lamb Yoga January 31, February 28 and March 28, from 10 to 11:15 a.m. each day. Ages 8 and up can join, including beginners. The $45 per person price includes tax. Everyone attending must register. The organizer shows a registration link for each listed session.",
+    "url": "https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/",
+    "ageMin": 8,
+    "ageLabel": "Ages 8+; all skill levels",
+    "ageSource": "Hidden Villa official program page",
+    "costLabel": "$45／人（含税）",
+    "costEvidence": "Each official session lists $45 including tax.",
+    "registrationSource": "https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/",
+    "registrationEvidence": "The organizer showed registration links for all three dates on December 31. No opening date or seat total is shown.",
+    "sessions": [
+      {
+        "id": "editorial-hv-lamb-yoga-01-31-1000",
+        "dateValue": "2027-01-31T10:00",
+        "endDateValue": "2027-01-31T11:15"
+      },
+      {
+        "id": "editorial-hv-lamb-yoga-02-28-1000",
+        "dateValue": "2027-02-28T10:00",
+        "endDateValue": "2027-02-28T11:15"
+      },
+      {
+        "id": "editorial-hv-lamb-yoga-03-28-1000",
+        "dateValue": "2027-03-28T10:00",
+        "endDateValue": "2027-03-28T11:15"
+      }
+    ],
+    "verifiedAt": "2026-12-31T16:25:30Z"
+  },
+  {
+    "place": "Hidden Villa",
+    "address": "26870 Moody Road, Los Altos Hills, CA 94022",
+    "city": "Los Altos Hills",
+    "source": "Hidden Villa",
+    "costStatus": "paid",
+    "costSource": "Hidden Villa official program and booking list",
+    "registrationStatus": "required",
+    "type": "outdoor",
+    "format": "program",
+    "id": "editorial-hidden-villa-weekend-farm-tour-2027-winter",
+    "title": "Weekend Farm Tour at Hidden Villa",
+    "dateValue": "2027-01-16T10:00",
+    "endDateValue": "2027-03-20T14:30",
+    "description": "Follow a guide around the farm to meet animals and learn how the team cares for them.",
+    "sourceDescriptionRaw": "Hidden Villa lists eight January–March guided weekend farm tours with active registration links. The tours last 90 minutes and cost $18 per person, adults and children. At least one adult is required per three children. The organizer requires advance registration; a tour needs five participants to run.",
+    "url": "https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/",
+    "ageLabel": "Children with adults; at least one adult per three children",
+    "ageSource": "Hidden Villa official program page",
+    "costLabel": "成人和儿童均为 $18／人",
+    "costEvidence": "The booking list charges $18 per person, including tax, for adults and children.",
+    "registrationSource": "https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/",
+    "registrationEvidence": "All eight sessions showed Register links when reviewed. The organizer says dates without a Register button are full. Advance registration required.",
+    "sessions": [
+      {
+        "id": "editorial-hv-weekend-farm-01-16-1000",
+        "dateValue": "2027-01-16T10:00",
+        "endDateValue": "2027-01-16T11:30"
+      },
+      {
+        "id": "editorial-hv-weekend-farm-01-24-1000",
+        "dateValue": "2027-01-24T10:00",
+        "endDateValue": "2027-01-24T11:30"
+      },
+      {
+        "id": "editorial-hv-weekend-farm-01-24-1300",
+        "dateValue": "2027-01-24T13:00",
+        "endDateValue": "2027-01-24T14:30"
+      },
+      {
+        "id": "editorial-hv-weekend-farm-02-14-1000",
+        "dateValue": "2027-02-14T10:00",
+        "endDateValue": "2027-02-14T11:30"
+      },
+      {
+        "id": "editorial-hv-weekend-farm-02-21-1000",
+        "dateValue": "2027-02-21T10:00",
+        "endDateValue": "2027-02-21T11:30"
+      },
+      {
+        "id": "editorial-hv-weekend-farm-02-28-1300",
+        "dateValue": "2027-02-28T13:00",
+        "endDateValue": "2027-02-28T14:30"
+      },
+      {
+        "id": "editorial-hv-weekend-farm-03-06-1300",
+        "dateValue": "2027-03-06T13:00",
+        "endDateValue": "2027-03-06T14:30"
+      },
+      {
+        "id": "editorial-hv-weekend-farm-03-20-1300",
+        "dateValue": "2027-03-20T13:00",
+        "endDateValue": "2027-03-20T14:30"
+      }
+    ],
+    "verifiedAt": "2026-12-31T16:25:30Z"
   }
 ]
