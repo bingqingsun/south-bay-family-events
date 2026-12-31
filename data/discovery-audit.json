@@ -184,8 +184,8 @@
       "method": "search-only",
       "feedUrl": "https://www.hiddenvilla.org/programs/individuals-families/",
       "status": "not run",
-      "next60Days": 3,
-      "next90Days": 3
+      "next60Days": 5,
+      "next90Days": 5
     },
     {
       "source": "Bayer Ballet",
@@ -239,7 +239,7 @@
       "source": "Santana Row",
       "method": "santana-row",
       "feedUrl": "https://santanarow.com/events/",
-      "status": "ok",
+      "status": "failed",
       "next60Days": 1,
       "next90Days": 1
     },
@@ -277,7 +277,7 @@
     }
   ],
   "onSale": [],
-  "translationGaps": 293,
+  "translationGaps": 297,
   "ticketed": [
     {
       "title": "San Jose Holiday Lights 2026",
@@ -328,6 +328,12 @@
       "url": "https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140946?from_original_cui=true&locale=en-US&onlineSiteId=0"
     },
     {
+      "title": "Weekend Farm Tour at Hidden Villa",
+      "dateValue": "2027-01-16T10:00",
+      "registrationStatus": "required",
+      "url": "https://www.hiddenvilla.org/programs/catalog/372-weekend-farm-tour/region-HV/"
+    },
+    {
       "title": "Behind the Scenes with the Farmer",
       "dateValue": "2027-01-17T15:00",
       "registrationStatus": "required",
@@ -358,6 +364,12 @@
       "url": "https://www.paloalto.gov/Departments/Community-Services/Arts-Sciences/Palo-Alto-Childrens-Theatre/Productions/Main-Stage-Productions"
     },
     {
+      "title": "Lamb Yoga at Hidden Villa",
+      "dateValue": "2027-01-31T10:00",
+      "registrationStatus": "required",
+      "url": "https://www.hiddenvilla.org/programs/catalog/40-lamb-yoga/region-HV/"
+    },
+    {
       "title": "Alice in Wonderland Jr.",
       "dateValue": "2027-02-10T19:00",
       "registrationStatus": "required",
@@ -368,6 +380,18 @@
       "dateValue": "2027-02-12T10:00",
       "registrationStatus": "required",
       "url": "https://anc.apm.activecommunities.com/sanjoseparksandrec/activity/search/detail/140947?from_original_cui=true&locale=en-US&onlineSiteId=0"
+    },
+    {
+      "title": "ZaiGeZaiGu Chinese New Year Gala",
+      "dateValue": "2027-02-13T19:00",
+      "registrationStatus": "required",
+      "url": "https://www.sanjose.org/theaters/events/2027-zaigezaigu-chinese-new-year-gala"
+    },
+    {
+      "title": "Love Beyond Boundaries – Lunar New Year Celebration",
+      "dateValue": "2027-02-14T19:00",
+      "registrationStatus": "required",
+      "url": "https://www.sanjose.org/theaters/events/love-beyond-boundaries-lunar-new-year-celebration"
     },
     {
       "title": "February Camp: Zoo Spies",
@@ -525,6 +549,11 @@
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
     },
     {
+      "kind": "source-health",
+      "source": "Santana Row",
+      "detail": "fetch failed"
+    },
+    {
       "kind": "search-only",
       "source": "BigBang Artwork",
       "detail": "No direct official feed; review the official calendar (optional search or manual supplements)."
@@ -627,7 +656,7 @@
     {
       "kind": "translation-backlog",
       "source": "Chinese event copy",
-      "detail": "293 current translations require review in data/translation-gaps/."
+      "detail": "297 current translations require review in data/translation-gaps/."
     }
   ]
 }
