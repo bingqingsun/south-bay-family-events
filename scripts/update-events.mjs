@@ -48,6 +48,7 @@ import {
   linkedOfficialPageMatches
 } from './lib/linked-official-detail.mjs';
 import { eventDetailSlugCandidates } from './lib/detail-url.mjs';
+import { parseEbparksCalendar } from './lib/ebparks-calendar.mjs';
 import { enrichPaloAltoChildrensTheatreEvents } from './enrich-palo-alto-childrens-theatre.mjs';
 import { fetchPaloAltoChildrensTheatreDetail } from './lib/palo-alto-childrens-theatre.mjs';
 import {
@@ -58,6 +59,7 @@ import {
   isUpcomingByEventWindow,
   normalizedDateTime,
   officialDateWindowFromText,
+  explicitOfficialDateRange,
   pacificNowValue,
   withEffectiveEndTime
 } from './lib/event-lifecycle.mjs';
@@ -937,6 +939,59 @@ async function readCurated(source) {
 // entries. A verified empty state is healthy and must not be mistaken for a
 // broken third-party ticketing page. Future events require official Event
 // structured data and retain only organizer-authored facts.
+async function readEbparks(source) {
+  const headers = { 'user-agent': 'SouthBayFamilyEventsBot/1.0' };
+  const seeds = new Map();
+  let validPages = 0;
+  const maxPages = Math.min(12, Math.max(1, Number(source.maxPages) || 6));
+  for (let page = 0; page < maxPages; page++) {
+    const url = new URL(source.feedUrl);
+    url.searchParams.set('page', String(page));
+    const response = await fetch(url, { headers, signal: AbortSignal.timeout(15000) });
+    if (!response.ok) throw new Error('EB Parks official calendar unavailable: ' + response.status);
+    const body = await response.text();
+    const rows = parseEbparksCalendar(body, url.href);
+    if (!rows.length) {
+      if (!validPages && !/no (?:upcoming )?(?:events|results)|no events found/i.test(plainText(body))) throw new Error('EB Parks calendar did not expose dated event cards');
+      break;
+    }
+    validPages++;
+    let added = 0;
+    for (const row of rows) {
+      if (!isUpcoming(row.dateValue) || !isWithinPublishingHorizon(row.dateValue)) continue;
+      const key = row.url + '|' + row.dateValue;
+      if (!seeds.has(key)) { seeds.set(key, row); added++; }
+    }
+    if (!added) break;
+  }
+  const events = await Promise.all([...seeds.values()].map(async row => {
+    // Ignore maintenance/volunteer tasks and explicit adult activities.
+    if (/restoration|volunteer|trail maintenance|adult only|closed/i.test(row.title)) return null;
+    try {
+      const detailResponse = await fetch(row.url,{ headers, signal: AbortSignal.timeout(12000) });
+      if (!detailResponse.ok) return null;
+      const detail = await detailResponse.text();
+      const titleText = plainText(detail.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || detail.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '');
+      if (!isSameEvent(titleText,row.title)) return null;
+      const raw = sourceDescriptionText(detail.match(/<meta\s+(?:name|property)=["'](?:description|og:description)["']\s+content=["']([^"']+)/i)?.[1] || detail.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || '');
+      if (!hasPublishableSummary(raw,{title:row.title}) || /adults? only|ages? 1[89]\+|cancelled|canceled/i.test(raw)) return null;
+      const event=directEvent({
+        id:'ebparks-'+createHash('sha256').update(row.url+'|'+row.dateValue).digest('hex').slice(0,16),
+        title:row.title,dateValue:row.dateValue,description:raw,image:officialPageOgImage(detail),
+        place:source.place,address:source.address,city:source.city,source:source.name,url:row.url,
+        ageText:raw,format:'program'
+      });
+      const cost = costInfo('',raw);
+      return { ...event, ...cost, registrationStatus: cost.registrationStatus === 'unknown' ? row.registrationStatus : cost.registrationStatus, registrationSource: cost.registrationSource || 'East Bay Regional Park District official calendar', registrationEvidence: cost.registrationEvidence || (row.registrationStatus === 'required' ? 'Registration Required' : 'Drop-in Program') };
+    } catch { return null; }
+  }));
+  const verified=events.filter(Boolean);
+  // Do not treat inaccessible detail pages as a successful empty calendar;
+  // source-health must alert and retain prior still-active verified events.
+  if (seeds.size && !verified.length) throw new Error('EB Parks calendar found events but no program details were verifiable');
+  return verified;
+}
+
 async function readOfficialVenueCalendar(source) {
   const response = await fetch(source.feedUrl, {
     headers: { 'user-agent': 'SouthBayFamilyEventsBot/1.0' }, signal: AbortSignal.timeout(15000)
@@ -1293,12 +1348,8 @@ function annualFestivalDateWindow(dateText) {
   // Normalize the suffix before parsing so we retain the published year.
   const text = String(dateText || '').replace(/\s+/g, ' ').trim()
     .replace(/\b(\d{1,2})(?:st|nd|rd|th)(?=[,\s])/gi, '$1');
-  const range = text.match(/\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})\s*(?:-|–|—|&|and|to)\s*(\d{1,2}),?\s+(20\d{2})\b/i);
-  if (range) {
-    const startDateValue = isoDateFromOfficialText(`${range[1]} ${range[2]}, ${range[4]}`);
-    const endDateValue = isoDateFromOfficialText(`${range[1]} ${range[3]}, ${range[4]}`);
-    return { startDateValue, endDateValue };
-  }
+  const range = explicitOfficialDateRange(text);
+  if (range.startDateValue) return range;
   const startDateValue = isoDateFromOfficialText(text);
   return { startDateValue, endDateValue: '' };
 }
@@ -1316,6 +1367,11 @@ async function readAnnualFestival(source) {
   // A source can anchor the public date under its visible "Dates" heading.
   // Use the capture rather than a stray historic date elsewhere on the page.
   let dateText = dateMatch?.[1] || dateMatch?.[0] || '';
+  if (dateText && !/20\d{2}/.test(dateText) && source.seasonYearPattern) {
+    const season = new RegExp(source.seasonYearPattern, 'i').exec(html);
+    if (season && Number(season[2]) === Number(season[1]) + 1) dateText += ', ' + (2000 + Number(season[2]));
+    else return []; // A yearless seasonal landing page may be stale.
+  }
   if (dateText && !/20\d{2}/.test(dateText) && source.yearPattern) {
     const yearMatch = new RegExp(source.yearPattern, 'i').exec(pageText);
     const year = yearMatch?.[1] || yearMatch?.[0]?.match(/20\d{2}/)?.[0] || '';
@@ -1727,7 +1783,7 @@ async function readMidpen(source) {
     const preserve = htmlAttribute(row, /views-field-field-preserve-term-1[^>]*>([\s\S]*?)<\/td>/i) || source.name;
     const title = plainText(titleHtml);
     const dateValue = isoDateFromOfficialText(plainText(dateText), plainText(timeText));
-    if (!title || !href || !isUpcoming(dateValue)) return [];
+    if (!title || !href || !isUpcoming(dateValue) || (source.titlePattern && !new RegExp(source.titlePattern,'i').test(title))) return [];
     return [{ id: 'midpen-' + createHash('sha256').update(href).digest('hex').slice(0, 16), title, dateValue,
       place: preserve, url: new URL(href, source.feedUrl).href }];
   });
@@ -1738,9 +1794,9 @@ async function readMidpen(source) {
       ...details,
       image: details.image || source.officialProgramImage || '',
       source: source.name,
-      ageText: 'family'
+      ageText: source.familyClassification === false ? details.description : 'family'
     });
-    event.ageSource = '官方 Family-Friendly 分类';
+    if (source.familyClassification !== false) event.ageSource = '官方 Family-Friendly 分类';
     return event;
   }));
 }
@@ -1750,6 +1806,7 @@ function stanfordEventsFromPayloads(payloads, source) {
   // entries with an explicit youth/family signal in the organizer's own copy.
   const youthSignal = /family day|family-friendly|families welcome|for families|family program|family event|family workshop|family activit(?:y|ies)|appropriate for children|for children|children (?:of all ages|ages?\s*\d|and (?:their )?(?:parents|caregivers|families))|for kids?|kids? ages?\s*\d|for teens?|teen (?:program|workshop|activit(?:y|ies))|youth (?:program|workshop|activit(?:y|ies)|camp)|for youth|K[-– ]?12|elementary|middle school|high school|school[- ]age|girl scout|summer camp|homeschool|storytime/i;
   const titlePattern = source.titlePattern ? new RegExp(source.titlePattern, 'i') : null;
+  const publicTourPattern = source.publicTourPattern ? new RegExp(source.publicTourPattern, 'i') : null;
   const seen = new Set();
   return payloads.flatMap(payload => payload.events || []).flatMap(wrapper => {
     const item = wrapper.event || wrapper;
@@ -1764,7 +1821,7 @@ function stanfordEventsFromPayloads(payloads, source) {
     const audienceText = [title, description, audiences, departments, tags].join(' ');
     const url = item.localist_url || item.url;
     const key = String(item.id || url || '');
-    if (!title || !url || !key || seen.has(key) || item.private || item.status !== 'live' || /\bcancel+ed\b/i.test(title) || !youthSignal.test(audienceText) || (titlePattern && !titlePattern.test(title))) return [];
+    if (!title || !url || !key || seen.has(key) || item.private || item.status !== 'live' || /\bcancel+ed\b/i.test(title) || !(youthSignal.test(audienceText) || (publicTourPattern?.test(title) && /public tours? (?:are|is) free|open to (?:the )?general public/i.test(plainText(description)))) || (titlePattern && !titlePattern.test(title))) return [];
     seen.add(key);
     return liveInstances.map((instance, instanceIndex) => {
       const dateValue = String(instance.start || '');
@@ -2519,17 +2576,15 @@ async function readFiloli(source) {
     const dateText = plainText(dateBlock);
     const image = htmlAttribute(block, /<img[^>]+data-src=["']([^"']+)/i);
     const familySignal = /famil(?:y|ies)|children|kids?/i.test(`${tags} ${title} ${listingDescription}`);
-    const range = dateText.match(/\b([A-Z][a-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?\s*-\s*([A-Z][a-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?\s+(\d{4})/);
-    const dateValue = range
-      ? `${range[5]}-${String(months[range[1].slice(0, 3).toLowerCase()] || 0).padStart(2, '0')}-${String(Number(range[2])).padStart(2, '0')}`
-      : isoDateFromOfficialText(dateText);
-    const endValue = range
-      ? `${range[5]}-${String(months[range[3].slice(0, 3).toLowerCase()] || 0).padStart(2, '0')}-${String(Number(range[4])).padStart(2, '0')}`
-      : dateValue;
+    const range = explicitOfficialDateRange(dateText);
+    const hasRange = Boolean(range.startDateValue);
+    const dateValue = range.startDateValue || isoDateFromOfficialText(dateText);
+    const endValue = range.endDateValue || dateValue;
     const url = href ? new URL(href, source.feedUrl).href : '';
-    if (!title || !url || !familySignal || endValue < today || seen.has(url)) return [];
+    // Do not fall back to one date when a cross-year range could not be parsed.
+    if (!title || !url || !dateValue || (!hasRange && /(?:[-–—]|\bto\b|\bthrough\b)\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/i.test(dateText)) || !familySignal || endValue < today || seen.has(url)) return [];
     seen.add(url);
-    return [{ title, url, listingDescription, tags, dateValue, endValue, range, image }];
+    return [{ title, url, listingDescription, tags, dateValue, endValue, image }];
   });
 
   const events = await Promise.all(candidates.map(async candidate => {
@@ -3856,7 +3911,7 @@ const translationCatalog = await loadChineseTranslationCatalogs();
 const existingMuseums = JSON.parse(await readFile(museumTarget, 'utf8'));
 const existingSourceHealth = await readFile(sourceHealthTarget, 'utf8').then(JSON.parse).catch(() => ({ sources: [] }));
 const sources = JSON.parse(await readFile(new URL('../data/sources.json', import.meta.url), 'utf8'));
-const directMethods = ['shopify-events', 'jmz-family', 'stanford-venue-family', 'rss', 'tribe', 'history', 'chcp', 'thetech', 'foothill', 'midpen', 'stanford', 'cupertino', 'civic', 'slac', 'chm', 'deanza', 'paloalto', 'paloalto-special-events', 'happyhollow', 'gilroy', 'nhl', 'sapcenter', 'cinelux', 'cinemark', 'southfirstfridays', 'bayfc', 'mlb', 'mls', 'showare', 'cmt', 'pyt', 'barracuda', 'filoli', 'lahm', 'moah', 'montalvo', 'ics', 'symphony', 'timely', 'wix-events', 'squarespace-events', 'santana-row', 'annual-festival', 'chamber-seasonal', 'palo-alto-museum', 'senate-events', 'curated', 'google-visitor-events', 'eventbrite-organizer', 'official-venue-calendar'];
+const directMethods = ['ebparks', 'shopify-events', 'jmz-family', 'stanford-venue-family', 'rss', 'tribe', 'history', 'chcp', 'thetech', 'foothill', 'midpen', 'stanford', 'cupertino', 'civic', 'slac', 'chm', 'deanza', 'paloalto', 'paloalto-special-events', 'happyhollow', 'gilroy', 'nhl', 'sapcenter', 'cinelux', 'cinemark', 'southfirstfridays', 'bayfc', 'mlb', 'mls', 'showare', 'cmt', 'pyt', 'barracuda', 'filoli', 'lahm', 'moah', 'montalvo', 'ics', 'symphony', 'timely', 'wix-events', 'squarespace-events', 'santana-row', 'annual-festival', 'chamber-seasonal', 'palo-alto-museum', 'senate-events', 'curated', 'google-visitor-events', 'eventbrite-organizer', 'official-venue-calendar'];
 const directSources = sources.filter(source => directMethods.includes(source.method) && source.feedUrl);
 // Use the scheduled *nominal Pacific day* so a delayed GitHub Actions cron
 // cannot accidentally skip (or double-spend) the Tue/Thu search fallback.
@@ -3894,6 +3949,7 @@ const feedAttempts = (await Promise.allSettled(directSources.map(source => {
       return readCurated({ ...source, events: discovered });
     })();
   }
+  if (source.method === 'ebparks') return readEbparks(source);
   if (source.method === 'curated') return readCurated(source);
   if (source.method === 'google-visitor-events') return readGoogleVisitorEvents(source);
   if (source.method === 'official-venue-calendar') return readOfficialVenueCalendar(source);

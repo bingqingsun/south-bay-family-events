@@ -152,3 +152,31 @@ export function dateRangesOverlap(startA, endA, startB, endB) {
   if (!aStart || !aEnd || !bStart || !bEnd) return false;
   return aStart <= bEnd && aEnd >= bStart;
 }
+
+// Parse a single explicit organizer date range, not arbitrary dates in page
+// prose. Support ordinal days, Unicode dashes, and year rollover. If both
+// years are omitted, do not guess which season a recurring page refers to.
+export function explicitOfficialDateRange(text, { referenceYear = null, maxSpanDays = 370 } = {}) {
+  const month = '(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)';
+  const date = month + '\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s+(20\\d{2}))?';
+  const separator = '\\s*(?:[-–—]|\\bto\\b|\\bthrough\\b)\\s*';
+  const full = String(text || '').match(new RegExp('\\b' + date + separator + date, 'i'));
+  const empty = { startDateValue: '', endDateValue: '' };
+  let m1, d1, y1, m2, d2, y2;
+  if (full) {
+    [,m1,d1,y1,m2,d2,y2] = full;
+  } else {
+    const short = String(text || '').match(new RegExp('\\b' + date + separator + '(\\d{1,2})(?:st|nd|rd|th)?(?:,?\\s+(20\\d{2}))?\\b', 'i'));
+    if (!short) return empty;
+    [,m1,d1,y1,d2,y2] = short;
+    m2 = m1;
+  }
+  const a = MONTHS[m1.slice(0,3).toLowerCase()], b = MONTHS[m2.slice(0,3).toLowerCase()];
+  if (!y1 && !y2 && !referenceYear) return empty;
+  // A Nov–Jan range with only an ending year starts in the prior year.
+  const startYear = Number(y1 || (y2 ? Number(y2) - (a > b ? 1 : 0) : referenceYear));
+  const endYear = Number(y2 || (startYear + (a > b ? 1 : 0)));
+  const start = isoDate(startYear,a,Number(d1)), end = isoDate(endYear,b,Number(d2));
+  if (!start || !end || end < start || (Date.parse(end) - Date.parse(start))/86400000 > maxSpanDays) return empty;
+  return { startDateValue: start, endDateValue: end };
+}

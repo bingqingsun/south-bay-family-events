@@ -715,9 +715,9 @@
     "id": "editorial-sj-holiday-lights-2026",
     "title": "San Jose Holiday Lights 2026",
     "dateValue": "2026-11-13T16:30:00",
-    "endDateValue": "2027-01-01T22:30:00",
-    "description": "Explore an immersive outdoor holiday lights experience at Discovery Meadow, with themed illuminated worlds, giant Christmas decorations, glowing animals and fantasy sea creatures. The attraction runs in the evenings through New Year's Day.",
-    "sourceDescriptionRaw": "The organizer lists San Jose Holiday Lights from November 13, 2026 through January 1, 2027 at Discovery Meadow, with hours of 4:30 PM to 10:30 PM and immersive themed light displays.",
+    "endDateValue": "2027-01-03T22:30:00",
+    "description": "Explore an immersive outdoor holiday lights experience at Discovery Meadow with themed illuminated worlds, giant decorations, glowing animals and fantasy sea creatures. The festival has been extended through January 3, 2027.",
+    "sourceDescriptionRaw": "Organizer update December 8, 2026: festival closing date extended from January 1, 2027, to January 3, 2027. Opening hours 4:30 PM to 10:30 PM.",
     "place": "Discovery Meadow",
     "address": "330 W San Carlos St, San Jose, CA 95110",
     "city": "San Jose",
@@ -736,9 +736,10 @@
     "format": "festival",
     "seasonalTheme": "holiday",
     "replaceExisting": true,
-    "verifiedAt": "2026-11-09T15:42:00-08:00",
+    "verifiedAt": "2027-01-01T18:56:00Z",
     "image": "https://www.sanjoseholidaylights.com/_next/static/immutable/media/golden-christmas.3uk1iwdrc66d1.webp",
-    "imageSourceUrl": "https://www.sjhl.us/tickets"
+    "imageSourceUrl": "https://www.sjhl.us/tickets",
+    "replaceDateTime": true
   },
   {
     "id": "editorial-los-altos-holiday-stroll-20261113",
@@ -3545,24 +3546,78 @@
     "type": "shows",
     "format": "live-show",
     "sessions": [
-      { "id": "editorial-pact-three-little-pigs-2027-01-27-1800", "dateValue": "2027-01-27T18:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-01-28-1800", "dateValue": "2027-01-28T18:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-01-29-1800", "dateValue": "2027-01-29T18:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-01-30-1400", "dateValue": "2027-01-30T14:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-01-30-1700", "dateValue": "2027-01-30T17:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-01-31-1400", "dateValue": "2027-01-31T14:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-03-1800", "dateValue": "2027-02-03T18:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-04-1800", "dateValue": "2027-02-04T18:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-05-1800", "dateValue": "2027-02-05T18:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-06-1400", "dateValue": "2027-02-06T14:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-06-1700", "dateValue": "2027-02-06T17:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-07-1400", "dateValue": "2027-02-07T14:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-10-1800", "dateValue": "2027-02-10T18:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-11-1800", "dateValue": "2027-02-11T18:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-12-1800", "dateValue": "2027-02-12T18:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-13-1400", "dateValue": "2027-02-13T14:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-13-1700", "dateValue": "2027-02-13T17:00" },
-      { "id": "editorial-pact-three-little-pigs-2027-02-14-1400", "dateValue": "2027-02-14T14:00" }
+      {
+        "id": "editorial-pact-three-little-pigs-2027-01-27-1800",
+        "dateValue": "2027-01-27T18:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-01-28-1800",
+        "dateValue": "2027-01-28T18:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-01-29-1800",
+        "dateValue": "2027-01-29T18:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-01-30-1400",
+        "dateValue": "2027-01-30T14:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-01-30-1700",
+        "dateValue": "2027-01-30T17:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-01-31-1400",
+        "dateValue": "2027-01-31T14:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-03-1800",
+        "dateValue": "2027-02-03T18:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-04-1800",
+        "dateValue": "2027-02-04T18:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-05-1800",
+        "dateValue": "2027-02-05T18:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-06-1400",
+        "dateValue": "2027-02-06T14:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-06-1700",
+        "dateValue": "2027-02-06T17:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-07-1400",
+        "dateValue": "2027-02-07T14:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-10-1800",
+        "dateValue": "2027-02-10T18:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-11-1800",
+        "dateValue": "2027-02-11T18:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-12-1800",
+        "dateValue": "2027-02-12T18:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-13-1400",
+        "dateValue": "2027-02-13T14:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-13-1700",
+        "dateValue": "2027-02-13T17:00"
+      },
+      {
+        "id": "editorial-pact-three-little-pigs-2027-02-14-1400",
+        "dateValue": "2027-02-14T14:00"
+      }
     ],
     "verifiedAt": "2026-12-21T17:15:00Z"
   },
@@ -3592,11 +3647,26 @@
     "type": "shows",
     "format": "live-show",
     "sessions": [
-      { "id": "editorial-pact-rumpelstiltskin-2027-02-20-1000", "dateValue": "2027-02-20T10:00" },
-      { "id": "editorial-pact-rumpelstiltskin-2027-02-20-1200", "dateValue": "2027-02-20T12:00" },
-      { "id": "editorial-pact-rumpelstiltskin-2027-02-21-1000", "dateValue": "2027-02-21T10:00" },
-      { "id": "editorial-pact-rumpelstiltskin-2027-02-21-1200", "dateValue": "2027-02-21T12:00" },
-      { "id": "editorial-pact-rumpelstiltskin-2027-02-21-1400", "dateValue": "2027-02-21T14:00" }
+      {
+        "id": "editorial-pact-rumpelstiltskin-2027-02-20-1000",
+        "dateValue": "2027-02-20T10:00"
+      },
+      {
+        "id": "editorial-pact-rumpelstiltskin-2027-02-20-1200",
+        "dateValue": "2027-02-20T12:00"
+      },
+      {
+        "id": "editorial-pact-rumpelstiltskin-2027-02-21-1000",
+        "dateValue": "2027-02-21T10:00"
+      },
+      {
+        "id": "editorial-pact-rumpelstiltskin-2027-02-21-1200",
+        "dateValue": "2027-02-21T12:00"
+      },
+      {
+        "id": "editorial-pact-rumpelstiltskin-2027-02-21-1400",
+        "dateValue": "2027-02-21T14:00"
+      }
     ],
     "verifiedAt": "2026-12-28T16:58:09Z"
   },
@@ -4497,5 +4567,293 @@
       }
     ],
     "verifiedAt": "2026-12-31T16:25:30Z"
+  },
+  {
+    "id": "editorial-snowfall-circle-2026",
+    "title": "Snowfall on the Circle",
+    "dateValue": "2026-11-27T18:00",
+    "endDateValue": "2027-01-03",
+    "description": "Watch a winter light show with holiday music and snow flurries every 30 minutes at the Circle of Palms, nightly starting at 6 PM.",
+    "source": "Visit San Jose",
+    "url": "https://www.sanjose.org/events/snowfall-circle",
+    "place": "Circle of Palms Plaza",
+    "address": "127 S Market St, San Jose, CA 95113",
+    "city": "San Jose",
+    "type": "community",
+    "format": "festival",
+    "seasonalTheme": "holiday",
+    "image": "https://www.sanjose.org/sites/default/files/styles/listing_detail_image/public/Untitled-1_5105A77E-B7EB-A015-91670E72F61B6A37_51060a48-f755-507c-ec3221eba5e59223.jpg.webp?itok=NvQewXy9",
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "Watch a winter light show with holiday music and snow flurries every 30 minutes at the Circle of Palms, nightly starting at 6 PM."
+  },
+  {
+    "id": "editorial-cdm-iceless-skating-2026",
+    "title": "Iceless Skating Rink",
+    "dateValue": "2026-11-21",
+    "endDateValue": "2027-01-10",
+    "description": "Glide and spin on the indoor iceless skating rink next to the TapeScape exhibition during museum hours. A winter experience for the whole family.",
+    "source": "Children's Discovery Museum of San Jose",
+    "url": "https://www.cdm.org/event/iceless-skating-rink/2026-11-29/",
+    "place": "Children's Discovery Museum of San Jose",
+    "address": "180 Woz Way, San Jose, CA 95110",
+    "city": "San Jose",
+    "type": "play",
+    "format": "seasonal-experience",
+    "seasonalTheme": "winter",
+    "ageLabel": "Family-friendly",
+    "ageSource": "Museum official event page",
+    "costStatus": "paid",
+    "costLabel": "博物馆门票，价格见详情",
+    "costSource": "Museum official ticketing page",
+    "costEvidence": "Buy Tickets",
+    "image": "https://www.cdm.org/wp-content/uploads/2026/11/sock-skating-banner.png",
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "Glide and spin on the indoor iceless skating rink next to the TapeScape exhibition during museum hours. A winter experience for the whole family."
+  },
+  {
+    "id": "editorial-sharks-ice-holiday-2026",
+    "title": "Holiday Ice",
+    "dateValue": "2026-11-22",
+    "endDateValue": "2027-01-03",
+    "description": "Enjoy special holiday public skating sessions with festive lights and music. Public session admission is $18 and skate rental is $9; check the official session calendar.",
+    "source": "Sharks Ice San Jose",
+    "url": "https://www.sharksiceatsanjose.com/public-skating/schedule/holiday-ice",
+    "place": "Sharks Ice at San Jose",
+    "address": "1500 South Tenth St, San Jose, CA 95112",
+    "city": "San Jose",
+    "type": "play",
+    "format": "seasonal-experience",
+    "seasonalTheme": "holiday",
+    "costStatus": "paid",
+    "costLabel": "$18；冰鞋租赁 $9",
+    "costSource": "Sharks Ice official holiday schedule",
+    "costEvidence": "Public session admission $18; skate rental $9",
+    "registrationStatus": "required",
+    "registrationSource": "Sharks Ice public skating schedule",
+    "registrationEvidence": "Pre-register for a session",
+    "image": "https://www.sharksiceatsanjose.com/assets/img/SharksIce_26-27_SanJoseHolidayIce-8.5x11-1-0b80e332ae.jpg",
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "Enjoy special holiday public skating sessions with festive lights and music. Public session admission is $18 and skate rental is $9; check the official session calendar."
+  },
+  {
+    "source": "East Bay Regional Park District",
+    "city": "Fremont",
+    "ageLabel": "All ages",
+    "ageSource": "East Bay Regional Park District official activity listing",
+    "registrationStatus": "not-required",
+    "registrationSource": "East Bay Regional Park District official activity listing",
+    "registrationEvidence": "Drop-in program",
+    "format": "program",
+    "place": "Coyote Hills Regional Park",
+    "address": "8000 Patterson Ranch Rd, Fremont, CA 94555",
+    "id": "editorial-ebparks-poppy-seed-balls-20270102",
+    "title": "Poppy Seed Balls",
+    "dateValue": "2027-01-02T11:00",
+    "endDateValue": "2027-01-02T12:00",
+    "description": "Make seed balls using soil, clay, water and California poppy seeds to plant at home. Meet at the Nectar Garden; no registration required.",
+    "url": "https://www.ebparks.org/events/poppy-seed-balls",
+    "type": "outdoor",
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "Make seed balls using soil, clay, water and California poppy seeds to plant at home. Meet at the Nectar Garden; no registration required."
+  },
+  {
+    "source": "East Bay Regional Park District",
+    "city": "Fremont",
+    "ageLabel": "All ages",
+    "ageSource": "East Bay Regional Park District official activity listing",
+    "registrationStatus": "not-required",
+    "registrationSource": "East Bay Regional Park District official activity listing",
+    "registrationEvidence": "Drop-in program",
+    "format": "program",
+    "place": "Ardenwood Historic Farm",
+    "address": "34600 Ardenwood Blvd, Fremont, CA 94555",
+    "costStatus": "paid",
+    "costLabel": "农场门票，价格见详情",
+    "costSource": "Ardenwood Historic Farm admission policy",
+    "costEvidence": "Farm admission applies",
+    "id": "editorial-ebparks-meet-chickens-20270102",
+    "title": "Meet the Chickens",
+    "dateValue": "2027-01-02T10:30",
+    "endDateValue": "2027-01-02T11:00",
+    "description": "Get to know the farm chickens and help give them a small snack in a drop-in farm program.",
+    "url": "https://www.ebparks.org/events/meet-chickens-96",
+    "type": "outdoor",
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "Get to know the farm chickens and help give them a small snack in a drop-in farm program."
+  },
+  {
+    "source": "East Bay Regional Park District",
+    "city": "Fremont",
+    "ageLabel": "All ages",
+    "ageSource": "East Bay Regional Park District official activity listing",
+    "registrationStatus": "not-required",
+    "registrationSource": "East Bay Regional Park District official activity listing",
+    "registrationEvidence": "Drop-in program",
+    "format": "program",
+    "place": "Ardenwood Historic Farm",
+    "address": "34600 Ardenwood Blvd, Fremont, CA 94555",
+    "costStatus": "paid",
+    "costLabel": "农场门票，价格见详情",
+    "costSource": "Ardenwood Historic Farm admission policy",
+    "costEvidence": "Farm admission applies",
+    "id": "editorial-ebparks-butter-20270102",
+    "title": "Old Fashioned Butter Makin'",
+    "dateValue": "2027-01-02T11:30",
+    "endDateValue": "2027-01-02T12:30",
+    "description": "Discover how butter was made in the past during this drop-in farm program.",
+    "url": "https://www.ebparks.org/events/old-fashioned-butter-makin-24",
+    "type": "learning",
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "Discover how butter was made in the past during this drop-in farm program."
+  },
+  {
+    "source": "East Bay Regional Park District",
+    "city": "Fremont",
+    "ageLabel": "All ages",
+    "ageSource": "East Bay Regional Park District official activity listing",
+    "registrationStatus": "not-required",
+    "registrationSource": "East Bay Regional Park District official activity listing",
+    "registrationEvidence": "Drop-in program",
+    "format": "program",
+    "place": "Ardenwood Historic Farm",
+    "address": "34600 Ardenwood Blvd, Fremont, CA 94555",
+    "costStatus": "paid",
+    "costLabel": "农场门票，价格见详情",
+    "costSource": "Ardenwood Historic Farm admission policy",
+    "costEvidence": "Farm admission applies",
+    "id": "editorial-ebparks-corn-mosaics-20270102",
+    "title": "Corn Mosaics",
+    "dateValue": "2027-01-02T13:30",
+    "endDateValue": "2027-01-02T14:30",
+    "description": "Turn freshly harvested flint corn into a creative craft. No registration required.",
+    "url": "https://www.ebparks.org/events/corn-mosaics-37",
+    "type": "arts",
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "Turn freshly harvested flint corn into a creative craft. No registration required."
+  },
+  {
+    "source": "East Bay Regional Park District",
+    "city": "Fremont",
+    "ageLabel": "All ages",
+    "ageSource": "East Bay Regional Park District official activity listing",
+    "registrationStatus": "not-required",
+    "registrationSource": "East Bay Regional Park District official activity listing",
+    "registrationEvidence": "Drop-in program",
+    "format": "program",
+    "place": "Coyote Hills Regional Park",
+    "address": "8000 Patterson Ranch Rd, Fremont, CA 94555",
+    "id": "editorial-ebparks-who-dung-it-20270103",
+    "title": "Who Dung It?",
+    "dateValue": "2027-01-03T10:00",
+    "endDateValue": "2027-01-03T11:00",
+    "description": "Take a half-mile walk to look for wildlife signs and learn what animals have been eating. Meet at the Visitor Center; no registration required.",
+    "url": "https://www.ebparks.org/events/who-dung-it-1",
+    "type": "outdoor",
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "Take a half-mile walk to look for wildlife signs and learn what animals have been eating. Meet at the Visitor Center; no registration required."
+  },
+  {
+    "id": "editorial-midpen-san-andreas-20270103",
+    "title": "San Andreas Fault Exploration Hike",
+    "dateValue": "2027-01-03T13:00",
+    "endDateValue": "2027-01-03T15:30",
+    "description": "Join docent naturalists on a leisurely 2.5-mile loop hike to explore the San Andreas Fault and learn about the geological forces that shape the Bay Area.",
+    "source": "Midpeninsula Regional Open Space District",
+    "url": "https://www.openspace.org/events/guided-activities/san-andreas-fault-exploration-hike-0",
+    "place": "Los Trancos Preserve",
+    "address": "Los Trancos Parking Area, Page Mill Road",
+    "city": "Los Altos Hills",
+    "type": "outdoor",
+    "format": "program",
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "Join docent naturalists on a leisurely 2.5-mile loop hike to explore the San Andreas Fault and learn about the geological forces that shape the Bay Area."
+  },
+  {
+    "id": "editorial-cantor-gallery-jane-20270102",
+    "title": "Gallery Conversations | JANE!",
+    "dateValue": "2027-01-02T14:00",
+    "endDateValue": "2027-01-03T15:00",
+    "description": "Join a museum guide for a spotlight tour of an object in the JANE! exhibition, followed by a conversation about the artwork. Public tours are free.",
+    "source": "Cantor Arts Center",
+    "url": "https://events.stanford.edu/event/copy-of-gallery-conversations-jane202627",
+    "place": "Cantor Arts Center",
+    "address": "328 Lomita Dr, Stanford, CA 94305",
+    "city": "Stanford",
+    "type": "museums",
+    "format": "program",
+    "costStatus": "free",
+    "costLabel": "免费",
+    "costSource": "Stanford official event page",
+    "costEvidence": "Public tours are free for all",
+    "image": "https://localist-images.azureedge.net/photos/53818823543672/square_300@2x/08fb138cdc2527c77f963e09fac6886eb26e58b3.jpg",
+    "sessions": [
+      {
+        "id": "editorial-cantor-gallery-jane-20270102-session",
+        "dateValue": "2027-01-02T14:00",
+        "endDateValue": "2027-01-02T15:00",
+        "url": "https://events.stanford.edu/event/copy-of-gallery-conversations-jane202627",
+        "place": "Cantor Arts Center",
+        "city": "Stanford"
+      },
+      {
+        "id": "editorial-cantor-gallery-jane-20270103-session",
+        "dateValue": "2027-01-03T14:00",
+        "endDateValue": "2027-01-03T15:00",
+        "url": "https://events.stanford.edu/event/copy-of-gallery-conversations-jane202627",
+        "place": "Cantor Arts Center",
+        "city": "Stanford"
+      }
+    ],
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "Join a museum guide for a spotlight tour of an object in the JANE! exhibition, followed by a conversation about the artwork. Public tours are free."
+  },
+  {
+    "id": "filoli-0ce504a215422600",
+    "title": "Holiday Daytime",
+    "dateValue": "2026-11-14T10:00",
+    "endDateValue": "2027-01-10T15:30",
+    "description": "Visit the decorated historic house and garden during the holidays. The Thistlewyck village and family farm are confirmed through January 2; check with Filoli about January 3 availability.",
+    "source": "Filoli Historic House & Garden",
+    "url": "https://filoli.org/whats-on/events/holiday-daytime/",
+    "place": "Filoli Historic House & Garden",
+    "address": "86 Cañada Rd, Woodside, CA",
+    "city": "Woodside, CA",
+    "type": "outdoor",
+    "format": "festival",
+    "ageLabel": "All ages",
+    "ageSource": "Filoli official Holiday Daytime page",
+    "costStatus": "paid",
+    "costLabel": "$40 起",
+    "costSource": "Filoli official Holiday Daytime page",
+    "costEvidence": "Tickets start at $40",
+    "registrationStatus": "required",
+    "registrationSource": "Filoli official Holiday Daytime page",
+    "registrationEvidence": "Reserve a Holiday Daytime Ticket",
+    "image": "https://filoli.org/media/psilcbxh/thistylewyck-2026.jpg",
+    "replaceExisting": true,
+    "replaceDateTime": true,
+    "seasonalTheme": "holiday",
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "Visit the decorated historic house and garden during the holidays. The Thistlewyck village and family farm are confirmed through January 2; check with Filoli about January 3 availability."
+  },
+  {
+    "id": "nhl-2026020663",
+    "title": "San Jose Sharks vs Toronto Maple Leafs",
+    "dateValue": "2027-01-02T16:00",
+    "endDateValue": "2027-01-02T20:00:00",
+    "description": "The Sharks host the Toronto Maple Leafs for Next Gen Game, with a Sharkie plush keychain giveaway and children helping present parts of the game.",
+    "source": "San Jose Sharks",
+    "url": "https://www.nhl.com/gamecenter/tor-vs-sjs/2027/01/02/2026020663",
+    "place": "SAP Center at San Jose",
+    "address": "525 W Santa Clara St, San Jose",
+    "city": "San Jose",
+    "type": "sports",
+    "format": "sports-game",
+    "image": "https://assets.nhle.com/share/matchup/20262027/TOR-SJS.png",
+    "replaceExisting": true,
+    "ageLabel": "Family-friendly",
+    "ageSource": "San Jose Sharks official Next Gen game announcement",
+    "verifiedAt": "2027-01-01T18:56:00Z",
+    "sourceDescriptionRaw": "The Sharks host the Toronto Maple Leafs for Next Gen Game, with a Sharkie plush keychain giveaway and children helping present parts of the game."
   }
 ]

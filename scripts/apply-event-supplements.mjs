@@ -11,6 +11,7 @@ const sourcesUrl = new URL('../data/sources.json', import.meta.url);
 // Manual supplements are intentionally reapplied after every canonical refresh so verified one-off events persist.
 
 const CATEGORY_META = Object.freeze({
+  sports: { icon: '⚽', color: '#dce7fa', tag: '体育与比赛' },
   outdoor: { icon: '🌿', color: '#d8eee0', tag: '户外自然' },
   arts: { icon: '🎨', color: '#ffd9bd', tag: '艺术与创作' },
   museums: { icon: '🏛️', color: '#ece5d8', tag: '博物馆与展览' },
@@ -230,6 +231,7 @@ export function mergeEventSupplements(events, supplements, { now = pacificNowVal
     : [];
   for (const item of supplements || []) {
     if (!item?.id || !item?.title || !item?.dateValue || !item?.url) continue;
+    if (item.replaceDateTime === true && !isStillActive(canonicalSupplement(item), now)) continue;
     // A verified parent festival can subsume a separately listed affiliate
     // activity. Match exact official URL, title AND occurrence day, not a
     // fuzzy title or venue; retain saved-event IDs but publish one card.

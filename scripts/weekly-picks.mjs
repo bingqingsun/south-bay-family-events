@@ -101,17 +101,20 @@ function score(event, friday) {
 
 // Quality and diversity gates are stronger than a fixed card count; sparse weekends may have five good picks.
 export function choosePicks(events, friday, { min = 5, max = 14 } = {}) {
+  const isLibrary = e => /library|bibliocommons/i.test([e.source,e.url].join(' '));
   const candidates = candidateEvents(events, friday).sort((a, b) =>
-    score(b, friday) - score(a, friday) ||
+    Number(isLibrary(a)) - Number(isLibrary(b)) || score(b, friday) - score(a, friday) ||
     String(a.dateValue).localeCompare(String(b.dateValue)) ||
     String(a.id).localeCompare(String(b.id))
   );
   const selected = [];
   const selectedIds = new Set();
   const sources = new Map(), cities = new Map(), topics = new Map();
+  let libraryCount = 0;
   for (const loose of [false, true]) {
     for (const event of candidates) {
       if (selectedIds.has(event.id) || selected.length >= max) continue;
+      if (isLibrary(event) && libraryCount >= 3 && (!loose || selected.length >= min)) continue;
       const source = event.source || event.place || '';
       const city = event.city || 'South Bay';
       const category = topic(event);
@@ -121,6 +124,7 @@ export function choosePicks(events, friday, { min = 5, max = 14 } = {}) {
       if (!loose && category === 'halloween' && (topics.get(category) || 0) >= 4) continue;
       if (!loose && category === 'culture' && (topics.get(category) || 0) >= 3) continue;
       selected.push(event);
+      if (isLibrary(event)) libraryCount++;
       selectedIds.add(event.id);
       sources.set(source, (sources.get(source) || 0) + 1);
       cities.set(city, (cities.get(city) || 0) + 1);

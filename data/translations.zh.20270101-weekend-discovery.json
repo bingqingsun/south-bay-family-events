@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "locale": "zh-Hans",
+  "note": "Verified Jan 2–3 activity discovery, extended festival and cross-year date repair",
+  "entries": [
+    {
+      "id": "editorial-sj-holiday-lights-2026",
+      "title": "2026 San Jose 假日灯光节",
+      "description": "到 Discovery Meadow 探索沉浸式户外灯光节，欣赏主题灯光世界、巨型装饰、发光动物与奇幻海洋生物。灯光节已延长至 2027 年一月 3 日。",
+      "sourceFingerprint": "62c56f315fff118b288650a5a2f625864379afbe94f42505a4d6457bbb441625",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "filoli-0ce504a215422600",
+      "title": "节日白天游园",
+      "description": "节日期间参观装饰一新的历史宅邸和花园。Thistlewyck 精灵村和亲子农场确认开放至一月 2 日；一月 3 日开放情况请向 Filoli 确认。",
+      "sourceFingerprint": "72499352c0a9fd1f0d28182011c03d6bc458a787c2c475c8c8eb65e4960311d3",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "editorial-cdm-iceless-skating-2026",
+      "title": "室内无冰滑冰体验",
+      "description": "博物馆开放期间，在 TapeScape 展览旁的室内无冰滑冰场体验滑行与旋转，全家一起感受冬日乐趣。",
+      "sourceFingerprint": "3cd5f704ab9fa379bbdaffd97c56d0a5e53628a6a1a5c08a430688a64afdac98",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "editorial-sharks-ice-holiday-2026",
+      "title": "Holiday Ice 节日主题滑冰",
+      "description": "在节日灯光和音乐中体验主题公共滑冰。入场 $18，冰鞋租赁 $9；具体场次请查询官方日程。",
+      "sourceFingerprint": "16e87e9f78b1110bdd235c43bb3d6f3f305912d68a99e962951930ce1c48f1f0",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "editorial-snowfall-circle-2026",
+      "title": "Circle of Palms 冬日飘雪灯光秀",
+      "description": "每晚 6 点起，在 Circle of Palms 欣赏节日音乐、灯光秀和每隔 30 分钟的飘雪。",
+      "sourceFingerprint": "59fc55bec282389fa52ce204a3ecd6f74ec83d1e6c0a20e6a2af60211fe278aa",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "editorial-ebparks-meet-chickens-20270102",
+      "title": "认识农场小鸡",
+      "description": "在农场活动中认识小鸡，并给它们喂一点小零食。",
+      "sourceFingerprint": "3991d6e131be66b803081ae9c115ad6363abd1a2450d181f0e929dc0e8330880",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "editorial-ebparks-poppy-seed-balls-20270102",
+      "title": "制作加州罂粟花种子球",
+      "description": "用土壤、黏土、水和加州罂粟花种子制作可以带回家种植的种子球。在 Nectar Garden 集合，无需报名。",
+      "sourceFingerprint": "a2b273bab004c8af8f0cbb1c64664efa233882cf9371ad1923d1626fe88cb223",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "editorial-ebparks-butter-20270102",
+      "title": "传统黄油制作",
+      "description": "参加农场体验，了解过去人们是如何制作黄油的。",
+      "sourceFingerprint": "a9742c884a47c3fdecf6ec56332ee73089bcf9a8bae4aa18a7e62c8199211af7",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "editorial-ebparks-corn-mosaics-20270102",
+      "title": "玉米粒马赛克手工",
+      "description": "把刚收获的硬粒玉米变成创意手工作品，无需报名。",
+      "sourceFingerprint": "11e8f311cd9f38bc4304731bc9836aad62f13224a7245cb7234e542ce76030e5",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "editorial-cantor-gallery-jane-20270102",
+      "title": "JANE! 艺术展览导览",
+      "description": "在博物馆导览员带领下欣赏 JANE! 展览中的一件展品，并参与艺术讨论。公众导览免费。",
+      "sourceFingerprint": "4c24d8419aba1f1c463bffc9134bc2aa221b75ef363ea329e7a12f2914c9e7e5",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "nhl-2026020663",
+      "title": "圣何塞鲨鱼队 vs 多伦多枫叶队｜Next Gen 亲子主题赛",
+      "description": "鲨鱼队主场迎战多伦多枫叶队，举办 Next Gen 亲子主题赛，有 Sharkie 毛绒钥匙扣赠品，并邀请孩子参与现场部分赛事呈现。",
+      "sourceFingerprint": "1399b82015aed7c7aa6bf411583b676d59e49645491f9bbf2b92ca1e37501068",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "editorial-ebparks-who-dung-it-20270103",
+      "title": "野生动物自然侦探",
+      "description": "沿小径步行半英里寻找野生动物的痕迹，了解它们吃了什么。在游客中心集合，无需报名。",
+      "sourceFingerprint": "497dd4f84c383b2d7ca7b997b430e8f07ff27b680a847a23bc83b7b27ea83fec",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    },
+    {
+      "id": "editorial-midpen-san-andreas-20270103",
+      "title": "圣安德烈亚斯断层探索徒步",
+      "description": "跟随自然向导，沿 2.5 英里环线轻松徒步，探索圣安德烈亚斯断层并了解塑造湾区地貌的地质力量。",
+      "sourceFingerprint": "bcdbb72820a258176e5a3a55532bf45d3e7cce0d2fe4dce607f9b36b582c064e",
+      "status": "approved",
+      "translationSource": "editorial-assistant-reviewed",
+      "reviewedAt": "2027-01-01T18:56:00Z",
+      "override": true
+    }
+  ]
+}
