@@ -163,7 +163,8 @@
     "city": "Stanford",
     "venueSearch": "Cantor Arts Center",
     "venuePattern": "Cantor Arts Center",
-    "days": 365
+    "days": 365,
+    "publicTourPattern": "^Gallery Conversations\\s*\\|"
   },
   {
     "id": "stanford-bing-nursery-school",
@@ -180,7 +181,9 @@
   {
     "name": "Happy Hollow Park & Zoo",
     "domain": "happyhollow.org",
-    "linkHosts": ["anc.apm.activecommunities.com"],
+    "linkHosts": [
+      "anc.apm.activecommunities.com"
+    ],
     "landingUrl": "https://happyhollow.org/learn/hh-experience-programs/",
     "method": "happyhollow",
     "feedUrl": "https://happyhollow.org/events/",
@@ -768,7 +771,9 @@
   {
     "name": "365 Night Market",
     "domain": "365nightmarket.com",
-    "linkHosts": ["www.eventbrite.com"],
+    "linkHosts": [
+      "www.eventbrite.com"
+    ],
     "landingUrl": "https://www.365nightmarket.com/events",
     "method": "wix-events",
     "feedUrl": "https://www.365nightmarket.com/",
@@ -787,7 +792,9 @@
   {
     "name": "Chinese Performing Arts of America",
     "domain": "cpaasv.org",
-    "linkHosts": ["www.sanjose.org"],
+    "linkHosts": [
+      "www.sanjose.org"
+    ],
     "landingUrl": "https://www.cpaasv.org/events",
     "method": "squarespace-events",
     "feedUrl": "https://www.cpaasv.org/events",
@@ -1716,11 +1723,11 @@
   {
     "id": "san-jose-holiday-lights",
     "name": "San Jose Holiday Lights",
-    "domain": "sjhl.us",
+    "domain": "sanjoseholidaylights.com",
     "method": "annual-festival",
-    "feedUrl": "https://www.sjhl.us/tickets",
+    "feedUrl": "https://www.sanjoseholidaylights.com/tickets",
     "landingUrl": "https://www.sjhl.us/tickets",
-    "datePattern": "November\\s+\\d{1,2},?\\s+20\\d{2}",
+    "datePattern": "((?:November|Nov)\\.?\\s+\\d{1,2},?\\s+20\\d{2}\\s*(?:-|–|—|to|through)\\s*(?:January|Jan)\\.?\\s+\\d{1,2},?\\s+20\\d{2})",
     "title": "San Jose Holiday Lights",
     "place": "Discovery Meadow",
     "address": "330 W San Carlos St, San Jose, CA 95110",
@@ -1728,7 +1735,12 @@
     "ageText": "Family-friendly holiday lights",
     "description": "Explore an immersive family holiday light display in Discovery Meadow with themed worlds, glowing sculptures and seasonal decorations.",
     "format": "festival",
-    "linkPolicy": "first_party_detail"
+    "linkPolicy": "first_party_detail",
+    "linkHosts": [
+      "sjhl.us",
+      "sanjoseholidaylights.com",
+      "www.sanjoseholidaylights.com"
+    ]
   },
   {
     "id": "los-altos-holiday-stroll",
@@ -1917,5 +1929,74 @@
     "domain": "aclibrary.bibliocommons.com",
     "landingUrl": "https://aclibrary.bibliocommons.com/v2/events",
     "query": "Fremont library kids family special programs"
+  },
+  {
+    "id": "ebparks-ardenwood-programs",
+    "name": "East Bay Regional Park District · Ardenwood",
+    "method": "ebparks",
+    "domain": "ebparks.org",
+    "feedUrl": "https://www.ebparks.org/calendar?park=499",
+    "landingUrl": "https://www.ebparks.org/parks/ardenwood",
+    "place": "Ardenwood Historic Farm",
+    "address": "34600 Ardenwood Blvd, Fremont, CA 94555",
+    "city": "Fremont",
+    "maxPages": 10,
+    "linkHosts": [
+      "apm.activecommunities.com",
+      "anc.apm.activecommunities.com"
+    ]
+  },
+  {
+    "id": "ebparks-coyote-hills-programs",
+    "name": "East Bay Regional Park District · Coyote Hills",
+    "method": "ebparks",
+    "domain": "ebparks.org",
+    "feedUrl": "https://www.ebparks.org/calendar?park=327",
+    "landingUrl": "https://www.ebparks.org/parks/coyote-hills",
+    "place": "Coyote Hills Regional Park",
+    "address": "8000 Patterson Ranch Rd, Fremont, CA 94555",
+    "city": "Fremont",
+    "maxPages": 10,
+    "linkHosts": [
+      "apm.activecommunities.com",
+      "anc.apm.activecommunities.com"
+    ]
+  },
+  {
+    "id": "cdm-family-calendar",
+    "name": "Children's Discovery Museum of San Jose",
+    "method": "tribe",
+    "domain": "cdm.org",
+    "feedUrl": "https://www.cdm.org/wp-json/tribe/events/v1/events?per_page=50",
+    "landingUrl": "https://www.cdm.org/calendar/",
+    "familyPattern": "family|families|children|kids|all ages|iceless skating|winter fun|special celebration|festival",
+    "discoveryDays": 90,
+    "city": "San Jose"
+  },
+  {
+    "id": "sharks-ice-holiday",
+    "name": "Sharks Ice San Jose",
+    "method": "annual-festival",
+    "domain": "sharksiceatsanjose.com",
+    "feedUrl": "https://www.sharksiceatsanjose.com/public-skating/schedule",
+    "landingUrl": "https://www.sharksiceatsanjose.com/public-skating/schedule/holiday-ice",
+    "title": "Holiday Ice",
+    "description": "Enjoy public skating sessions with festive lights and holiday music.",
+    "format": "seasonal-experience",
+    "ageText": "family",
+    "place": "Sharks Ice at San Jose",
+    "address": "1500 South Tenth St, San Jose, CA 95112",
+    "city": "San Jose",
+    "datePattern": "Holiday Ice from\\s+((?:November|Nov)\\.?\\s+\\d{1,2}(?:,?\\s+20\\d{2})?\\s*(?:-|–|—|to|through)\\s*(?:January|Jan)\\.?\\s+\\d{1,2}(?:,?\\s+20\\d{2})?)",
+    "seasonYearPattern": "SharksIce_(\\d{2})-(\\d{2})_(?:HolidayIce|SanJoseHolidayIce)"
+  },
+  {
+    "id": "midpen-educational-hikes",
+    "name": "Midpeninsula Regional Open Space District · Educational Hikes",
+    "method": "midpen",
+    "domain": "openspace.org",
+    "feedUrl": "https://www.openspace.org/get-involved/events-activities",
+    "titlePattern": "\\b(?:San Andreas Fault Exploration|family|kids|children|nature discovery)\\b",
+    "familyClassification": false
   }
 ]

@@ -43,3 +43,13 @@ assert.deepEqual(boundedWindow, {
 });
 
 console.log('event lifecycle tests passed');
+
+const { explicitOfficialDateRange } = await import('./lib/event-lifecycle.mjs');
+assert.deepEqual(explicitOfficialDateRange('Nov 14th 2026 – Jan 10th 2027'), {startDateValue:'2026-11-14',endDateValue:'2027-01-10'});
+assert.deepEqual(explicitOfficialDateRange('November 14 - January 10, 2027'), {startDateValue:'2026-11-14',endDateValue:'2027-01-10'});
+assert.deepEqual(explicitOfficialDateRange('Nov 13, 2026 – Jan 3, 2027'), {startDateValue:'2026-11-13',endDateValue:'2027-01-03'});
+assert.deepEqual(explicitOfficialDateRange('January 2–3, 2027'), {startDateValue:'2027-01-02',endDateValue:'2027-01-03'});
+assert.deepEqual(explicitOfficialDateRange('Nov 14 - Jan 3'), {startDateValue:'',endDateValue:''});
+assert.deepEqual(explicitOfficialDateRange('February 30, 2027 - March 1, 2027'), {startDateValue:'',endDateValue:''});
+
+await import('./ebparks-calendar.test.mjs');

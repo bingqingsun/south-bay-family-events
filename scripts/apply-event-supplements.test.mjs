@@ -167,6 +167,9 @@ assert.equal(curatedOverride.events[0].imageProvenance.source, 'curated-manual')
   const dataRoot = new URL('../data/', import.meta.url);
   const supplements = JSON.parse(await readFile(new URL('event-supplements.json', dataRoot), 'utf8'));
   const catalog = JSON.parse(await readFile(new URL('translations.zh.weekend-20261114.json', dataRoot), 'utf8'));
+  const latest = JSON.parse(await readFile(new URL('translations.zh.20270101-weekend-discovery.json', dataRoot), 'utf8'));
+  // The organizer extended Holiday Lights after this original November review.
+  catalog.entries = catalog.entries.map(e => latest.entries.find(x => x.id === e.id) || e);
   const expectedIds = [
     'editorial-sj-holiday-lights-2026',
     'editorial-los-altos-holiday-stroll-20261113',
@@ -290,4 +293,16 @@ assert(renamedTurkey[0].legacyIds.includes('editorial-turkey'));
   assert.ok(result.find(event => event.id === parent.id).legacyIds.includes(child.id));
   assert.ok(result.some(event => event.id === other.id));
   assert.equal(mergeEventSupplements(result, [parent], { now }).length, 2);
+}
+
+// A date correction for one season must never overwrite the next year's
+// official occurrence after that reviewed season ends.
+{
+  const url='https://organizer.example/holiday';
+  const live={id:'new-season',title:'Holiday Event',dateValue:'2027-11-14',endDateValue:'2028-01-10',url,description:'Current season'};
+  const prior={id:'old-season',title:'Holiday Event',dateValue:'2026-11-14',endDateValue:'2027-01-10',url,description:'Last season',replaceExisting:true,replaceDateTime:true};
+  const events=mergeEventSupplements([live],[prior],{now:'2027-11-01T00:00:00'});
+  assert.equal(events.length,1);
+  assert.equal(events[0].dateValue,live.dateValue);
+  assert.equal(events[0].description,live.description);
 }

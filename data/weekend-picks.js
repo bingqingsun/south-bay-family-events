@@ -4,9 +4,9 @@ window.SBFF_WEEKEND_PICKS = {
   "weekendEnd": "2027-01-03",
   "status": "published",
   "publishedAt": "2026-12-28T14:28:57.851Z",
-  "updatedAt": "2026-12-28T14:28:57.851Z",
-  "intro": "9 curated South Bay family activities for Jan 1–Jan 3, selected from verified organizer listings.",
-  "introZh": "精选 1月1日周五–1月3日周日 9 个南湾亲子活动，活动信息来自主办方官方渠道。",
+  "updatedAt": "2027-01-01T18:56:00Z",
+  "intro": "14 curated South Bay family activities for Jan 1–Jan 3, selected from verified organizer listings.",
+  "introZh": "精选 1月1日周五–1月3日周日 14 个南湾亲子活动，活动信息来自主办方官方渠道。",
   "picks": [
     {
       "eventRef": {
@@ -17,8 +17,8 @@ window.SBFF_WEEKEND_PICKS = {
       },
       "label": "Community Favorite",
       "labelZh": "社区亲子精选",
-      "whyWePicked": "Explore a forest of decorated Christmas trees and animated holiday displays, watch live entertainment, and meet Santa for a family photo.",
-      "whyWePickedZh": "探索由装饰圣诞树和动态节日装置组成的节日森林，欣赏现场演出，并与圣诞老人拍张全家福。"
+      "whyWePicked": "Walk among community-decorated Christmas trees and illuminated holiday displays on the final weekend of the festival.",
+      "whyWePickedZh": "趁节日最后一个周末，欣赏社区装饰的圣诞树和节日灯光布景。"
     },
     {
       "eventRef": {
@@ -34,18 +34,6 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "cupertino-96e7bace8cdc3480",
-        "title": "Baer Blacksmith Shop Demonstrations",
-        "url": "https://www.cupertino.gov/Parks-Recreation/Events/McClellan-Events/Baer-Blacksmith-Shop-Demonstrations",
-        "dateValue": "2027-01-01"
-      },
-      "label": "Hands-on Learning Pick",
-      "labelZh": "探索学习精选",
-      "whyWePicked": "Visit the historic Baer Blacksmith Shop at McClellan Ranch Preserve to watch a blacksmith demonstrate the forge and learn about the craft and early Cupertino history.",
-      "whyWePickedZh": "到 McClellan Ranch Preserve 的历史铁匠铺看铁匠生火开炉、现场打铁，了解铁匠手艺和 Cupertino 的早期历史。"
-    },
-    {
-      "eventRef": {
         "id": "nhl-2026020653",
         "title": "San Jose Sharks vs Philadelphia Flyers",
         "url": "https://www.nhl.com/gamecenter/phi-vs-sjs/2027/01/01/2026020653",
@@ -58,63 +46,135 @@ window.SBFF_WEEKEND_PICKS = {
     },
     {
       "eventRef": {
-        "id": "series-9394871cfab68802",
-        "title": "Reading To Children",
-        "url": "https://sjpl.bibliocommons.com/events/6b174bd6a2cc91003a54c4b8",
-        "dateValue": "2027-01-02T10:15"
+        "id": "filoli-0ce504a215422600",
+        "title": "Holiday Daytime",
+        "url": "https://filoli.org/whats-on/events/holiday-daytime/",
+        "dateValue": "2027-01-02"
       },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "Throughout this 30-minute session, our trained volunteer or a staff member of the library will not only read to your kids but also engage with them using music, felts and finger plays.",
-      "whyWePickedZh": "在这场 30 分钟的活动中，受过培训的志愿者或图书馆工作人员不仅会给孩子读故事，还会通过音乐、毛毡教具和手指游戏与他们互动。参加活动有助于培养孩子的想象力以及对书籍和阅读的热爱。活动在儿童区举行。"
+      "label": "Outdoor Adventure Pick",
+      "labelZh": "户外探索精选",
+      "whyWePicked": "Visit the decorated historic house and garden during the holidays. The Thistlewyck village and family farm are confirmed through January 2; check with Filoli about January 3 availability.",
+      "whyWePickedZh": "节日期间参观装饰一新的历史宅邸和花园。Thistlewyck 精灵村和亲子农场确认开放至一月 2 日；一月 3 日开放情况请向 Filoli 确认。"
     },
     {
       "eventRef": {
-        "id": "rss-6a405c29c52cdc3600ed5ad8",
-        "title": "Bollywood Dance",
-        "url": "https://sjpl.bibliocommons.com/events/6a405c29c52cdc3600ed5ad8",
-        "dateValue": "2027-01-02T12:00"
+        "id": "editorial-sharks-ice-holiday-2026",
+        "title": "Holiday Ice",
+        "url": "https://www.sharksiceatsanjose.com/public-skating/schedule/holiday-ice",
+        "dateValue": "2027-01-02"
       },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "This family-friendly event is open to all ages.Get ready to move to the rhythm, learn some new dance moves, and immerse yourself in the energetic world of Bollywood.",
-      "whyWePickedZh": "这项适合全家参加的活动向所有年龄段开放。跟随节奏舞动，学习新的舞蹈动作，感受充满活力的宝莱坞舞蹈世界。"
+      "label": "Winter Fun Pick",
+      "labelZh": "冬日玩乐精选",
+      "whyWePicked": "Enjoy special holiday public skating sessions with festive lights and music. Public session admission is $18 and skate rental is $9; check the official session calendar.",
+      "whyWePickedZh": "在节日灯光和音乐中体验主题公共滑冰。入场 $18，冰鞋租赁 $9；具体场次请查询官方日程。"
     },
     {
       "eventRef": {
-        "id": "rss-6b075f4f614b8b0045fa4781",
-        "title": "Board Game Day at Saratoga Library",
-        "url": "https://sccl.bibliocommons.com/events/6b075f4f614b8b0045fa4781",
-        "dateValue": "2027-01-02T14:00"
+        "id": "editorial-cdm-iceless-skating-2026",
+        "title": "Iceless Skating Rink",
+        "url": "https://www.cdm.org/event/iceless-skating-rink/2026-11-29/",
+        "dateValue": "2027-01-02"
       },
-      "label": "Community Favorite",
-      "labelZh": "社区亲子精选",
-      "whyWePicked": "Join us for a fun family game day at the Saratoga Library.",
-      "whyWePickedZh": "带上家人到 Saratoga 图书馆一起玩桌游。"
+      "label": "Winter Fun Pick",
+      "labelZh": "冬日玩乐精选",
+      "whyWePicked": "Glide and spin on the indoor iceless skating rink next to the TapeScape exhibition during museum hours. A winter experience for the whole family.",
+      "whyWePickedZh": "博物馆开放期间，在 TapeScape 展览旁的室内无冰滑冰场体验滑行与旋转，全家一起感受冬日乐趣。"
     },
     {
       "eventRef": {
-        "id": "rss-6b1336fdd1d542002ccb79e3",
-        "title": "Vision Boards for 2027 /  Tableros de sueños y metas",
-        "url": "https://sccl.bibliocommons.com/events/6b1336fdd1d542002ccb79e3",
-        "dateValue": "2027-01-02T14:00"
+        "id": "editorial-sj-holiday-lights-2026",
+        "title": "San Jose Holiday Lights 2026",
+        "url": "https://www.sjhl.us/tickets",
+        "dateValue": "2027-01-02"
       },
-      "label": "Creative Arts Pick",
-      "labelZh": "艺术体验精选",
-      "whyWePicked": "You can focus on finance, career, health, or a mix of these or others goals.\\nJoin us and create a personal collage of images and words that represent all that you hope to accomplish in 2027.",
-      "whyWePickedZh": "用图片和文字做一张个人愿景板，展现你在 2027 年想实现的目标。主题可以是理财、职业、健康，也可以结合不同目标。"
+      "label": "Seasonal Pick",
+      "labelZh": "节日精选",
+      "whyWePicked": "Explore an immersive outdoor holiday lights experience at Discovery Meadow with themed illuminated worlds, giant decorations, glowing animals and fantasy sea creatures. The festival has been extended through January 3, 2027.",
+      "whyWePickedZh": "到 Discovery Meadow 探索沉浸式户外灯光节，欣赏主题灯光世界、巨型装饰、发光动物与奇幻海洋生物。灯光节已延长至 2027 年一月 3 日。"
     },
     {
       "eventRef": {
-        "id": "nhl-2026020663",
-        "title": "San Jose Sharks vs Toronto Maple Leafs",
-        "url": "https://www.nhl.com/gamecenter/tor-vs-sjs/2027/01/02/2026020663",
-        "dateValue": "2027-01-02T16:00"
+        "id": "editorial-snowfall-circle-2026",
+        "title": "Snowfall on the Circle",
+        "url": "https://www.sanjose.org/events/snowfall-circle",
+        "dateValue": "2027-01-02"
+      },
+      "label": "Seasonal Pick",
+      "labelZh": "节日精选",
+      "whyWePicked": "Watch a winter light show with holiday music and snow flurries every 30 minutes at the Circle of Palms, nightly starting at 6 PM.",
+      "whyWePickedZh": "每晚 6 点起，在 Circle of Palms 欣赏节日音乐、灯光秀和每隔 30 分钟的飘雪。"
+    },
+    {
+      "eventRef": {
+        "id": "series-3d8952dad6fc6681",
+        "title": "The Physics Show",
+        "url": "https://www.foothill.edu/physics/index.html",
+        "dateValue": "2027-01-02T10:00"
+      },
+      "label": "Family Show Pick",
+      "labelZh": "亲子演出精选",
+      "whyWePicked": "Experience the wildly popular Foothill College Physics Show, where exciting demonstrations bring physics concepts to life.",
+      "whyWePickedZh": "观看深受欢迎的 Foothill College 物理秀，通过精彩演示了解物理概念如何在现实中呈现。"
+    },
+    {
+      "eventRef": {
+        "id": "editorial-ebparks-poppy-seed-balls-20270102",
+        "title": "Poppy Seed Balls",
+        "url": "https://www.ebparks.org/events/poppy-seed-balls",
+        "dateValue": "2027-01-02T11:00"
+      },
+      "label": "Outdoor Adventure Pick",
+      "labelZh": "户外探索精选",
+      "whyWePicked": "Make seed balls using soil, clay, water and California poppy seeds to plant at home. Meet at the Nectar Garden; no registration required.",
+      "whyWePickedZh": "用土壤、黏土、水和加州罂粟花种子制作可以带回家种植的种子球。在 Nectar Garden 集合，无需报名。"
+    },
+    {
+      "eventRef": {
+        "id": "barracuda-54803",
+        "title": "San Jose Barracuda vs Eagles",
+        "url": "https://sjbarracuda.com/schedule",
+        "dateValue": "2027-01-02T13:00:00-08:00"
       },
       "label": "Live Sports Pick",
       "labelZh": "现场体育精选",
-      "whyWePicked": "Official San Jose Sharks home game against Toronto Maple Leafs at SAP Center at San Jose.",
-      "whyWePickedZh": "San Jose Sharks 在 SAP Center at San Jose 主场迎战 Toronto Maple Leafs。"
+      "whyWePicked": "Official San Jose Barracuda home game against Eagles at Tech CU Arena. Featured promotion: Jurassic World; Frenzy's Birthday Celebration; Giveaway: Frenzy stuffed animal (first 2,000 fans).",
+      "whyWePickedZh": "San Jose Barracuda 在 Tech CU Arena 主场迎战 Eagles。特别活动包括 Jurassic World、Frenzy 的生日庆祝，以及向前 2,000 名球迷赠送 Frenzy 毛绒玩偶。"
+    },
+    {
+      "eventRef": {
+        "id": "editorial-ebparks-who-dung-it-20270103",
+        "title": "Who Dung It?",
+        "url": "https://www.ebparks.org/events/who-dung-it-1",
+        "dateValue": "2027-01-03T10:00"
+      },
+      "label": "Outdoor Adventure Pick",
+      "labelZh": "户外探索精选",
+      "whyWePicked": "Take a half-mile walk to look for wildlife signs and learn what animals have been eating. Meet at the Visitor Center; no registration required.",
+      "whyWePickedZh": "沿小径步行半英里寻找野生动物的痕迹，了解它们吃了什么。在游客中心集合，无需报名。"
+    },
+    {
+      "eventRef": {
+        "id": "calendar-10017595",
+        "title": "Glider Discovery",
+        "url": "https://www.hiller.org/event/glider-discovery-4/2027-01-03/",
+        "dateValue": "2027-01-03T11:00:00"
+      },
+      "label": "Seasonal Pick",
+      "labelZh": "节日精选",
+      "whyWePicked": "Discover the world of flight in a special outdoor family event!",
+      "whyWePickedZh": "在特别的户外亲子活动中探索飞行世界！"
+    },
+    {
+      "eventRef": {
+        "id": "editorial-midpen-san-andreas-20270103",
+        "title": "San Andreas Fault Exploration Hike",
+        "url": "https://www.openspace.org/events/guided-activities/san-andreas-fault-exploration-hike-0",
+        "dateValue": "2027-01-03T13:00"
+      },
+      "label": "Outdoor Adventure Pick",
+      "labelZh": "户外探索精选",
+      "whyWePicked": "Join docent naturalists on a leisurely 2.5-mile loop hike to explore the San Andreas Fault and learn about the geological forces that shape the Bay Area.",
+      "whyWePickedZh": "跟随自然向导，沿 2.5 英里环线轻松徒步，探索圣安德烈亚斯断层并了解塑造湾区地貌的地质力量。"
     }
   ]
 };

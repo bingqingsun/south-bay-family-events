@@ -117,3 +117,10 @@ assert.match(configYaml, /REFRESH_REPOSITORY:/, 'Catch-up must verify source rep
 assert.match(configYaml, /Outside the Monday\/early-Tuesday publication window/,
   'Refresh-triggered backfill must be limited to the publication window');
 console.log('Weekly Picks automation tests passed');
+
+// Multiple branches of multiple library systems still share one editorial
+// budget; non-library opportunities remain discoverable.
+const libEvents=Array.from({length:10},(_,i)=>({...events[i],id:'lib-'+i,source:'Library '+i,url:'https://library.example/event/'+i}));
+const diversified=choosePicks([...libEvents,...events.slice(0,6)],'2026-10-30');
+assert.equal(diversified.filter(e=>e.id.startsWith('lib-')).length,3);
+assert.equal(diversified.filter(e=>e.id.startsWith('verified-')).length,6);
