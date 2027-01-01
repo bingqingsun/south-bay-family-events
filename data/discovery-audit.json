@@ -80,8 +80,8 @@
       "method": "filoli",
       "feedUrl": "https://filoli.org/whats-on/events/",
       "status": "ok",
-      "next60Days": 10,
-      "next90Days": 10
+      "next60Days": 11,
+      "next90Days": 11
     },
     {
       "source": "Montalvo Arts Center",
@@ -295,10 +295,22 @@
       "url": "https://www.sjhl.us/tickets"
     },
     {
+      "title": "Holiday Daytime",
+      "dateValue": "2026-11-14T10:00",
+      "registrationStatus": "required",
+      "url": "https://filoli.org/whats-on/events/holiday-daytime/"
+    },
+    {
       "title": "Holiday Lights",
       "dateValue": "2026-11-14T16:00:00",
       "registrationStatus": "required",
       "url": "https://filoli.org/whats-on/events/holiday-lights/"
+    },
+    {
+      "title": "Holiday Ice",
+      "dateValue": "2026-11-22",
+      "registrationStatus": "required",
+      "url": "https://www.sharksiceatsanjose.com/public-skating/schedule/holiday-ice"
     },
     {
       "title": "Wild Science: Hidden Barnyard",
@@ -588,12 +600,22 @@
     {
       "kind": "ticket-review",
       "source": "San Jose Holiday Lights 2026",
-      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified 52 days ago."
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sjhl.us/tickets). Last verified -1 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Holiday Daytime",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-daytime/). Last verified -1 days ago."
     },
     {
       "kind": "ticket-review",
       "source": "Holiday Lights",
       "detail": "Paid registration; confirm remaining tickets on the official page (https://filoli.org/whats-on/events/holiday-lights/). Last verified 52 days ago."
+    },
+    {
+      "kind": "ticket-review",
+      "source": "Holiday Ice",
+      "detail": "Paid registration; confirm remaining tickets on the official page (https://www.sharksiceatsanjose.com/public-skating/schedule/holiday-ice). Last verified -1 days ago."
     },
     {
       "kind": "ticket-review",
