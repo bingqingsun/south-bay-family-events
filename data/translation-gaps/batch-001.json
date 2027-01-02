@@ -1,8 +1,8 @@
 {
   "version": 1,
   "locale": "zh-Hans",
-  "generatedAt": "2027-01-01T19:27:30.791Z",
-  "generatedForDate": "2027-01-01",
+  "generatedAt": "2027-01-02T13:55:06.566Z",
+  "generatedForDate": "2027-01-02",
   "batch": 1,
   "totalBatches": 1,
   "entries": [
@@ -150,19 +150,6 @@
       "priorDescriptionZh": ""
     },
     {
-      "id": "rss-6a8c92252dac6e0037215557",
-      "dateValue": "2027-01-13T17:00",
-      "endDateValue": "2027-01-13T18:30",
-      "title": "Joyce Ellington Teens Reach Meeting",
-      "description": "Our in-person meet up plans: Teen Volunteer Opportunities SJPL Teen Programs Games & Activities Snacks Guest Speakers (occasionally) Bring a friend, and learn more about what to expect with volunteering this year.",
-      "source": "San José Public Library",
-      "sourceUrl": "https://sjpl.bibliocommons.com/events/6a8c92252dac6e0037215557",
-      "status": "missing",
-      "sourceFingerprint": "70dca49e28d9c5f3033f770a54edf75b1ad2e5aec288fa68033f3bb64772b19b",
-      "priorTitleZh": "",
-      "priorDescriptionZh": ""
-    },
-    {
       "id": "rss-6b170eb3821b6e002c10a309",
       "dateValue": "2027-01-13T17:00",
       "endDateValue": "2027-01-13T18:00",
@@ -267,6 +254,19 @@
       "priorDescriptionZh": ""
     },
     {
+      "id": "lahm-9dd1baa1e46d9893",
+      "dateValue": "2027-01-20T17:30",
+      "endDateValue": "2027-01-20T19:00:00",
+      "title": "A Local History of Housing",
+      "description": "Stanford Professor Michael Kahan and local non-profit The United Effort Organization will explore how decades of housing policies have shaped the development of local communities, and share local stories of how this history impacts individuals struggling to find housing today.",
+      "source": "Los Altos History Museum",
+      "sourceUrl": "https://www.losaltoshistory.org/events/a-local-history-of-housing/",
+      "status": "missing",
+      "sourceFingerprint": "c39718581e022ded87d79557621382755caf85eb97eefcfa268beabf4fce6d84",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
       "id": "rss-6b2c4aacee7fa0750ba30820",
       "dateValue": "2027-02-04T15:30",
       "endDateValue": "2027-02-04T16:30",
@@ -321,7 +321,7 @@
     {
       "id": "rss-6b36e206f0f466a81125c282",
       "dateValue": "2027-02-09T16:00",
-      "endDateValue": "2027-02-09T17:00",
+      "endDateValue": "2027-02-09T17:00:00",
       "title": "Silicon Valley Reads 2027: DIY Bath Bomb",
       "description": "Join us at Saratoga Library to celebrate our mind, body and beyond by creating your own bath bomb!",
       "source": "Santa Clara County Library District",
@@ -330,45 +330,6 @@
       "sourceFingerprint": "430aa1e05f66c1ebcd146b79e09c1b9e5ceaf7f6bd30be455de1945349f420ce",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b1c7f453b82b33b66204d2a",
-      "dateValue": "2027-02-09T18:30",
-      "endDateValue": "2027-02-09T20:00",
-      "title": "Family Fun Night: Valentine Card Making",
-      "description": "Drop in for an evening of exploration and fun.nbsp;Families with school-aged children (ages 5 - 14) get to create art, crafts, or participate in hands-on STEM activities.\\nWinter/Spring series:\\nJan 12 - Book Making for Hobby Month\\nFeb 9 - Valentine Card Making\\nMar 9 - Meditative Drawing for Silicon Valley Reads\\nApr 6 - TBDMay 11 - Paper Leis for AANHPI Month\\n",
-      "source": "Santa Clara County Library District",
-      "sourceUrl": "https://sccl.bibliocommons.com/events/6b1c7f453b82b33b66204d2a",
-      "status": "stale",
-      "sourceFingerprint": "8282f7eaf8f116814f9fcd39e13df269f92819dc03fd6ccc54b1fa44bed8cad1",
-      "priorTitleZh": "亲子欢乐夜：手作情人节贺卡",
-      "priorDescriptionZh": "有 5–14 岁学龄儿童的家庭可一起做美术手工，或参加动手 STEM 活动。"
-    },
-    {
-      "id": "rss-6aceffd4ebad220045453a87",
-      "dateValue": "2027-02-13T15:00",
-      "endDateValue": "2027-02-13T17:00",
-      "title": "Community Threads: Lunar New Year Felt Goat",
-      "description": "We will be onlynbsp;hand sewing in this workshop.nbsp;nbsp;Open to teens and adults only.Workshop suitable for the advanced beginner, intermediate, or advanced sewist.",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6aceffd4ebad220045453a87",
-      "status": "stale",
-      "sourceFingerprint": "1af9bc5340e748ae0f1a33add48aa46dbb88bff21fb694771fd8ab69ad590eb7",
-      "priorTitleZh": "社区手工：新年羊毛毡小羊",
-      "priorDescriptionZh": "动手制作农历新年主题的羊毛毡小羊。"
-    },
-    {
-      "id": "rss-6ac5c06b754bb0003ac33b5e",
-      "dateValue": "2027-02-27T15:30",
-      "endDateValue": "2027-02-27T16:30",
-      "title": "STEAM Lab Saturday: Robot Hand!",
-      "description": "Build a robot hand that moves!",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6ac5c06b754bb0003ac33b5e",
-      "status": "stale",
-      "sourceFingerprint": "fe480cd44d43148c0aafd3698e56b5539e3eab69dd9fd8197a6f8dfbe130f93f",
-      "priorTitleZh": "周六 STEAM：机器人手",
-      "priorDescriptionZh": "孩子们动手探索工程设计、机器人技术与创意制作。"
     },
     {
       "id": "mls-MLS-MAT-000AIM",
@@ -382,45 +343,6 @@
       "sourceFingerprint": "6f6579668601e6e97e8b3b14c1fa6eff63a954f6918fd03e24c4366e6de0234b",
       "priorTitleZh": "",
       "priorDescriptionZh": ""
-    },
-    {
-      "id": "rss-6b2963b2733ede6b7c0c03e3",
-      "dateValue": "2027-03-05T10:30",
-      "endDateValue": "2027-03-05T11:00",
-      "title": "Spring of Play: Family Storytime",
-      "description": "Join Librarian Heidi on Friday mornings at 10:30AM fornbsp;Family Storytime at Downtown Library.nbsp;nbsp;Come sing, rhyme, and read stories with us!",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6b2963b2733ede6b7c0c03e3",
-      "status": "stale",
-      "sourceFingerprint": "96caa8cc32eb47a4d37076370ce9635266c6425fd7733c8a1ab1e09c7be1c81e",
-      "priorTitleZh": "春日玩乐：家庭故事时间",
-      "priorDescriptionZh": "一起唱歌、念童谣和读故事！"
-    },
-    {
-      "id": "series-028b6958a901bc50",
-      "dateValue": "2027-03-06T10:30",
-      "endDateValue": "2027-03-06T11:00",
-      "title": "Family Storytime",
-      "description": "nbsp;Come sing, rhyme, and read stories with us!",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6a3313053e640a440019dd86",
-      "status": "stale",
-      "sourceFingerprint": "fe69e3b7d38fcee1deead79e51dcc37111e17a762e9de86deafbe61216f2e925",
-      "priorTitleZh": "家庭故事会",
-      "priorDescriptionZh": "一起唱歌、念童谣、读故事，庆祝情人节。"
-    },
-    {
-      "id": "series-1e2081ee0aa3e7ca",
-      "dateValue": "2027-03-06T13:00",
-      "endDateValue": "2027-03-06T14:00",
-      "title": "Mindfulness Meditation",
-      "description": "It is open to all levels of experience and no registration is required.\\nParticipants are encouraged to bring their own yoga mats and/or meditation cushions.nbsp;Chairs are availablenbsp;for those who do not bring them.\\nPhuong is a Buddhist nun experienced in leading mindfulness meditation.",
-      "source": "Palo Alto City Library",
-      "sourceUrl": "https://paloalto.bibliocommons.com/events/6ac95b00a85a2c00337e7599",
-      "status": "stale",
-      "sourceFingerprint": "5e326ae66754a73bb91e786c8624356b6789f2ad2022fcfccd50c162940d1291",
-      "priorTitleZh": "正念冥想",
-      "priorDescriptionZh": "每场有 30 分钟坐姿冥想、15 分钟释放冥想及 15 分钟小组分享与问答。欢迎有无经验的人参加，无需报名。"
     },
     {
       "id": "chcp-0b0547c404aa8ea9",
@@ -478,6 +400,19 @@
       "id": "mlb-866817",
       "dateValue": "2027-05-01T17:00",
       "endDateValue": "2027-05-01T21:00:00",
+      "title": "San Jose Giants vs Visalia Rawhide",
+      "description": "Official San Jose Giants home game against Visalia Rawhide at Excite Ballpark.",
+      "source": "San Jose Giants",
+      "sourceUrl": "https://www.milb.com/san-jose/schedule",
+      "status": "missing",
+      "sourceFingerprint": "426de281473e6c92f3389d74b780a37889bbc34e48b22ea028739dfce9b43fce",
+      "priorTitleZh": "",
+      "priorDescriptionZh": ""
+    },
+    {
+      "id": "mlb-866821",
+      "dateValue": "2027-05-02T13:00",
+      "endDateValue": "2027-05-02T17:00:00",
       "title": "San Jose Giants vs Visalia Rawhide",
       "description": "Official San Jose Giants home game against Visalia Rawhide at Excite Ballpark.",
       "source": "San Jose Giants",
